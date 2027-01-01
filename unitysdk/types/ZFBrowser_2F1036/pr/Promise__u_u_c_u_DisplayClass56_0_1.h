@@ -1,0 +1,22 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/fwd.h"
+
+namespace ZenFulcrum::EmbeddedBrowser {
+namespace offsets {
+struct Promise__u_u_c_u_DisplayClass56_0_1_Offsets {
+    static constexpr ::std::uint32_t kTypeDefIndex = 41148u;
+    static constexpr ::std::size_t kSize = 0x10u;
+    static constexpr bool kIsOpenGeneric = true;
+};
+} // namespace offsets
+
+inline static constexpr ::std::uint32_t Promise__u_u_c_u_DisplayClass56_0_1_TypeDefinitionIndex = 41148u;
+#pragma pack(push, 1)
+class Promise__u_u_c_u_DisplayClass56_0_1 : public ::Il2CppObject {
+public:
+#ifndef UNITYSDK_EXTERNAL_ONLY
+#endif // UNITYSDK_EXTERNAL_ONLY
+};
+#pragma pack(pop)
+} // namespace ZenFulcrum::EmbeddedBrowser

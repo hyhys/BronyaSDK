@@ -1,0 +1,68 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/fwd.h"
+
+namespace RPG::GameCore {
+namespace offsets {
+struct OperationType_Offsets {
+    static constexpr ::std::uint32_t kTypeDefIndex = 61412u;
+    static constexpr ::std::size_t kSize = 0x4u;
+    static constexpr bool kIsOpenGeneric = false;
+};
+} // namespace offsets
+
+enum class OperationType : ::System::Int32 {
+    SelfUseSkill = 0,
+    SetAutoBattle = 1,
+    LightTeamRevive = 2,
+    LightTeamReviveCancel = 3,
+    QuitBattle = 4,
+    InsertUltraSkill = 5,
+    SkipTurnAction = 6,
+    SetComplexSkillAIConsiderUltra = 7,
+    OpInSkill = 8,
+    ChangeAvatar = 9,
+    CancelInsertUltraSkill = 10,
+    SkillInput = 11,
+    SkillTargetSelection = 12,
+    LevelGraphOperation = 13,
+    BattleCardBuff_SelectGroup = 14,
+    EvolveBuild_Start = 15,
+    EvolveBuild_SelectGear = 16,
+    EvolveBuild_ReRoll = 17,
+    EvolveBuild_LostGear = 18,
+    EvolveBuild_Skip = 19,
+    EvolveBuild_SelectCard = 20,
+    EvolveBuild_ReRollCard = 21,
+    EvolveBuild_End = 22,
+    Fate_SelectProjectionHougu = 23,
+    FateRin_PlayCard = 24,
+    FateRin_EndAction = 25,
+    GM_Start = 26,
+    GM_LightTeamDmgUp = 27,
+    GM_DarkTeamDmgUp = 28,
+    GM_StanceDmgUp = 29,
+    GM_ClearCDAndFilledSP = 30,
+    GM_ForceEnemyTurn = 31,
+    GM_ForceWin = 32,
+    GM_ReviveLightTeam = 33,
+    GM_LockLightTeamHP = 34,
+    GM_LockDarkTeamHP = 35,
+    GM_LockStance = 36,
+    GM_ForceBreakStance = 37,
+    GM_ForceMortallyDamage = 38,
+    GM_SetEntityHP = 39,
+    GM_LockActionDelay = 40,
+    GM_SwitchLightTeamActionEntity = 41,
+    GM_SwitchTeamMemberActionEntity = 42,
+    GM_AddModifier = 43,
+    GM_SetBP = 44,
+    GM_SetEntitySP = 45,
+    GM_LockLightTeamShield = 46,
+    GM_LockLightTeamHPScope = 47,
+    GM_LightTeamHealUp = 48,
+    GM_ForbidCrazyAI = 49,
+    GM_End = 50,
+};
+static_assert(sizeof(OperationType) == 0x4, "OperationType enum size mismatch");
+} // namespace RPG::GameCore

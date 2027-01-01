@@ -1,0 +1,23 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/fwd.h"
+
+namespace offsets {
+struct JMBHIPPPMPA_Offsets {
+    static constexpr ::std::uint32_t kTypeDefIndex = 70270u;
+    static constexpr ::std::size_t kSize = 0x10u;
+    static constexpr bool kIsOpenGeneric = false;
+};
+} // namespace offsets
+
+inline static constexpr ::std::uint32_t JMBHIPPPMPA_TypeDefinitionIndex = 70270u;
+#pragma pack(push, 1)
+class JMBHIPPPMPA : public ::Il2CppObject {
+public:
+#ifndef UNITYSDK_EXTERNAL_ONLY
+#endif // UNITYSDK_EXTERNAL_ONLY
+};
+#pragma pack(pop)
+UNITYSDK_DIAG_PUSH
+static_assert(sizeof(JMBHIPPPMPA) == 0x10, "JMBHIPPPMPA size mismatch");
+UNITYSDK_DIAG_POP

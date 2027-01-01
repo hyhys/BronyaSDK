@@ -1,0 +1,57 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/fwd.h"
+
+#define TYPE_53203_METHOD_511215_OFFSET UNITYSDK_OFFSET(0x1623DE90)
+#define TYPE_53203_METHOD_511216_OFFSET UNITYSDK_OFFSET(0x1623DC60)
+#define TYPE_53203_METHOD_511217_OFFSET UNITYSDK_OFFSET(0x1623D890)
+
+namespace offsets {
+struct Type_53203_Offsets {
+    static constexpr ::std::uint32_t kTypeDefIndex = 53203u;
+    static constexpr ::std::size_t kSize = 0x10u;
+    static constexpr bool kIsOpenGeneric = false;
+    static constexpr ::std::uintptr_t kRva_Method_511215 = 0x1623DE90u;
+    static constexpr ::std::uintptr_t kRva_Method_511216 = 0x1623DC60u;
+    static constexpr ::std::uintptr_t kRva_Method_511217 = 0x1623D890u;
+};
+} // namespace offsets
+
+inline static constexpr ::std::uint32_t Type_53203_TypeDefinitionIndex = 53203u;
+#pragma pack(push, 1)
+class Type_53203 : public ::Il2CppObject {
+public:
+#ifndef UNITYSDK_EXTERNAL_ONLY
+    using Fn_Method_511215 = ::System::Void (*)(void*, const ::MethodInfo*);
+    struct Hook_Method_511215 { static constexpr ::std::uintptr_t rva = 0x1623DE90u; static constexpr int slot = -1; static constexpr ::std::string_view name = "Method_511215"; using Fn = Fn_Method_511215; };
+    ::System::Void Method_511215(const ::MethodInfo* sdk_method_info = nullptr) {
+        if (!::hIl2Cpp || TYPE_53203_METHOD_511215_OFFSET == 0) {
+            return;
+        }
+        auto sdk_fn = reinterpret_cast<::System::Void (*)(void*, const ::MethodInfo*)>(static_cast<::std::uint8_t*>(::hIl2Cpp) + TYPE_53203_METHOD_511215_OFFSET);
+        sdk_fn(this, sdk_method_info);
+    }
+    using Fn_Method_511216 = ::System::Void (*)(::System::IntPtr, const ::MethodInfo*);
+    struct Hook_Method_511216 { static constexpr ::std::uintptr_t rva = 0x1623DC60u; static constexpr int slot = -1; static constexpr ::std::string_view name = "Method_511216"; using Fn = Fn_Method_511216; };
+    static ::System::Void Method_511216(::System::IntPtr a1, const ::MethodInfo* sdk_method_info = nullptr) {
+        if (!::hIl2Cpp || TYPE_53203_METHOD_511216_OFFSET == 0) {
+            return;
+        }
+        auto sdk_fn = reinterpret_cast<::System::Void (*)(::System::IntPtr, const ::MethodInfo*)>(static_cast<::std::uint8_t*>(::hIl2Cpp) + TYPE_53203_METHOD_511216_OFFSET);
+        sdk_fn(a1, sdk_method_info);
+    }
+    using Fn_Method_511217 = ::System::Int32 (*)(::System::IntPtr, const ::MethodInfo*);
+    struct Hook_Method_511217 { static constexpr ::std::uintptr_t rva = 0x1623D890u; static constexpr int slot = -1; static constexpr ::std::string_view name = "Method_511217"; using Fn = Fn_Method_511217; };
+    static ::System::Int32 Method_511217(::System::IntPtr a1, const ::MethodInfo* sdk_method_info = nullptr) {
+        if (!::hIl2Cpp || TYPE_53203_METHOD_511217_OFFSET == 0) {
+            return {};
+        }
+        auto sdk_fn = reinterpret_cast<::System::Int32 (*)(::System::IntPtr, const ::MethodInfo*)>(static_cast<::std::uint8_t*>(::hIl2Cpp) + TYPE_53203_METHOD_511217_OFFSET);
+        return sdk_fn(a1, sdk_method_info);
+    }
+#endif // UNITYSDK_EXTERNAL_ONLY
+};
+#pragma pack(pop)
+UNITYSDK_DIAG_PUSH
+static_assert(sizeof(Type_53203) == 0x10, "Type_53203 size mismatch");
+UNITYSDK_DIAG_POP

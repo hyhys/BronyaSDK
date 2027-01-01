@@ -1,0 +1,36 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/fwd.h"
+#include "unitysdk/types/Assembly_CSharp_369ADE/el/ELALAHMNKGK.h"
+
+#define MEJAGBFOBCA_CTOR_OFFSET UNITYSDK_OFFSET(0xC90DA70)
+
+namespace offsets {
+struct MEJAGBFOBCA_Offsets {
+    static constexpr ::std::uint32_t kTypeDefIndex = 72903u;
+    static constexpr ::std::size_t kSize = 0xC8u;
+    static constexpr bool kIsOpenGeneric = false;
+    static constexpr ::std::uintptr_t kRva__ctor = 0xC90DA70u;
+};
+} // namespace offsets
+
+inline static constexpr ::std::uint32_t MEJAGBFOBCA_TypeDefinitionIndex = 72903u;
+#pragma pack(push, 1)
+class MEJAGBFOBCA : public ::ELALAHMNKGK {
+public:
+#ifndef UNITYSDK_EXTERNAL_ONLY
+    using Fn__ctor = ::System::Void (*)(void*, ::RPG::Client::PipelineCameraEngine*, ::RPG::Client::PipelineCameraGlobalConfig*, ::RPG::Client::CameraModuleConfigCollection*, ::RPG::Client::CameraDataAndFlags*, const ::MethodInfo*);
+    struct Hook__ctor { static constexpr ::std::uintptr_t rva = 0xC90DA70u; static constexpr int slot = -1; static constexpr ::std::string_view name = ".ctor"; using Fn = Fn__ctor; };
+    ::System::Void _ctor(::RPG::Client::PipelineCameraEngine* a1, ::RPG::Client::PipelineCameraGlobalConfig* a2, ::RPG::Client::CameraModuleConfigCollection* a3, ::RPG::Client::CameraDataAndFlags* a4, const ::MethodInfo* sdk_method_info = nullptr) {
+        if (!::hIl2Cpp || MEJAGBFOBCA_CTOR_OFFSET == 0) {
+            return;
+        }
+        auto sdk_fn = reinterpret_cast<::System::Void (*)(void*, ::RPG::Client::PipelineCameraEngine*, ::RPG::Client::PipelineCameraGlobalConfig*, ::RPG::Client::CameraModuleConfigCollection*, ::RPG::Client::CameraDataAndFlags*, const ::MethodInfo*)>(static_cast<::std::uint8_t*>(::hIl2Cpp) + MEJAGBFOBCA_CTOR_OFFSET);
+        sdk_fn(this, a1, a2, a3, a4, sdk_method_info);
+    }
+#endif // UNITYSDK_EXTERNAL_ONLY
+};
+#pragma pack(pop)
+UNITYSDK_DIAG_PUSH
+static_assert(sizeof(MEJAGBFOBCA) == 0xC8, "MEJAGBFOBCA size mismatch");
+UNITYSDK_DIAG_POP

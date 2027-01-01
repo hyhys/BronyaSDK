@@ -1,0 +1,58 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/fwd.h"
+
+namespace offsets {
+struct m_PrivateImplementationDetails_u_C85D4D1A_4642_4199_B42D_05D1B1D6E6C8__Offsets {
+    static constexpr ::std::uint32_t kTypeDefIndex = 7082u;
+    static constexpr ::std::size_t kSize = 0x10u;
+    static constexpr bool kIsOpenGeneric = false;
+};
+} // namespace offsets
+
+inline static constexpr ::std::uint32_t m_PrivateImplementationDetails_u_C85D4D1A_4642_4199_B42D_05D1B1D6E6C8__TypeDefinitionIndex = 7082u;
+#pragma pack(push, 1)
+class m_PrivateImplementationDetails_u_C85D4D1A_4642_4199_B42D_05D1B1D6E6C8_ : public ::Il2CppObject {
+public:
+    using u_u_StaticArrayInitTypeSize_40 = ::m_PrivateImplementationDetails_u_C85D4D1A_4642_4199_B42D_05D1B1D6E6C8___u_u_StaticArrayInitTypeSize_40;
+    using u_u_StaticArrayInitTypeSize_24 = ::m_PrivateImplementationDetails_u_C85D4D1A_4642_4199_B42D_05D1B1D6E6C8___u_u_StaticArrayInitTypeSize_24;
+    using u_u_StaticArrayInitTypeSize_64 = ::m_PrivateImplementationDetails_u_C85D4D1A_4642_4199_B42D_05D1B1D6E6C8___u_u_StaticArrayInitTypeSize_64;
+    using u_u_StaticArrayInitTypeSize_16 = ::m_PrivateImplementationDetails_u_C85D4D1A_4642_4199_B42D_05D1B1D6E6C8___u_u_StaticArrayInitTypeSize_16;
+    using u_u_StaticArrayInitTypeSize_32 = ::m_PrivateImplementationDetails_u_C85D4D1A_4642_4199_B42D_05D1B1D6E6C8___u_u_StaticArrayInitTypeSize_32;
+    using u_u_StaticArrayInitTypeSize_20 = ::m_PrivateImplementationDetails_u_C85D4D1A_4642_4199_B42D_05D1B1D6E6C8___u_u_StaticArrayInitTypeSize_20;
+    using u_u_StaticArrayInitTypeSize_12 = ::m_PrivateImplementationDetails_u_C85D4D1A_4642_4199_B42D_05D1B1D6E6C8___u_u_StaticArrayInitTypeSize_12;
+    using u_u_StaticArrayInitTypeSize_192 = ::m_PrivateImplementationDetails_u_C85D4D1A_4642_4199_B42D_05D1B1D6E6C8___u_u_StaticArrayInitTypeSize_192;
+    using u_u_StaticArrayInitTypeSize_80 = ::m_PrivateImplementationDetails_u_C85D4D1A_4642_4199_B42D_05D1B1D6E6C8___u_u_StaticArrayInitTypeSize_80;
+    using u_u_StaticArrayInitTypeSize_148 = ::m_PrivateImplementationDetails_u_C85D4D1A_4642_4199_B42D_05D1B1D6E6C8___u_u_StaticArrayInitTypeSize_148;
+    using u_u_StaticArrayInitTypeSize_30 = ::m_PrivateImplementationDetails_u_C85D4D1A_4642_4199_B42D_05D1B1D6E6C8___u_u_StaticArrayInitTypeSize_30;
+    using u_u_StaticArrayInitTypeSize_132 = ::m_PrivateImplementationDetails_u_C85D4D1A_4642_4199_B42D_05D1B1D6E6C8___u_u_StaticArrayInitTypeSize_132;
+    using u_u_StaticArrayInitTypeSize_9 = ::m_PrivateImplementationDetails_u_C85D4D1A_4642_4199_B42D_05D1B1D6E6C8___u_u_StaticArrayInitTypeSize_9;
+    using u_u_StaticArrayInitTypeSize_28 = ::m_PrivateImplementationDetails_u_C85D4D1A_4642_4199_B42D_05D1B1D6E6C8___u_u_StaticArrayInitTypeSize_28;
+    using u_u_StaticArrayInitTypeSize_136 = ::m_PrivateImplementationDetails_u_C85D4D1A_4642_4199_B42D_05D1B1D6E6C8___u_u_StaticArrayInitTypeSize_136;
+    using u_u_StaticArrayInitTypeSize_384 = ::m_PrivateImplementationDetails_u_C85D4D1A_4642_4199_B42D_05D1B1D6E6C8___u_u_StaticArrayInitTypeSize_384;
+    using u_u_StaticArrayInitTypeSize_128 = ::m_PrivateImplementationDetails_u_C85D4D1A_4642_4199_B42D_05D1B1D6E6C8___u_u_StaticArrayInitTypeSize_128;
+    using u_u_StaticArrayInitTypeSize_256 = ::m_PrivateImplementationDetails_u_C85D4D1A_4642_4199_B42D_05D1B1D6E6C8___u_u_StaticArrayInitTypeSize_256;
+    using u_u_StaticArrayInitTypeSize_512 = ::m_PrivateImplementationDetails_u_C85D4D1A_4642_4199_B42D_05D1B1D6E6C8___u_u_StaticArrayInitTypeSize_512;
+    using u_u_StaticArrayInitTypeSize_1024 = ::m_PrivateImplementationDetails_u_C85D4D1A_4642_4199_B42D_05D1B1D6E6C8___u_u_StaticArrayInitTypeSize_1024;
+    using u_u_StaticArrayInitTypeSize_2048 = ::m_PrivateImplementationDetails_u_C85D4D1A_4642_4199_B42D_05D1B1D6E6C8___u_u_StaticArrayInitTypeSize_2048;
+    using u_u_StaticArrayInitTypeSize_3716 = ::m_PrivateImplementationDetails_u_C85D4D1A_4642_4199_B42D_05D1B1D6E6C8___u_u_StaticArrayInitTypeSize_3716;
+    using u_u_StaticArrayInitTypeSize_44 = ::m_PrivateImplementationDetails_u_C85D4D1A_4642_4199_B42D_05D1B1D6E6C8___u_u_StaticArrayInitTypeSize_44;
+    using u_u_StaticArrayInitTypeSize_176 = ::m_PrivateImplementationDetails_u_C85D4D1A_4642_4199_B42D_05D1B1D6E6C8___u_u_StaticArrayInitTypeSize_176;
+    using u_u_StaticArrayInitTypeSize_48 = ::m_PrivateImplementationDetails_u_C85D4D1A_4642_4199_B42D_05D1B1D6E6C8___u_u_StaticArrayInitTypeSize_48;
+    using u_u_StaticArrayInitTypeSize_56 = ::m_PrivateImplementationDetails_u_C85D4D1A_4642_4199_B42D_05D1B1D6E6C8___u_u_StaticArrayInitTypeSize_56;
+    using u_u_StaticArrayInitTypeSize_72 = ::m_PrivateImplementationDetails_u_C85D4D1A_4642_4199_B42D_05D1B1D6E6C8___u_u_StaticArrayInitTypeSize_72;
+    using u_u_StaticArrayInitTypeSize_96 = ::m_PrivateImplementationDetails_u_C85D4D1A_4642_4199_B42D_05D1B1D6E6C8___u_u_StaticArrayInitTypeSize_96;
+    using u_u_StaticArrayInitTypeSize_112 = ::m_PrivateImplementationDetails_u_C85D4D1A_4642_4199_B42D_05D1B1D6E6C8___u_u_StaticArrayInitTypeSize_112;
+    using u_u_StaticArrayInitTypeSize_144 = ::m_PrivateImplementationDetails_u_C85D4D1A_4642_4199_B42D_05D1B1D6E6C8___u_u_StaticArrayInitTypeSize_144;
+    using u_u_StaticArrayInitTypeSize_168 = ::m_PrivateImplementationDetails_u_C85D4D1A_4642_4199_B42D_05D1B1D6E6C8___u_u_StaticArrayInitTypeSize_168;
+    using u_u_StaticArrayInitTypeSize_224 = ::m_PrivateImplementationDetails_u_C85D4D1A_4642_4199_B42D_05D1B1D6E6C8___u_u_StaticArrayInitTypeSize_224;
+    using u_u_StaticArrayInitTypeSize_248 = ::m_PrivateImplementationDetails_u_C85D4D1A_4642_4199_B42D_05D1B1D6E6C8___u_u_StaticArrayInitTypeSize_248;
+    using u_u_StaticArrayInitTypeSize_272 = ::m_PrivateImplementationDetails_u_C85D4D1A_4642_4199_B42D_05D1B1D6E6C8___u_u_StaticArrayInitTypeSize_272;
+    using u_u_StaticArrayInitTypeSize_124 = ::m_PrivateImplementationDetails_u_C85D4D1A_4642_4199_B42D_05D1B1D6E6C8___u_u_StaticArrayInitTypeSize_124;
+#ifndef UNITYSDK_EXTERNAL_ONLY
+#endif // UNITYSDK_EXTERNAL_ONLY
+};
+#pragma pack(pop)
+UNITYSDK_DIAG_PUSH
+static_assert(sizeof(m_PrivateImplementationDetails_u_C85D4D1A_4642_4199_B42D_05D1B1D6E6C8_) == 0x10, "m_PrivateImplementationDetails_u_C85D4D1A_4642_4199_B42D_05D1B1D6E6C8_ size mismatch");
+UNITYSDK_DIAG_POP

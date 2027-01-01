@@ -1,0 +1,26 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/fwd.h"
+
+namespace offsets {
+struct AkCurveInterpolation_Offsets {
+    static constexpr ::std::uint32_t kTypeDefIndex = 46634u;
+    static constexpr ::std::size_t kSize = 0x4u;
+    static constexpr bool kIsOpenGeneric = false;
+};
+} // namespace offsets
+
+enum class AkCurveInterpolation : ::System::Int32 {
+    AkCurveInterpolation_Log3 = 0,
+    AkCurveInterpolation_Sine = 1,
+    AkCurveInterpolation_Log1 = 2,
+    AkCurveInterpolation_InvSCurve = 3,
+    AkCurveInterpolation_Linear = 4,
+    AkCurveInterpolation_SCurve = 5,
+    AkCurveInterpolation_Exp1 = 6,
+    AkCurveInterpolation_SineRecip = 7,
+    AkCurveInterpolation_Exp3 = 8,
+    AkCurveInterpolation_LastFadeCurve = 8,
+    AkCurveInterpolation_Constant = 9,
+};
+static_assert(sizeof(AkCurveInterpolation) == 0x4, "AkCurveInterpolation enum size mismatch");

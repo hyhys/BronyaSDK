@@ -1,0 +1,45 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/fwd.h"
+
+namespace System {
+namespace offsets {
+struct ExceptionArgument_Offsets {
+    static constexpr ::std::uint32_t kTypeDefIndex = 338u;
+    static constexpr ::std::size_t kSize = 0x4u;
+    static constexpr bool kIsOpenGeneric = false;
+};
+} // namespace offsets
+
+enum class ExceptionArgument : ::System::Int32 {
+    obj = 0,
+    dictionary = 1,
+    dictionaryCreationThreshold = 2,
+    array = 3,
+    info = 4,
+    key = 5,
+    collection = 6,
+    list = 7,
+    match = 8,
+    converter = 9,
+    queue = 10,
+    stack = 11,
+    capacity = 12,
+    index = 13,
+    startIndex = 14,
+    value = 15,
+    count = 16,
+    arrayIndex = 17,
+    name = 18,
+    mode = 19,
+    item = 20,
+    options = 21,
+    view = 22,
+    sourceBytesToCopy = 23,
+    start = 24,
+    pointer = 25,
+    ownedMemory = 26,
+    text = 27,
+};
+static_assert(sizeof(ExceptionArgument) == 0x4, "ExceptionArgument enum size mismatch");
+} // namespace System

@@ -1,0 +1,178 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/fwd.h"
+
+#define RPG_GAMECORE_CLOCKPARKTALENTEXCELTABLE_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F6967B0)
+#define RPG_GAMECORE_CLOCKPARKTALENTEXCELTABLE_GET_DATADICT_OFFSET UNITYSDK_OFFSET(0x1F695960)
+#define RPG_GAMECORE_CLOCKPARKTALENTEXCELTABLE_ISDATAEMPTY_OFFSET UNITYSDK_OFFSET(0x1F695C10)
+#define RPG_GAMECORE_CLOCKPARKTALENTEXCELTABLE_GETENUMERATOR_OFFSET UNITYSDK_OFFSET(0x1F695C70)
+#define RPG_GAMECORE_CLOCKPARKTALENTEXCELTABLE_GETDATA_OFFSET UNITYSDK_OFFSET(0x1F695DE0)
+#define RPG_GAMECORE_CLOCKPARKTALENTEXCELTABLE_ISDATALOADED_OFFSET UNITYSDK_OFFSET(0x1F695F70)
+#define RPG_GAMECORE_CLOCKPARKTALENTEXCELTABLE_LOADDATA_OFFSET UNITYSDK_OFFSET(0x1F6959E0)
+#define RPG_GAMECORE_CLOCKPARKTALENTEXCELTABLE_UNLOADDATA_OFFSET UNITYSDK_OFFSET(0x1F695FB0)
+#define RPG_GAMECORE_CLOCKPARKTALENTEXCELTABLE_LOADDATA_OFFSET_2 UNITYSDK_OFFSET(0x1F696040)
+#define RPG_GAMECORE_CLOCKPARKTALENTEXCELTABLE_LOADDATAINCREMENTIAL_OFFSET UNITYSDK_OFFSET(0x1F6960E0)
+#define RPG_GAMECORE_CLOCKPARKTALENTEXCELTABLE_ADDITEMFROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F696180)
+#define RPG_GAMECORE_CLOCKPARKTALENTEXCELTABLE_ADDITEM_OFFSET UNITYSDK_OFFSET(0x1F696440)
+
+namespace RPG::GameCore {
+namespace offsets {
+struct ClockParkTalentExcelTable_Offsets {
+    static constexpr ::std::uint32_t kTypeDefIndex = 11531u;
+    static constexpr ::std::size_t kSize = 0x10u;
+    static constexpr bool kIsOpenGeneric = false;
+    static constexpr ::std::uint32_t kStatic_m_AddItemFromBinary_ActionInst = 0x8960u;
+    static constexpr ::std::uint32_t kStatic_s_PathList = 0x8968u;
+    static constexpr ::std::uint32_t kStatic_dataDict_ = 0x8970u;
+    static constexpr ::std::uint32_t kStatic_HashIndex = 0x3FA0u;
+    static constexpr ::std::uint32_t kStatic_isDataLoaded = 0x3FA1u;
+    static constexpr ::std::uintptr_t kRva__cctor = 0x1F6967B0u;
+    static constexpr ::std::uintptr_t kRva_get_dataDict = 0x1F695960u;
+    static constexpr ::std::uintptr_t kRva_IsDataEmpty = 0x1F695C10u;
+    static constexpr ::std::uintptr_t kRva_GetEnumerator = 0x1F695C70u;
+    static constexpr ::std::uintptr_t kRva_GetData = 0x1F695DE0u;
+    static constexpr ::std::uintptr_t kRva_IsDataLoaded = 0x1F695F70u;
+    static constexpr ::std::uintptr_t kRva_LoadData = 0x1F6959E0u;
+    static constexpr ::std::uintptr_t kRva_UnloadData = 0x1F695FB0u;
+    static constexpr ::std::uintptr_t kRva_m_LoadData = 0x1F696040u;
+    static constexpr ::std::uintptr_t kRva_m_LoadDataIncremential = 0x1F6960E0u;
+    static constexpr ::std::uintptr_t kRva_m_AddItemFromBinary = 0x1F696180u;
+    static constexpr ::std::uintptr_t kRva_m_AddItem = 0x1F696440u;
+};
+} // namespace offsets
+
+inline static constexpr ::std::uint32_t ClockParkTalentExcelTable_TypeDefinitionIndex = 11531u;
+#pragma pack(push, 1)
+class ClockParkTalentExcelTable : public ::Il2CppObject {
+public:
+#ifndef UNITYSDK_EXTERNAL_ONLY
+    [[nodiscard]] static ::Il2CppObject** StaticGet_m_AddItemFromBinary_ActionInst() noexcept {
+        return reinterpret_cast<::Il2CppObject**>(::Il2CppClass::GetStaticFieldFromIndex(ClockParkTalentExcelTable_TypeDefinitionIndex, 0x8960u));
+    }
+    [[nodiscard]] static ::Il2CppArray<::System::String*>** StaticGet_s_PathList() noexcept {
+        return reinterpret_cast<::Il2CppArray<::System::String*>**>(::Il2CppClass::GetStaticFieldFromIndex(ClockParkTalentExcelTable_TypeDefinitionIndex, 0x8968u));
+    }
+    [[nodiscard]] static ::Il2CppDictionary<::RPG::GameCore::CommonIndexKey, ::RPG::GameCore::ClockParkTalentRow*>** StaticGet_dataDict_() noexcept {
+        return reinterpret_cast<::Il2CppDictionary<::RPG::GameCore::CommonIndexKey, ::RPG::GameCore::ClockParkTalentRow*>**>(::Il2CppClass::GetStaticFieldFromIndex(ClockParkTalentExcelTable_TypeDefinitionIndex, 0x8970u));
+    }
+    [[nodiscard]] static ::System::Byte* StaticGet_HashIndex() noexcept {
+        return reinterpret_cast<::System::Byte*>(::Il2CppClass::GetStaticFieldFromIndex(ClockParkTalentExcelTable_TypeDefinitionIndex, 0x3FA0u));
+    }
+    [[nodiscard]] static ::System::Boolean* StaticGet_isDataLoaded() noexcept {
+        return reinterpret_cast<::System::Boolean*>(::Il2CppClass::GetStaticFieldFromIndex(ClockParkTalentExcelTable_TypeDefinitionIndex, 0x3FA1u));
+    }
+    using Fn__cctor = ::System::Void (*)(const ::MethodInfo*);
+    struct Hook__cctor { static constexpr ::std::uintptr_t rva = 0x1F6967B0u; static constexpr int slot = -1; static constexpr ::std::string_view name = ".cctor"; using Fn = Fn__cctor; };
+    static ::System::Void _cctor(const ::MethodInfo* sdk_method_info = nullptr) {
+        if (!::hIl2Cpp || RPG_GAMECORE_CLOCKPARKTALENTEXCELTABLE_CCTOR_OFFSET == 0) {
+            return;
+        }
+        auto sdk_fn = reinterpret_cast<::System::Void (*)(const ::MethodInfo*)>(static_cast<::std::uint8_t*>(::hIl2Cpp) + RPG_GAMECORE_CLOCKPARKTALENTEXCELTABLE_CCTOR_OFFSET);
+        sdk_fn(sdk_method_info);
+    }
+    using Fn_get_dataDict = ::Il2CppDictionary<::RPG::GameCore::CommonIndexKey, ::RPG::GameCore::ClockParkTalentRow*>* (*)(const ::MethodInfo*);
+    struct Hook_get_dataDict { static constexpr ::std::uintptr_t rva = 0x1F695960u; static constexpr int slot = -1; static constexpr ::std::string_view name = "get_dataDict"; using Fn = Fn_get_dataDict; };
+    static ::Il2CppDictionary<::RPG::GameCore::CommonIndexKey, ::RPG::GameCore::ClockParkTalentRow*>* get_dataDict(const ::MethodInfo* sdk_method_info = nullptr) {
+        if (!::hIl2Cpp || RPG_GAMECORE_CLOCKPARKTALENTEXCELTABLE_GET_DATADICT_OFFSET == 0) {
+            return nullptr;
+        }
+        auto sdk_fn = reinterpret_cast<::Il2CppDictionary<::RPG::GameCore::CommonIndexKey, ::RPG::GameCore::ClockParkTalentRow*>* (*)(const ::MethodInfo*)>(static_cast<::std::uint8_t*>(::hIl2Cpp) + RPG_GAMECORE_CLOCKPARKTALENTEXCELTABLE_GET_DATADICT_OFFSET);
+        return sdk_fn(sdk_method_info);
+    }
+    using Fn_IsDataEmpty = ::System::Boolean (*)(const ::MethodInfo*);
+    struct Hook_IsDataEmpty { static constexpr ::std::uintptr_t rva = 0x1F695C10u; static constexpr int slot = -1; static constexpr ::std::string_view name = "IsDataEmpty"; using Fn = Fn_IsDataEmpty; };
+    static ::System::Boolean IsDataEmpty(const ::MethodInfo* sdk_method_info = nullptr) {
+        if (!::hIl2Cpp || RPG_GAMECORE_CLOCKPARKTALENTEXCELTABLE_ISDATAEMPTY_OFFSET == 0) {
+            return {};
+        }
+        auto sdk_fn = reinterpret_cast<::System::Boolean (*)(const ::MethodInfo*)>(static_cast<::std::uint8_t*>(::hIl2Cpp) + RPG_GAMECORE_CLOCKPARKTALENTEXCELTABLE_ISDATAEMPTY_OFFSET);
+        return sdk_fn(sdk_method_info);
+    }
+    using Fn_GetEnumerator = ::Il2CppObject* (*)(const ::MethodInfo*);
+    struct Hook_GetEnumerator { static constexpr ::std::uintptr_t rva = 0x1F695C70u; static constexpr int slot = -1; static constexpr ::std::string_view name = "GetEnumerator"; using Fn = Fn_GetEnumerator; };
+    static ::Il2CppObject* GetEnumerator(const ::MethodInfo* sdk_method_info = nullptr) {
+        if (!::hIl2Cpp || RPG_GAMECORE_CLOCKPARKTALENTEXCELTABLE_GETENUMERATOR_OFFSET == 0) {
+            return nullptr;
+        }
+        auto sdk_fn = reinterpret_cast<::Il2CppObject* (*)(const ::MethodInfo*)>(static_cast<::std::uint8_t*>(::hIl2Cpp) + RPG_GAMECORE_CLOCKPARKTALENTEXCELTABLE_GETENUMERATOR_OFFSET);
+        return sdk_fn(sdk_method_info);
+    }
+    using Fn_GetData = ::RPG::GameCore::ClockParkTalentRow* (*)(::System::UInt32, const ::MethodInfo*);
+    struct Hook_GetData { static constexpr ::std::uintptr_t rva = 0x1F695DE0u; static constexpr int slot = -1; static constexpr ::std::string_view name = "GetData"; using Fn = Fn_GetData; };
+    static ::RPG::GameCore::ClockParkTalentRow* GetData(::System::UInt32 a1, const ::MethodInfo* sdk_method_info = nullptr) {
+        if (!::hIl2Cpp || RPG_GAMECORE_CLOCKPARKTALENTEXCELTABLE_GETDATA_OFFSET == 0) {
+            return nullptr;
+        }
+        auto sdk_fn = reinterpret_cast<::RPG::GameCore::ClockParkTalentRow* (*)(::System::UInt32, const ::MethodInfo*)>(static_cast<::std::uint8_t*>(::hIl2Cpp) + RPG_GAMECORE_CLOCKPARKTALENTEXCELTABLE_GETDATA_OFFSET);
+        return sdk_fn(a1, sdk_method_info);
+    }
+    using Fn_IsDataLoaded = ::System::Boolean (*)(const ::MethodInfo*);
+    struct Hook_IsDataLoaded { static constexpr ::std::uintptr_t rva = 0x1F695F70u; static constexpr int slot = -1; static constexpr ::std::string_view name = "IsDataLoaded"; using Fn = Fn_IsDataLoaded; };
+    static ::System::Boolean IsDataLoaded(const ::MethodInfo* sdk_method_info = nullptr) {
+        if (!::hIl2Cpp || RPG_GAMECORE_CLOCKPARKTALENTEXCELTABLE_ISDATALOADED_OFFSET == 0) {
+            return {};
+        }
+        auto sdk_fn = reinterpret_cast<::System::Boolean (*)(const ::MethodInfo*)>(static_cast<::std::uint8_t*>(::hIl2Cpp) + RPG_GAMECORE_CLOCKPARKTALENTEXCELTABLE_ISDATALOADED_OFFSET);
+        return sdk_fn(sdk_method_info);
+    }
+    using Fn_LoadData = ::System::Void (*)(const ::MethodInfo*);
+    struct Hook_LoadData { static constexpr ::std::uintptr_t rva = 0x1F6959E0u; static constexpr int slot = -1; static constexpr ::std::string_view name = "LoadData"; using Fn = Fn_LoadData; };
+    static ::System::Void LoadData(const ::MethodInfo* sdk_method_info = nullptr) {
+        if (!::hIl2Cpp || RPG_GAMECORE_CLOCKPARKTALENTEXCELTABLE_LOADDATA_OFFSET == 0) {
+            return;
+        }
+        auto sdk_fn = reinterpret_cast<::System::Void (*)(const ::MethodInfo*)>(static_cast<::std::uint8_t*>(::hIl2Cpp) + RPG_GAMECORE_CLOCKPARKTALENTEXCELTABLE_LOADDATA_OFFSET);
+        sdk_fn(sdk_method_info);
+    }
+    using Fn_UnloadData = ::System::Void (*)(const ::MethodInfo*);
+    struct Hook_UnloadData { static constexpr ::std::uintptr_t rva = 0x1F695FB0u; static constexpr int slot = -1; static constexpr ::std::string_view name = "UnloadData"; using Fn = Fn_UnloadData; };
+    static ::System::Void UnloadData(const ::MethodInfo* sdk_method_info = nullptr) {
+        if (!::hIl2Cpp || RPG_GAMECORE_CLOCKPARKTALENTEXCELTABLE_UNLOADDATA_OFFSET == 0) {
+            return;
+        }
+        auto sdk_fn = reinterpret_cast<::System::Void (*)(const ::MethodInfo*)>(static_cast<::std::uint8_t*>(::hIl2Cpp) + RPG_GAMECORE_CLOCKPARKTALENTEXCELTABLE_UNLOADDATA_OFFSET);
+        sdk_fn(sdk_method_info);
+    }
+    using Fn_m_LoadData = ::System::Void (*)(::System::String*, const ::MethodInfo*);
+    struct Hook_m_LoadData { static constexpr ::std::uintptr_t rva = 0x1F696040u; static constexpr int slot = -1; static constexpr ::std::string_view name = "_LoadData"; using Fn = Fn_m_LoadData; };
+    static ::System::Void m_LoadData(::System::String* a1, const ::MethodInfo* sdk_method_info = nullptr) {
+        if (!::hIl2Cpp || RPG_GAMECORE_CLOCKPARKTALENTEXCELTABLE_LOADDATA_OFFSET_2 == 0) {
+            return;
+        }
+        auto sdk_fn = reinterpret_cast<::System::Void (*)(::System::String*, const ::MethodInfo*)>(static_cast<::std::uint8_t*>(::hIl2Cpp) + RPG_GAMECORE_CLOCKPARKTALENTEXCELTABLE_LOADDATA_OFFSET_2);
+        sdk_fn(a1, sdk_method_info);
+    }
+    using Fn_m_LoadDataIncremential = ::System::Void (*)(::System::String*, ::Il2CppObject*, ::System::Boolean*, const ::MethodInfo*);
+    struct Hook_m_LoadDataIncremential { static constexpr ::std::uintptr_t rva = 0x1F6960E0u; static constexpr int slot = -1; static constexpr ::std::string_view name = "_LoadDataIncremential"; using Fn = Fn_m_LoadDataIncremential; };
+    static ::System::Void m_LoadDataIncremential(::System::String* a1, ::Il2CppObject* a2, ::System::Boolean* a3, const ::MethodInfo* sdk_method_info = nullptr) {
+        if (!::hIl2Cpp || RPG_GAMECORE_CLOCKPARKTALENTEXCELTABLE_LOADDATAINCREMENTIAL_OFFSET == 0) {
+            return;
+        }
+        auto sdk_fn = reinterpret_cast<::System::Void (*)(::System::String*, ::Il2CppObject*, ::System::Boolean*, const ::MethodInfo*)>(static_cast<::std::uint8_t*>(::hIl2Cpp) + RPG_GAMECORE_CLOCKPARKTALENTEXCELTABLE_LOADDATAINCREMENTIAL_OFFSET);
+        sdk_fn(a1, a2, a3, sdk_method_info);
+    }
+    using Fn_m_AddItemFromBinary = ::System::Void (*)(::FCOEMCEDLNL*, const ::MethodInfo*);
+    struct Hook_m_AddItemFromBinary { static constexpr ::std::uintptr_t rva = 0x1F696180u; static constexpr int slot = -1; static constexpr ::std::string_view name = "_AddItemFromBinary"; using Fn = Fn_m_AddItemFromBinary; };
+    static ::System::Void m_AddItemFromBinary(::FCOEMCEDLNL* a1, const ::MethodInfo* sdk_method_info = nullptr) {
+        if (!::hIl2Cpp || RPG_GAMECORE_CLOCKPARKTALENTEXCELTABLE_ADDITEMFROMBINARY_OFFSET == 0) {
+            return;
+        }
+        auto sdk_fn = reinterpret_cast<::System::Void (*)(::FCOEMCEDLNL*, const ::MethodInfo*)>(static_cast<::std::uint8_t*>(::hIl2Cpp) + RPG_GAMECORE_CLOCKPARKTALENTEXCELTABLE_ADDITEMFROMBINARY_OFFSET);
+        sdk_fn(a1, sdk_method_info);
+    }
+    using Fn_m_AddItem = ::System::Void (*)(::RPG::GameCore::ClockParkTalentRow*, const ::MethodInfo*);
+    struct Hook_m_AddItem { static constexpr ::std::uintptr_t rva = 0x1F696440u; static constexpr int slot = -1; static constexpr ::std::string_view name = "_AddItem"; using Fn = Fn_m_AddItem; };
+    static ::System::Void m_AddItem(::RPG::GameCore::ClockParkTalentRow* a1, const ::MethodInfo* sdk_method_info = nullptr) {
+        if (!::hIl2Cpp || RPG_GAMECORE_CLOCKPARKTALENTEXCELTABLE_ADDITEM_OFFSET == 0) {
+            return;
+        }
+        auto sdk_fn = reinterpret_cast<::System::Void (*)(::RPG::GameCore::ClockParkTalentRow*, const ::MethodInfo*)>(static_cast<::std::uint8_t*>(::hIl2Cpp) + RPG_GAMECORE_CLOCKPARKTALENTEXCELTABLE_ADDITEM_OFFSET);
+        sdk_fn(a1, sdk_method_info);
+    }
+#endif // UNITYSDK_EXTERNAL_ONLY
+};
+#pragma pack(pop)
+UNITYSDK_DIAG_PUSH
+static_assert(sizeof(ClockParkTalentExcelTable) == 0x10, "ClockParkTalentExcelTable size mismatch");
+UNITYSDK_DIAG_POP
+} // namespace RPG::GameCore

@@ -1,0 +1,45 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/fwd.h"
+
+#define MFGPOKOCFCJ_CTOR_OFFSET UNITYSDK_OFFSET(0x1E937520)
+
+namespace offsets {
+struct MFGPOKOCFCJ_Offsets {
+    static constexpr ::std::uint32_t kTypeDefIndex = 45359u;
+    static constexpr ::std::size_t kSize = 0x20u;
+    static constexpr bool kIsOpenGeneric = false;
+    static constexpr ::std::size_t kField_BFPEKOGAALP = 0x10u;
+    static constexpr ::std::size_t kField_FEJIFAIDOMI = 0x14u;
+    static constexpr ::std::size_t kField_HHGKNAAHFHM = 0x18u;
+    static constexpr ::std::uintptr_t kRva__ctor = 0x1E937520u;
+};
+} // namespace offsets
+
+inline static constexpr ::std::uint32_t MFGPOKOCFCJ_TypeDefinitionIndex = 45359u;
+#pragma pack(push, 1)
+class MFGPOKOCFCJ : public ::Il2CppObject {
+public:
+    ::System::Single BFPEKOGAALP; // 0x10
+    ::System::Single FEJIFAIDOMI; // 0x14
+    ::System::Single HHGKNAAHFHM; // 0x18
+    ::std::uint8_t _tail_pad_0x1C[0x4];
+#ifndef UNITYSDK_EXTERNAL_ONLY
+    using Fn__ctor = ::System::Void (*)(void*, const ::MethodInfo*);
+    struct Hook__ctor { static constexpr ::std::uintptr_t rva = 0x1E937520u; static constexpr int slot = -1; static constexpr ::std::string_view name = ".ctor"; using Fn = Fn__ctor; };
+    ::System::Void _ctor(const ::MethodInfo* sdk_method_info = nullptr) {
+        if (!::hIl2Cpp || MFGPOKOCFCJ_CTOR_OFFSET == 0) {
+            return;
+        }
+        auto sdk_fn = reinterpret_cast<::System::Void (*)(void*, const ::MethodInfo*)>(static_cast<::std::uint8_t*>(::hIl2Cpp) + MFGPOKOCFCJ_CTOR_OFFSET);
+        sdk_fn(this, sdk_method_info);
+    }
+#endif // UNITYSDK_EXTERNAL_ONLY
+};
+#pragma pack(pop)
+UNITYSDK_DIAG_PUSH
+static_assert(sizeof(MFGPOKOCFCJ) == 0x20, "MFGPOKOCFCJ size mismatch");
+static_assert(offsetof(MFGPOKOCFCJ, BFPEKOGAALP) == 0x10, "MFGPOKOCFCJ.BFPEKOGAALP offset mismatch");
+static_assert(offsetof(MFGPOKOCFCJ, FEJIFAIDOMI) == 0x14, "MFGPOKOCFCJ.FEJIFAIDOMI offset mismatch");
+static_assert(offsetof(MFGPOKOCFCJ, HHGKNAAHFHM) == 0x18, "MFGPOKOCFCJ.HHGKNAAHFHM offset mismatch");
+UNITYSDK_DIAG_POP

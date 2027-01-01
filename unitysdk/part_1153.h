@@ -1,0 +1,10 @@
+#pragma once
+#include "unitysdk.h"
+#include "fwd.h"
+#include "types/Assembly_CSharp_369ADE/gr/GridFightGameSession.h"
+#include "types/Assembly_CSharp_369ADE/gr/GridFightGameSession__u_u_c.h"
+#include "types/Assembly_CSharp_369ADE/gr/GridFightGameSession__u_u_c_u_22_1.h"
+#include "types/Assembly_CSharp_369ADE/gr/GridFightGameSession__u_u_c_u_DisplayClass49.h"
+#include "types/Assembly_CSharp_369ADE/gr/GridFightGameSession__u_u_c_u_DisplayClass49_5FFECF65.h"
+#include "types/Assembly_CSharp_369ADE/gr/GridFightGameSession__u_u_c_u_DisplayClass50.h"
+#include "types/Assembly_CSharp_369ADE/gr/GridFightGameSession__u_u_c_u_DisplayClass51.h"

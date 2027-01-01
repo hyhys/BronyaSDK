@@ -1,0 +1,39 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/fwd.h"
+
+namespace RPG::GameCore {
+namespace offsets {
+struct PixAirEventType_Offsets {
+    static constexpr ::std::uint32_t kTypeDefIndex = 16840u;
+    static constexpr ::std::size_t kSize = 0x4u;
+    static constexpr bool kIsOpenGeneric = false;
+};
+} // namespace offsets
+
+enum class PixAirEventType : ::System::Int32 {
+    Invalid = 0,
+    EquipmentUse = 4301,
+    GameStart = 4302,
+    OnBurnApplied = 4303,
+    OnDamageApplied = 4304,
+    OnJamApplied = 4305,
+    OnChargeApplied = 4306,
+    OnHasteApplied = 4307,
+    HealthPercentageLowerThan = 4308,
+    OnProjectileHit = 4309,
+    ApplyBurn = 4310,
+    ApplyDamage = 4311,
+    ApplyJam = 4312,
+    ApplyCharge = 4313,
+    ApplyHaste = 4314,
+    OnShieldApplied = 4315,
+    ApplyShield = 4316,
+    OnBoostApplied = 4320,
+    EquipmentInteract = 4317,
+    EquipmentCD = 4318,
+    EquipmentEnchant = 4319,
+    EquipmentSpawned = 4321,
+};
+static_assert(sizeof(PixAirEventType) == 0x4, "PixAirEventType enum size mismatch");
+} // namespace RPG::GameCore

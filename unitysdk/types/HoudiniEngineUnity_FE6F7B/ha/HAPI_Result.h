@@ -1,0 +1,40 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/fwd.h"
+
+namespace HoudiniEngineUnity {
+namespace offsets {
+struct HAPI_Result_Offsets {
+    static constexpr ::std::uint32_t kTypeDefIndex = 42082u;
+    static constexpr ::std::size_t kSize = 0x4u;
+    static constexpr bool kIsOpenGeneric = false;
+};
+} // namespace offsets
+
+enum class HAPI_Result : ::System::Int32 {
+    HAPI_RESULT_SUCCESS = 0,
+    HAPI_RESULT_FAILURE = 1,
+    HAPI_RESULT_ALREADY_INITIALIZED = 2,
+    HAPI_RESULT_NOT_INITIALIZED = 3,
+    HAPI_RESULT_CANT_LOADFILE = 4,
+    HAPI_RESULT_PARM_SET_FAILED = 5,
+    HAPI_RESULT_INVALID_ARGUMENT = 6,
+    HAPI_RESULT_CANT_LOAD_GEO = 7,
+    HAPI_RESULT_CANT_GENERATE_PRESET = 8,
+    HAPI_RESULT_CANT_LOAD_PRESET = 9,
+    HAPI_RESULT_ASSET_DEF_ALREADY_LOADED = 10,
+    HAPI_RESULT_NO_LICENSE_FOUND = 110,
+    HAPI_RESULT_DISALLOWED_NC_LICENSE_FOUND = 120,
+    HAPI_RESULT_DISALLOWED_NC_ASSET_WITH_C_LICENSE = 130,
+    HAPI_RESULT_DISALLOWED_NC_ASSET_WITH_LC_LICENSE = 140,
+    HAPI_RESULT_DISALLOWED_LC_ASSET_WITH_C_LICENSE = 150,
+    HAPI_RESULT_DISALLOWED_HENGINEINDIE_W_3PARTY_PLUGIN = 160,
+    HAPI_RESULT_SHARED_MEMORY_BUFFER_OVERFLOW = 170,
+    HAPI_RESULT_INVALID_SHARED_MEMORY_BUFFER = 180,
+    HAPI_RESULT_ASSET_INVALID = 200,
+    HAPI_RESULT_NODE_INVALID = 210,
+    HAPI_RESULT_USER_INTERRUPTED = 300,
+    HAPI_RESULT_INVALID_SESSION = 400,
+};
+static_assert(sizeof(HAPI_Result) == 0x4, "HAPI_Result enum size mismatch");
+} // namespace HoudiniEngineUnity

@@ -1,0 +1,280 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/fwd.h"
+
+#define SYSTEM_COLLECTIONS_ARRAYLIST_READONLYLIST_CTOR_OFFSET UNITYSDK_OFFSET(0x1E07D5B0)
+#define SYSTEM_COLLECTIONS_ARRAYLIST_READONLYLIST_GET_COUNT_OFFSET UNITYSDK_OFFSET(0x1E081890)
+#define SYSTEM_COLLECTIONS_ARRAYLIST_READONLYLIST_GET_ISREADONLY_OFFSET UNITYSDK_OFFSET(0x1E0819C0)
+#define SYSTEM_COLLECTIONS_ARRAYLIST_READONLYLIST_GET_ISFIXEDSIZE_OFFSET UNITYSDK_OFFSET(0x1E0819D0)
+#define SYSTEM_COLLECTIONS_ARRAYLIST_READONLYLIST_GET_ISSYNCHRONIZED_OFFSET UNITYSDK_OFFSET(0x1E0819E0)
+#define SYSTEM_COLLECTIONS_ARRAYLIST_READONLYLIST_GET_ITEM_OFFSET UNITYSDK_OFFSET(0x1E081B10)
+#define SYSTEM_COLLECTIONS_ARRAYLIST_READONLYLIST_SET_ITEM_OFFSET UNITYSDK_OFFSET(0x1E081C10)
+#define SYSTEM_COLLECTIONS_ARRAYLIST_READONLYLIST_GET_SYNCROOT_OFFSET UNITYSDK_OFFSET(0x1E081C70)
+#define SYSTEM_COLLECTIONS_ARRAYLIST_READONLYLIST_ADD_OFFSET UNITYSDK_OFFSET(0x1E081DA0)
+#define SYSTEM_COLLECTIONS_ARRAYLIST_READONLYLIST_CLEAR_OFFSET UNITYSDK_OFFSET(0x1E081E00)
+#define SYSTEM_COLLECTIONS_ARRAYLIST_READONLYLIST_CONTAINS_OFFSET UNITYSDK_OFFSET(0x1E081E60)
+#define SYSTEM_COLLECTIONS_ARRAYLIST_READONLYLIST_COPYTO_OFFSET UNITYSDK_OFFSET(0x1E081F70)
+#define SYSTEM_COLLECTIONS_ARRAYLIST_READONLYLIST_GETENUMERATOR_OFFSET UNITYSDK_OFFSET(0x1E0820B0)
+#define SYSTEM_COLLECTIONS_ARRAYLIST_READONLYLIST_INDEXOF_OFFSET UNITYSDK_OFFSET(0x1E0821B0)
+#define SYSTEM_COLLECTIONS_ARRAYLIST_READONLYLIST_INSERT_OFFSET UNITYSDK_OFFSET(0x1E0822C0)
+#define SYSTEM_COLLECTIONS_ARRAYLIST_READONLYLIST_REMOVE_OFFSET UNITYSDK_OFFSET(0x1E082320)
+#define SYSTEM_COLLECTIONS_ARRAYLIST_READONLYLIST_REMOVEAT_OFFSET UNITYSDK_OFFSET(0x1E082380)
+
+namespace System::Collections {
+namespace offsets {
+struct ArrayList__ReadOnlyList_Offsets {
+    static constexpr ::std::uint32_t kTypeDefIndex = 1460u;
+    static constexpr ::std::size_t kSize = 0x18u;
+    static constexpr bool kIsOpenGeneric = false;
+    static constexpr ::std::size_t kField__list = 0x10u;
+    static constexpr ::std::uintptr_t kRva__ctor = 0x1E07D5B0u;
+    static constexpr ::std::uintptr_t kRva_get_Count = 0x1E081890u;
+    static constexpr int kSlot_get_Count = 20;
+    static constexpr ::std::uintptr_t kRva_get_IsReadOnly = 0x1E0819C0u;
+    static constexpr int kSlot_get_IsReadOnly = 21;
+    static constexpr ::std::uintptr_t kRva_get_IsFixedSize = 0x1E0819D0u;
+    static constexpr int kSlot_get_IsFixedSize = 22;
+    static constexpr ::std::uintptr_t kRva_get_IsSynchronized = 0x1E0819E0u;
+    static constexpr int kSlot_get_IsSynchronized = 23;
+    static constexpr ::std::uintptr_t kRva_get_Item = 0x1E081B10u;
+    static constexpr int kSlot_get_Item = 24;
+    static constexpr ::std::uintptr_t kRva_set_Item = 0x1E081C10u;
+    static constexpr int kSlot_set_Item = 25;
+    static constexpr ::std::uintptr_t kRva_get_SyncRoot = 0x1E081C70u;
+    static constexpr int kSlot_get_SyncRoot = 26;
+    static constexpr ::std::uintptr_t kRva_Add = 0x1E081DA0u;
+    static constexpr int kSlot_Add = 27;
+    static constexpr ::std::uintptr_t kRva_Clear = 0x1E081E00u;
+    static constexpr int kSlot_Clear = 28;
+    static constexpr ::std::uintptr_t kRva_Contains = 0x1E081E60u;
+    static constexpr int kSlot_Contains = 29;
+    static constexpr ::std::uintptr_t kRva_CopyTo = 0x1E081F70u;
+    static constexpr int kSlot_CopyTo = 30;
+    static constexpr ::std::uintptr_t kRva_GetEnumerator = 0x1E0820B0u;
+    static constexpr int kSlot_GetEnumerator = 31;
+    static constexpr ::std::uintptr_t kRva_IndexOf = 0x1E0821B0u;
+    static constexpr int kSlot_IndexOf = 32;
+    static constexpr ::std::uintptr_t kRva_Insert = 0x1E0822C0u;
+    static constexpr int kSlot_Insert = 33;
+    static constexpr ::std::uintptr_t kRva_Remove = 0x1E082320u;
+    static constexpr int kSlot_Remove = 34;
+    static constexpr ::std::uintptr_t kRva_RemoveAt = 0x1E082380u;
+    static constexpr int kSlot_RemoveAt = 35;
+};
+} // namespace offsets
+
+inline static constexpr ::std::uint32_t ArrayList__ReadOnlyList_TypeDefinitionIndex = 1460u;
+#pragma pack(push, 1)
+class ArrayList__ReadOnlyList : public ::Il2CppObject {
+public:
+    ::System::Collections::IList* _list; // 0x10
+#ifndef UNITYSDK_EXTERNAL_ONLY
+    using Fn__ctor = ::System::Void (*)(void*, ::System::Collections::IList*, const ::MethodInfo*);
+    struct Hook__ctor { static constexpr ::std::uintptr_t rva = 0x1E07D5B0u; static constexpr int slot = -1; static constexpr ::std::string_view name = ".ctor"; using Fn = Fn__ctor; };
+    ::System::Void _ctor(::System::Collections::IList* a1, const ::MethodInfo* sdk_method_info = nullptr) {
+        if (!::hIl2Cpp || SYSTEM_COLLECTIONS_ARRAYLIST_READONLYLIST_CTOR_OFFSET == 0) {
+            return;
+        }
+        auto sdk_fn = reinterpret_cast<::System::Void (*)(void*, ::System::Collections::IList*, const ::MethodInfo*)>(static_cast<::std::uint8_t*>(::hIl2Cpp) + SYSTEM_COLLECTIONS_ARRAYLIST_READONLYLIST_CTOR_OFFSET);
+        sdk_fn(this, a1, sdk_method_info);
+    }
+    using Fn_get_Count = ::System::Int32 (*)(void*, const ::MethodInfo*);
+    struct Hook_get_Count { static constexpr ::std::uintptr_t rva = 0x1E081890u; static constexpr int slot = 20; static constexpr ::std::string_view name = "get_Count"; using Fn = Fn_get_Count; };
+    ::System::Int32 get_Count(const ::MethodInfo* sdk_method_info = nullptr) {
+        if (!::hIl2Cpp || SYSTEM_COLLECTIONS_ARRAYLIST_READONLYLIST_GET_COUNT_OFFSET == 0) {
+            return {};
+        }
+        auto sdk_fn = reinterpret_cast<::System::Int32 (*)(void*, const ::MethodInfo*)>(static_cast<::std::uint8_t*>(::hIl2Cpp) + SYSTEM_COLLECTIONS_ARRAYLIST_READONLYLIST_GET_COUNT_OFFSET);
+        return sdk_fn(this, sdk_method_info);
+    }
+    ::System::Int32 CallVirtual_get_Count() {
+        return ::unitysdk::invoke_virtual<::System::Int32>(reinterpret_cast<::Il2CppObject*>(this), 20);
+    }
+    using Fn_get_IsReadOnly = ::System::Boolean (*)(void*, const ::MethodInfo*);
+    struct Hook_get_IsReadOnly { static constexpr ::std::uintptr_t rva = 0x1E0819C0u; static constexpr int slot = 21; static constexpr ::std::string_view name = "get_IsReadOnly"; using Fn = Fn_get_IsReadOnly; };
+    ::System::Boolean get_IsReadOnly(const ::MethodInfo* sdk_method_info = nullptr) {
+        if (!::hIl2Cpp || SYSTEM_COLLECTIONS_ARRAYLIST_READONLYLIST_GET_ISREADONLY_OFFSET == 0) {
+            return {};
+        }
+        auto sdk_fn = reinterpret_cast<::System::Boolean (*)(void*, const ::MethodInfo*)>(static_cast<::std::uint8_t*>(::hIl2Cpp) + SYSTEM_COLLECTIONS_ARRAYLIST_READONLYLIST_GET_ISREADONLY_OFFSET);
+        return sdk_fn(this, sdk_method_info);
+    }
+    ::System::Boolean CallVirtual_get_IsReadOnly() {
+        return ::unitysdk::invoke_virtual<::System::Boolean>(reinterpret_cast<::Il2CppObject*>(this), 21);
+    }
+    using Fn_get_IsFixedSize = ::System::Boolean (*)(void*, const ::MethodInfo*);
+    struct Hook_get_IsFixedSize { static constexpr ::std::uintptr_t rva = 0x1E0819D0u; static constexpr int slot = 22; static constexpr ::std::string_view name = "get_IsFixedSize"; using Fn = Fn_get_IsFixedSize; };
+    ::System::Boolean get_IsFixedSize(const ::MethodInfo* sdk_method_info = nullptr) {
+        if (!::hIl2Cpp || SYSTEM_COLLECTIONS_ARRAYLIST_READONLYLIST_GET_ISFIXEDSIZE_OFFSET == 0) {
+            return {};
+        }
+        auto sdk_fn = reinterpret_cast<::System::Boolean (*)(void*, const ::MethodInfo*)>(static_cast<::std::uint8_t*>(::hIl2Cpp) + SYSTEM_COLLECTIONS_ARRAYLIST_READONLYLIST_GET_ISFIXEDSIZE_OFFSET);
+        return sdk_fn(this, sdk_method_info);
+    }
+    ::System::Boolean CallVirtual_get_IsFixedSize() {
+        return ::unitysdk::invoke_virtual<::System::Boolean>(reinterpret_cast<::Il2CppObject*>(this), 22);
+    }
+    using Fn_get_IsSynchronized = ::System::Boolean (*)(void*, const ::MethodInfo*);
+    struct Hook_get_IsSynchronized { static constexpr ::std::uintptr_t rva = 0x1E0819E0u; static constexpr int slot = 23; static constexpr ::std::string_view name = "get_IsSynchronized"; using Fn = Fn_get_IsSynchronized; };
+    ::System::Boolean get_IsSynchronized(const ::MethodInfo* sdk_method_info = nullptr) {
+        if (!::hIl2Cpp || SYSTEM_COLLECTIONS_ARRAYLIST_READONLYLIST_GET_ISSYNCHRONIZED_OFFSET == 0) {
+            return {};
+        }
+        auto sdk_fn = reinterpret_cast<::System::Boolean (*)(void*, const ::MethodInfo*)>(static_cast<::std::uint8_t*>(::hIl2Cpp) + SYSTEM_COLLECTIONS_ARRAYLIST_READONLYLIST_GET_ISSYNCHRONIZED_OFFSET);
+        return sdk_fn(this, sdk_method_info);
+    }
+    ::System::Boolean CallVirtual_get_IsSynchronized() {
+        return ::unitysdk::invoke_virtual<::System::Boolean>(reinterpret_cast<::Il2CppObject*>(this), 23);
+    }
+    using Fn_get_Item = ::Il2CppObject* (*)(void*, ::System::Int32, const ::MethodInfo*);
+    struct Hook_get_Item { static constexpr ::std::uintptr_t rva = 0x1E081B10u; static constexpr int slot = 24; static constexpr ::std::string_view name = "get_Item"; using Fn = Fn_get_Item; };
+    ::Il2CppObject* get_Item(::System::Int32 a1, const ::MethodInfo* sdk_method_info = nullptr) {
+        if (!::hIl2Cpp || SYSTEM_COLLECTIONS_ARRAYLIST_READONLYLIST_GET_ITEM_OFFSET == 0) {
+            return nullptr;
+        }
+        auto sdk_fn = reinterpret_cast<::Il2CppObject* (*)(void*, ::System::Int32, const ::MethodInfo*)>(static_cast<::std::uint8_t*>(::hIl2Cpp) + SYSTEM_COLLECTIONS_ARRAYLIST_READONLYLIST_GET_ITEM_OFFSET);
+        return sdk_fn(this, a1, sdk_method_info);
+    }
+    ::Il2CppObject* CallVirtual_get_Item(::System::Int32 a1) {
+        return ::unitysdk::invoke_virtual<::Il2CppObject*>(reinterpret_cast<::Il2CppObject*>(this), 24, a1);
+    }
+    using Fn_set_Item = ::System::Void (*)(void*, ::System::Int32, ::Il2CppObject*, const ::MethodInfo*);
+    struct Hook_set_Item { static constexpr ::std::uintptr_t rva = 0x1E081C10u; static constexpr int slot = 25; static constexpr ::std::string_view name = "set_Item"; using Fn = Fn_set_Item; };
+    ::System::Void set_Item(::System::Int32 a1, ::Il2CppObject* a2, const ::MethodInfo* sdk_method_info = nullptr) {
+        if (!::hIl2Cpp || SYSTEM_COLLECTIONS_ARRAYLIST_READONLYLIST_SET_ITEM_OFFSET == 0) {
+            return;
+        }
+        auto sdk_fn = reinterpret_cast<::System::Void (*)(void*, ::System::Int32, ::Il2CppObject*, const ::MethodInfo*)>(static_cast<::std::uint8_t*>(::hIl2Cpp) + SYSTEM_COLLECTIONS_ARRAYLIST_READONLYLIST_SET_ITEM_OFFSET);
+        sdk_fn(this, a1, a2, sdk_method_info);
+    }
+    ::System::Void CallVirtual_set_Item(::System::Int32 a1, ::Il2CppObject* a2) {
+        return ::unitysdk::invoke_virtual<::System::Void>(reinterpret_cast<::Il2CppObject*>(this), 25, a1, a2);
+    }
+    using Fn_get_SyncRoot = ::Il2CppObject* (*)(void*, const ::MethodInfo*);
+    struct Hook_get_SyncRoot { static constexpr ::std::uintptr_t rva = 0x1E081C70u; static constexpr int slot = 26; static constexpr ::std::string_view name = "get_SyncRoot"; using Fn = Fn_get_SyncRoot; };
+    ::Il2CppObject* get_SyncRoot(const ::MethodInfo* sdk_method_info = nullptr) {
+        if (!::hIl2Cpp || SYSTEM_COLLECTIONS_ARRAYLIST_READONLYLIST_GET_SYNCROOT_OFFSET == 0) {
+            return nullptr;
+        }
+        auto sdk_fn = reinterpret_cast<::Il2CppObject* (*)(void*, const ::MethodInfo*)>(static_cast<::std::uint8_t*>(::hIl2Cpp) + SYSTEM_COLLECTIONS_ARRAYLIST_READONLYLIST_GET_SYNCROOT_OFFSET);
+        return sdk_fn(this, sdk_method_info);
+    }
+    ::Il2CppObject* CallVirtual_get_SyncRoot() {
+        return ::unitysdk::invoke_virtual<::Il2CppObject*>(reinterpret_cast<::Il2CppObject*>(this), 26);
+    }
+    using Fn_Add = ::System::Int32 (*)(void*, ::Il2CppObject*, const ::MethodInfo*);
+    struct Hook_Add { static constexpr ::std::uintptr_t rva = 0x1E081DA0u; static constexpr int slot = 27; static constexpr ::std::string_view name = "Add"; using Fn = Fn_Add; };
+    ::System::Int32 Add(::Il2CppObject* a1, const ::MethodInfo* sdk_method_info = nullptr) {
+        if (!::hIl2Cpp || SYSTEM_COLLECTIONS_ARRAYLIST_READONLYLIST_ADD_OFFSET == 0) {
+            return {};
+        }
+        auto sdk_fn = reinterpret_cast<::System::Int32 (*)(void*, ::Il2CppObject*, const ::MethodInfo*)>(static_cast<::std::uint8_t*>(::hIl2Cpp) + SYSTEM_COLLECTIONS_ARRAYLIST_READONLYLIST_ADD_OFFSET);
+        return sdk_fn(this, a1, sdk_method_info);
+    }
+    ::System::Int32 CallVirtual_Add(::Il2CppObject* a1) {
+        return ::unitysdk::invoke_virtual<::System::Int32>(reinterpret_cast<::Il2CppObject*>(this), 27, a1);
+    }
+    using Fn_Clear = ::System::Void (*)(void*, const ::MethodInfo*);
+    struct Hook_Clear { static constexpr ::std::uintptr_t rva = 0x1E081E00u; static constexpr int slot = 28; static constexpr ::std::string_view name = "Clear"; using Fn = Fn_Clear; };
+    ::System::Void Clear(const ::MethodInfo* sdk_method_info = nullptr) {
+        if (!::hIl2Cpp || SYSTEM_COLLECTIONS_ARRAYLIST_READONLYLIST_CLEAR_OFFSET == 0) {
+            return;
+        }
+        auto sdk_fn = reinterpret_cast<::System::Void (*)(void*, const ::MethodInfo*)>(static_cast<::std::uint8_t*>(::hIl2Cpp) + SYSTEM_COLLECTIONS_ARRAYLIST_READONLYLIST_CLEAR_OFFSET);
+        sdk_fn(this, sdk_method_info);
+    }
+    ::System::Void CallVirtual_Clear() {
+        return ::unitysdk::invoke_virtual<::System::Void>(reinterpret_cast<::Il2CppObject*>(this), 28);
+    }
+    using Fn_Contains = ::System::Boolean (*)(void*, ::Il2CppObject*, const ::MethodInfo*);
+    struct Hook_Contains { static constexpr ::std::uintptr_t rva = 0x1E081E60u; static constexpr int slot = 29; static constexpr ::std::string_view name = "Contains"; using Fn = Fn_Contains; };
+    ::System::Boolean Contains(::Il2CppObject* a1, const ::MethodInfo* sdk_method_info = nullptr) {
+        if (!::hIl2Cpp || SYSTEM_COLLECTIONS_ARRAYLIST_READONLYLIST_CONTAINS_OFFSET == 0) {
+            return {};
+        }
+        auto sdk_fn = reinterpret_cast<::System::Boolean (*)(void*, ::Il2CppObject*, const ::MethodInfo*)>(static_cast<::std::uint8_t*>(::hIl2Cpp) + SYSTEM_COLLECTIONS_ARRAYLIST_READONLYLIST_CONTAINS_OFFSET);
+        return sdk_fn(this, a1, sdk_method_info);
+    }
+    ::System::Boolean CallVirtual_Contains(::Il2CppObject* a1) {
+        return ::unitysdk::invoke_virtual<::System::Boolean>(reinterpret_cast<::Il2CppObject*>(this), 29, a1);
+    }
+    using Fn_CopyTo = ::System::Void (*)(void*, ::System::Array*, ::System::Int32, const ::MethodInfo*);
+    struct Hook_CopyTo { static constexpr ::std::uintptr_t rva = 0x1E081F70u; static constexpr int slot = 30; static constexpr ::std::string_view name = "CopyTo"; using Fn = Fn_CopyTo; };
+    ::System::Void CopyTo(::System::Array* a1, ::System::Int32 a2, const ::MethodInfo* sdk_method_info = nullptr) {
+        if (!::hIl2Cpp || SYSTEM_COLLECTIONS_ARRAYLIST_READONLYLIST_COPYTO_OFFSET == 0) {
+            return;
+        }
+        auto sdk_fn = reinterpret_cast<::System::Void (*)(void*, ::System::Array*, ::System::Int32, const ::MethodInfo*)>(static_cast<::std::uint8_t*>(::hIl2Cpp) + SYSTEM_COLLECTIONS_ARRAYLIST_READONLYLIST_COPYTO_OFFSET);
+        sdk_fn(this, a1, a2, sdk_method_info);
+    }
+    ::System::Void CallVirtual_CopyTo(::System::Array* a1, ::System::Int32 a2) {
+        return ::unitysdk::invoke_virtual<::System::Void>(reinterpret_cast<::Il2CppObject*>(this), 30, a1, a2);
+    }
+    using Fn_GetEnumerator = ::System::Collections::IEnumerator* (*)(void*, const ::MethodInfo*);
+    struct Hook_GetEnumerator { static constexpr ::std::uintptr_t rva = 0x1E0820B0u; static constexpr int slot = 31; static constexpr ::std::string_view name = "GetEnumerator"; using Fn = Fn_GetEnumerator; };
+    ::System::Collections::IEnumerator* GetEnumerator(const ::MethodInfo* sdk_method_info = nullptr) {
+        if (!::hIl2Cpp || SYSTEM_COLLECTIONS_ARRAYLIST_READONLYLIST_GETENUMERATOR_OFFSET == 0) {
+            return nullptr;
+        }
+        auto sdk_fn = reinterpret_cast<::System::Collections::IEnumerator* (*)(void*, const ::MethodInfo*)>(static_cast<::std::uint8_t*>(::hIl2Cpp) + SYSTEM_COLLECTIONS_ARRAYLIST_READONLYLIST_GETENUMERATOR_OFFSET);
+        return sdk_fn(this, sdk_method_info);
+    }
+    ::System::Collections::IEnumerator* CallVirtual_GetEnumerator() {
+        return ::unitysdk::invoke_virtual<::System::Collections::IEnumerator*>(reinterpret_cast<::Il2CppObject*>(this), 31);
+    }
+    using Fn_IndexOf = ::System::Int32 (*)(void*, ::Il2CppObject*, const ::MethodInfo*);
+    struct Hook_IndexOf { static constexpr ::std::uintptr_t rva = 0x1E0821B0u; static constexpr int slot = 32; static constexpr ::std::string_view name = "IndexOf"; using Fn = Fn_IndexOf; };
+    ::System::Int32 IndexOf(::Il2CppObject* a1, const ::MethodInfo* sdk_method_info = nullptr) {
+        if (!::hIl2Cpp || SYSTEM_COLLECTIONS_ARRAYLIST_READONLYLIST_INDEXOF_OFFSET == 0) {
+            return {};
+        }
+        auto sdk_fn = reinterpret_cast<::System::Int32 (*)(void*, ::Il2CppObject*, const ::MethodInfo*)>(static_cast<::std::uint8_t*>(::hIl2Cpp) + SYSTEM_COLLECTIONS_ARRAYLIST_READONLYLIST_INDEXOF_OFFSET);
+        return sdk_fn(this, a1, sdk_method_info);
+    }
+    ::System::Int32 CallVirtual_IndexOf(::Il2CppObject* a1) {
+        return ::unitysdk::invoke_virtual<::System::Int32>(reinterpret_cast<::Il2CppObject*>(this), 32, a1);
+    }
+    using Fn_Insert = ::System::Void (*)(void*, ::System::Int32, ::Il2CppObject*, const ::MethodInfo*);
+    struct Hook_Insert { static constexpr ::std::uintptr_t rva = 0x1E0822C0u; static constexpr int slot = 33; static constexpr ::std::string_view name = "Insert"; using Fn = Fn_Insert; };
+    ::System::Void Insert(::System::Int32 a1, ::Il2CppObject* a2, const ::MethodInfo* sdk_method_info = nullptr) {
+        if (!::hIl2Cpp || SYSTEM_COLLECTIONS_ARRAYLIST_READONLYLIST_INSERT_OFFSET == 0) {
+            return;
+        }
+        auto sdk_fn = reinterpret_cast<::System::Void (*)(void*, ::System::Int32, ::Il2CppObject*, const ::MethodInfo*)>(static_cast<::std::uint8_t*>(::hIl2Cpp) + SYSTEM_COLLECTIONS_ARRAYLIST_READONLYLIST_INSERT_OFFSET);
+        sdk_fn(this, a1, a2, sdk_method_info);
+    }
+    ::System::Void CallVirtual_Insert(::System::Int32 a1, ::Il2CppObject* a2) {
+        return ::unitysdk::invoke_virtual<::System::Void>(reinterpret_cast<::Il2CppObject*>(this), 33, a1, a2);
+    }
+    using Fn_Remove = ::System::Void (*)(void*, ::Il2CppObject*, const ::MethodInfo*);
+    struct Hook_Remove { static constexpr ::std::uintptr_t rva = 0x1E082320u; static constexpr int slot = 34; static constexpr ::std::string_view name = "Remove"; using Fn = Fn_Remove; };
+    ::System::Void Remove(::Il2CppObject* a1, const ::MethodInfo* sdk_method_info = nullptr) {
+        if (!::hIl2Cpp || SYSTEM_COLLECTIONS_ARRAYLIST_READONLYLIST_REMOVE_OFFSET == 0) {
+            return;
+        }
+        auto sdk_fn = reinterpret_cast<::System::Void (*)(void*, ::Il2CppObject*, const ::MethodInfo*)>(static_cast<::std::uint8_t*>(::hIl2Cpp) + SYSTEM_COLLECTIONS_ARRAYLIST_READONLYLIST_REMOVE_OFFSET);
+        sdk_fn(this, a1, sdk_method_info);
+    }
+    ::System::Void CallVirtual_Remove(::Il2CppObject* a1) {
+        return ::unitysdk::invoke_virtual<::System::Void>(reinterpret_cast<::Il2CppObject*>(this), 34, a1);
+    }
+    using Fn_RemoveAt = ::System::Void (*)(void*, ::System::Int32, const ::MethodInfo*);
+    struct Hook_RemoveAt { static constexpr ::std::uintptr_t rva = 0x1E082380u; static constexpr int slot = 35; static constexpr ::std::string_view name = "RemoveAt"; using Fn = Fn_RemoveAt; };
+    ::System::Void RemoveAt(::System::Int32 a1, const ::MethodInfo* sdk_method_info = nullptr) {
+        if (!::hIl2Cpp || SYSTEM_COLLECTIONS_ARRAYLIST_READONLYLIST_REMOVEAT_OFFSET == 0) {
+            return;
+        }
+        auto sdk_fn = reinterpret_cast<::System::Void (*)(void*, ::System::Int32, const ::MethodInfo*)>(static_cast<::std::uint8_t*>(::hIl2Cpp) + SYSTEM_COLLECTIONS_ARRAYLIST_READONLYLIST_REMOVEAT_OFFSET);
+        sdk_fn(this, a1, sdk_method_info);
+    }
+    ::System::Void CallVirtual_RemoveAt(::System::Int32 a1) {
+        return ::unitysdk::invoke_virtual<::System::Void>(reinterpret_cast<::Il2CppObject*>(this), 35, a1);
+    }
+#endif // UNITYSDK_EXTERNAL_ONLY
+};
+#pragma pack(pop)
+UNITYSDK_DIAG_PUSH
+static_assert(sizeof(ArrayList__ReadOnlyList) == 0x18, "ArrayList__ReadOnlyList size mismatch");
+static_assert(offsetof(ArrayList__ReadOnlyList, _list) == 0x10, "ArrayList__ReadOnlyList._list offset mismatch");
+UNITYSDK_DIAG_POP
+} // namespace System::Collections

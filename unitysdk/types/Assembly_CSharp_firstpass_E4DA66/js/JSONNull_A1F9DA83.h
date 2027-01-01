@@ -1,0 +1,219 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/fwd.h"
+#include "unitysdk/types/Assembly_CSharp_firstpass_E4DA66/js/JSONNode_23E5F175.h"
+#include "unitysdk/types/Assembly_CSharp_firstpass_E4DA66/js/JSONNode__Enumerator_2FE7DB48.h"
+
+#define CODABLE_JSONNULL_CTOR_OFFSET UNITYSDK_OFFSET(0xB8AD8B0)
+#define CODABLE_JSONNULL_CCTOR_OFFSET UNITYSDK_OFFSET(0xB8ADA00)
+#define CODABLE_JSONNULL_CREATEORGET_OFFSET UNITYSDK_OFFSET(0xB8A7610)
+#define CODABLE_JSONNULL_GET_TAG_OFFSET UNITYSDK_OFFSET(0xB8AD8C0)
+#define CODABLE_JSONNULL_GET_ISNULL_OFFSET UNITYSDK_OFFSET(0xB8AD8D0)
+#define CODABLE_JSONNULL_GETENUMERATOR_OFFSET UNITYSDK_OFFSET(0xB8AD8E0)
+#define CODABLE_JSONNULL_GET_VALUE_OFFSET UNITYSDK_OFFSET(0xB8AD900)
+#define CODABLE_JSONNULL_SET_VALUE_OFFSET UNITYSDK_OFFSET(0xB8AD910)
+#define CODABLE_JSONNULL_GET_ASBOOL_OFFSET UNITYSDK_OFFSET(0xB8AD920)
+#define CODABLE_JSONNULL_SET_ASBOOL_OFFSET UNITYSDK_OFFSET(0xB8AD930)
+#define CODABLE_JSONNULL_EQUALS_OFFSET UNITYSDK_OFFSET(0xB8AD940)
+#define CODABLE_JSONNULL_GETHASHCODE_OFFSET UNITYSDK_OFFSET(0xB8AD9C0)
+#define CODABLE_JSONNULL_WRITETOSTRINGBUILDER_OFFSET UNITYSDK_OFFSET(0xB8AD9D0)
+
+namespace Codable {
+namespace offsets {
+struct JSONNull_Offsets {
+    static constexpr ::std::uint32_t kTypeDefIndex = 47941u;
+    static constexpr ::std::size_t kSize = 0x10u;
+    static constexpr bool kIsOpenGeneric = false;
+    static constexpr ::std::uint32_t kStatic_m_StaticInstance = 0x62C50u;
+    static constexpr ::std::uint32_t kStatic_reuseSameInstance = 0x148F0u;
+    static constexpr ::std::uintptr_t kRva__ctor = 0xB8AD8B0u;
+    static constexpr ::std::uintptr_t kRva__cctor = 0xB8ADA00u;
+    static constexpr ::std::uintptr_t kRva_CreateOrGet = 0xB8A7610u;
+    static constexpr ::std::uintptr_t kRva_get_Tag = 0xB8AD8C0u;
+    static constexpr int kSlot_get_Tag = 4;
+    static constexpr ::std::uintptr_t kRva_get_IsNull = 0xB8AD8D0u;
+    static constexpr int kSlot_get_IsNull = 15;
+    static constexpr ::std::uintptr_t kRva_GetEnumerator = 0xB8AD8E0u;
+    static constexpr int kSlot_GetEnumerator = 28;
+    static constexpr ::std::uintptr_t kRva_get_Value = 0xB8AD900u;
+    static constexpr int kSlot_get_Value = 9;
+    static constexpr ::std::uintptr_t kRva_set_Value = 0xB8AD910u;
+    static constexpr int kSlot_set_Value = 10;
+    static constexpr ::std::uintptr_t kRva_get_AsBool = 0xB8AD920u;
+    static constexpr int kSlot_get_AsBool = 35;
+    static constexpr ::std::uintptr_t kRva_set_AsBool = 0xB8AD930u;
+    static constexpr int kSlot_set_AsBool = 36;
+    static constexpr ::std::uintptr_t kRva_Equals = 0xB8AD940u;
+    static constexpr int kSlot_Equals = 0;
+    static constexpr ::std::uintptr_t kRva_GetHashCode = 0xB8AD9C0u;
+    static constexpr int kSlot_GetHashCode = 2;
+    static constexpr ::std::uintptr_t kRva_WriteToStringBuilder = 0xB8AD9D0u;
+    static constexpr int kSlot_WriteToStringBuilder = 27;
+};
+} // namespace offsets
+
+inline static constexpr ::std::uint32_t JSONNull_TypeDefinitionIndex = 47941u;
+#pragma pack(push, 1)
+class JSONNull : public ::Codable::JSONNode {
+public:
+#ifndef UNITYSDK_EXTERNAL_ONLY
+    [[nodiscard]] static ::Codable::JSONNull** StaticGet_m_StaticInstance() noexcept {
+        return reinterpret_cast<::Codable::JSONNull**>(::Il2CppClass::GetStaticFieldFromIndex(JSONNull_TypeDefinitionIndex, 0x62C50u));
+    }
+    [[nodiscard]] static ::System::Boolean* StaticGet_reuseSameInstance() noexcept {
+        return reinterpret_cast<::System::Boolean*>(::Il2CppClass::GetStaticFieldFromIndex(JSONNull_TypeDefinitionIndex, 0x148F0u));
+    }
+    using Fn__ctor = ::System::Void (*)(void*, const ::MethodInfo*);
+    struct Hook__ctor { static constexpr ::std::uintptr_t rva = 0xB8AD8B0u; static constexpr int slot = -1; static constexpr ::std::string_view name = ".ctor"; using Fn = Fn__ctor; };
+    ::System::Void _ctor(const ::MethodInfo* sdk_method_info = nullptr) {
+        if (!::hIl2Cpp || CODABLE_JSONNULL_CTOR_OFFSET == 0) {
+            return;
+        }
+        auto sdk_fn = reinterpret_cast<::System::Void (*)(void*, const ::MethodInfo*)>(static_cast<::std::uint8_t*>(::hIl2Cpp) + CODABLE_JSONNULL_CTOR_OFFSET);
+        sdk_fn(this, sdk_method_info);
+    }
+    using Fn__cctor = ::System::Void (*)(const ::MethodInfo*);
+    struct Hook__cctor { static constexpr ::std::uintptr_t rva = 0xB8ADA00u; static constexpr int slot = -1; static constexpr ::std::string_view name = ".cctor"; using Fn = Fn__cctor; };
+    static ::System::Void _cctor(const ::MethodInfo* sdk_method_info = nullptr) {
+        if (!::hIl2Cpp || CODABLE_JSONNULL_CCTOR_OFFSET == 0) {
+            return;
+        }
+        auto sdk_fn = reinterpret_cast<::System::Void (*)(const ::MethodInfo*)>(static_cast<::std::uint8_t*>(::hIl2Cpp) + CODABLE_JSONNULL_CCTOR_OFFSET);
+        sdk_fn(sdk_method_info);
+    }
+    using Fn_CreateOrGet = ::Codable::JSONNull* (*)(const ::MethodInfo*);
+    struct Hook_CreateOrGet { static constexpr ::std::uintptr_t rva = 0xB8A7610u; static constexpr int slot = -1; static constexpr ::std::string_view name = "CreateOrGet"; using Fn = Fn_CreateOrGet; };
+    static ::Codable::JSONNull* CreateOrGet(const ::MethodInfo* sdk_method_info = nullptr) {
+        if (!::hIl2Cpp || CODABLE_JSONNULL_CREATEORGET_OFFSET == 0) {
+            return nullptr;
+        }
+        auto sdk_fn = reinterpret_cast<::Codable::JSONNull* (*)(const ::MethodInfo*)>(static_cast<::std::uint8_t*>(::hIl2Cpp) + CODABLE_JSONNULL_CREATEORGET_OFFSET);
+        return sdk_fn(sdk_method_info);
+    }
+    using Fn_get_Tag = ::Codable::JSONNodeType (*)(void*, const ::MethodInfo*);
+    struct Hook_get_Tag { static constexpr ::std::uintptr_t rva = 0xB8AD8C0u; static constexpr int slot = 4; static constexpr ::std::string_view name = "get_Tag"; using Fn = Fn_get_Tag; };
+    ::Codable::JSONNodeType get_Tag(const ::MethodInfo* sdk_method_info = nullptr) {
+        if (!::hIl2Cpp || CODABLE_JSONNULL_GET_TAG_OFFSET == 0) {
+            return {};
+        }
+        auto sdk_fn = reinterpret_cast<::Codable::JSONNodeType (*)(void*, const ::MethodInfo*)>(static_cast<::std::uint8_t*>(::hIl2Cpp) + CODABLE_JSONNULL_GET_TAG_OFFSET);
+        return sdk_fn(this, sdk_method_info);
+    }
+    ::Codable::JSONNodeType CallVirtual_get_Tag() {
+        return ::unitysdk::invoke_virtual<::Codable::JSONNodeType>(reinterpret_cast<::Il2CppObject*>(this), 4);
+    }
+    using Fn_get_IsNull = ::System::Boolean (*)(void*, const ::MethodInfo*);
+    struct Hook_get_IsNull { static constexpr ::std::uintptr_t rva = 0xB8AD8D0u; static constexpr int slot = 15; static constexpr ::std::string_view name = "get_IsNull"; using Fn = Fn_get_IsNull; };
+    ::System::Boolean get_IsNull(const ::MethodInfo* sdk_method_info = nullptr) {
+        if (!::hIl2Cpp || CODABLE_JSONNULL_GET_ISNULL_OFFSET == 0) {
+            return {};
+        }
+        auto sdk_fn = reinterpret_cast<::System::Boolean (*)(void*, const ::MethodInfo*)>(static_cast<::std::uint8_t*>(::hIl2Cpp) + CODABLE_JSONNULL_GET_ISNULL_OFFSET);
+        return sdk_fn(this, sdk_method_info);
+    }
+    ::System::Boolean CallVirtual_get_IsNull() {
+        return ::unitysdk::invoke_virtual<::System::Boolean>(reinterpret_cast<::Il2CppObject*>(this), 15);
+    }
+    using Fn_GetEnumerator = ::Codable::JSONNode__Enumerator (*)(void*, const ::MethodInfo*);
+    struct Hook_GetEnumerator { static constexpr ::std::uintptr_t rva = 0xB8AD8E0u; static constexpr int slot = 28; static constexpr ::std::string_view name = "GetEnumerator"; using Fn = Fn_GetEnumerator; };
+    ::Codable::JSONNode__Enumerator GetEnumerator(const ::MethodInfo* sdk_method_info = nullptr) {
+        if (!::hIl2Cpp || CODABLE_JSONNULL_GETENUMERATOR_OFFSET == 0) {
+            return {};
+        }
+        auto sdk_fn = reinterpret_cast<::Codable::JSONNode__Enumerator (*)(void*, const ::MethodInfo*)>(static_cast<::std::uint8_t*>(::hIl2Cpp) + CODABLE_JSONNULL_GETENUMERATOR_OFFSET);
+        return sdk_fn(this, sdk_method_info);
+    }
+    ::Codable::JSONNode__Enumerator CallVirtual_GetEnumerator() {
+        return ::unitysdk::invoke_virtual<::Codable::JSONNode__Enumerator>(reinterpret_cast<::Il2CppObject*>(this), 28);
+    }
+    using Fn_get_Value = ::System::String* (*)(void*, const ::MethodInfo*);
+    struct Hook_get_Value { static constexpr ::std::uintptr_t rva = 0xB8AD900u; static constexpr int slot = 9; static constexpr ::std::string_view name = "get_Value"; using Fn = Fn_get_Value; };
+    ::System::String* get_Value(const ::MethodInfo* sdk_method_info = nullptr) {
+        if (!::hIl2Cpp || CODABLE_JSONNULL_GET_VALUE_OFFSET == 0) {
+            return nullptr;
+        }
+        auto sdk_fn = reinterpret_cast<::System::String* (*)(void*, const ::MethodInfo*)>(static_cast<::std::uint8_t*>(::hIl2Cpp) + CODABLE_JSONNULL_GET_VALUE_OFFSET);
+        return sdk_fn(this, sdk_method_info);
+    }
+    ::System::String* CallVirtual_get_Value() {
+        return ::unitysdk::invoke_virtual<::System::String*>(reinterpret_cast<::Il2CppObject*>(this), 9);
+    }
+    using Fn_set_Value = ::System::Void (*)(void*, ::System::String*, const ::MethodInfo*);
+    struct Hook_set_Value { static constexpr ::std::uintptr_t rva = 0xB8AD910u; static constexpr int slot = 10; static constexpr ::std::string_view name = "set_Value"; using Fn = Fn_set_Value; };
+    ::System::Void set_Value(::System::String* a1, const ::MethodInfo* sdk_method_info = nullptr) {
+        if (!::hIl2Cpp || CODABLE_JSONNULL_SET_VALUE_OFFSET == 0) {
+            return;
+        }
+        auto sdk_fn = reinterpret_cast<::System::Void (*)(void*, ::System::String*, const ::MethodInfo*)>(static_cast<::std::uint8_t*>(::hIl2Cpp) + CODABLE_JSONNULL_SET_VALUE_OFFSET);
+        sdk_fn(this, a1, sdk_method_info);
+    }
+    ::System::Void CallVirtual_set_Value(::System::String* a1) {
+        return ::unitysdk::invoke_virtual<::System::Void>(reinterpret_cast<::Il2CppObject*>(this), 10, a1);
+    }
+    using Fn_get_AsBool = ::System::Boolean (*)(void*, const ::MethodInfo*);
+    struct Hook_get_AsBool { static constexpr ::std::uintptr_t rva = 0xB8AD920u; static constexpr int slot = 35; static constexpr ::std::string_view name = "get_AsBool"; using Fn = Fn_get_AsBool; };
+    ::System::Boolean get_AsBool(const ::MethodInfo* sdk_method_info = nullptr) {
+        if (!::hIl2Cpp || CODABLE_JSONNULL_GET_ASBOOL_OFFSET == 0) {
+            return {};
+        }
+        auto sdk_fn = reinterpret_cast<::System::Boolean (*)(void*, const ::MethodInfo*)>(static_cast<::std::uint8_t*>(::hIl2Cpp) + CODABLE_JSONNULL_GET_ASBOOL_OFFSET);
+        return sdk_fn(this, sdk_method_info);
+    }
+    ::System::Boolean CallVirtual_get_AsBool() {
+        return ::unitysdk::invoke_virtual<::System::Boolean>(reinterpret_cast<::Il2CppObject*>(this), 35);
+    }
+    using Fn_set_AsBool = ::System::Void (*)(void*, ::System::Boolean, const ::MethodInfo*);
+    struct Hook_set_AsBool { static constexpr ::std::uintptr_t rva = 0xB8AD930u; static constexpr int slot = 36; static constexpr ::std::string_view name = "set_AsBool"; using Fn = Fn_set_AsBool; };
+    ::System::Void set_AsBool(::System::Boolean a1, const ::MethodInfo* sdk_method_info = nullptr) {
+        if (!::hIl2Cpp || CODABLE_JSONNULL_SET_ASBOOL_OFFSET == 0) {
+            return;
+        }
+        auto sdk_fn = reinterpret_cast<::System::Void (*)(void*, ::System::Boolean, const ::MethodInfo*)>(static_cast<::std::uint8_t*>(::hIl2Cpp) + CODABLE_JSONNULL_SET_ASBOOL_OFFSET);
+        sdk_fn(this, a1, sdk_method_info);
+    }
+    ::System::Void CallVirtual_set_AsBool(::System::Boolean a1) {
+        return ::unitysdk::invoke_virtual<::System::Void>(reinterpret_cast<::Il2CppObject*>(this), 36, a1);
+    }
+    using Fn_Equals = ::System::Boolean (*)(void*, ::Il2CppObject*, const ::MethodInfo*);
+    struct Hook_Equals { static constexpr ::std::uintptr_t rva = 0xB8AD940u; static constexpr int slot = 0; static constexpr ::std::string_view name = "Equals"; using Fn = Fn_Equals; };
+    ::System::Boolean Equals(::Il2CppObject* a1, const ::MethodInfo* sdk_method_info = nullptr) {
+        if (!::hIl2Cpp || CODABLE_JSONNULL_EQUALS_OFFSET == 0) {
+            return {};
+        }
+        auto sdk_fn = reinterpret_cast<::System::Boolean (*)(void*, ::Il2CppObject*, const ::MethodInfo*)>(static_cast<::std::uint8_t*>(::hIl2Cpp) + CODABLE_JSONNULL_EQUALS_OFFSET);
+        return sdk_fn(this, a1, sdk_method_info);
+    }
+    ::System::Boolean CallVirtual_Equals(::Il2CppObject* a1) {
+        return ::unitysdk::invoke_virtual<::System::Boolean>(reinterpret_cast<::Il2CppObject*>(this), 0, a1);
+    }
+    using Fn_GetHashCode = ::System::Int32 (*)(void*, const ::MethodInfo*);
+    struct Hook_GetHashCode { static constexpr ::std::uintptr_t rva = 0xB8AD9C0u; static constexpr int slot = 2; static constexpr ::std::string_view name = "GetHashCode"; using Fn = Fn_GetHashCode; };
+    ::System::Int32 GetHashCode(const ::MethodInfo* sdk_method_info = nullptr) {
+        if (!::hIl2Cpp || CODABLE_JSONNULL_GETHASHCODE_OFFSET == 0) {
+            return {};
+        }
+        auto sdk_fn = reinterpret_cast<::System::Int32 (*)(void*, const ::MethodInfo*)>(static_cast<::std::uint8_t*>(::hIl2Cpp) + CODABLE_JSONNULL_GETHASHCODE_OFFSET);
+        return sdk_fn(this, sdk_method_info);
+    }
+    ::System::Int32 CallVirtual_GetHashCode() {
+        return ::unitysdk::invoke_virtual<::System::Int32>(reinterpret_cast<::Il2CppObject*>(this), 2);
+    }
+    using Fn_WriteToStringBuilder = ::System::Void (*)(void*, ::System::Text::StringBuilder*, ::System::Int32, ::System::Int32, ::Codable::JSONTextMode, const ::MethodInfo*);
+    struct Hook_WriteToStringBuilder { static constexpr ::std::uintptr_t rva = 0xB8AD9D0u; static constexpr int slot = 27; static constexpr ::std::string_view name = "WriteToStringBuilder"; using Fn = Fn_WriteToStringBuilder; };
+    ::System::Void WriteToStringBuilder(::System::Text::StringBuilder* a1, ::System::Int32 a2, ::System::Int32 a3, ::Codable::JSONTextMode a4, const ::MethodInfo* sdk_method_info = nullptr) {
+        if (!::hIl2Cpp || CODABLE_JSONNULL_WRITETOSTRINGBUILDER_OFFSET == 0) {
+            return;
+        }
+        auto sdk_fn = reinterpret_cast<::System::Void (*)(void*, ::System::Text::StringBuilder*, ::System::Int32, ::System::Int32, ::Codable::JSONTextMode, const ::MethodInfo*)>(static_cast<::std::uint8_t*>(::hIl2Cpp) + CODABLE_JSONNULL_WRITETOSTRINGBUILDER_OFFSET);
+        sdk_fn(this, a1, a2, a3, a4, sdk_method_info);
+    }
+    ::System::Void CallVirtual_WriteToStringBuilder(::System::Text::StringBuilder* a1, ::System::Int32 a2, ::System::Int32 a3, ::Codable::JSONTextMode a4) {
+        return ::unitysdk::invoke_virtual<::System::Void>(reinterpret_cast<::Il2CppObject*>(this), 27, a1, a2, a3, a4);
+    }
+#endif // UNITYSDK_EXTERNAL_ONLY
+};
+#pragma pack(pop)
+UNITYSDK_DIAG_PUSH
+static_assert(sizeof(JSONNull) == 0x10, "JSONNull size mismatch");
+UNITYSDK_DIAG_POP
+} // namespace Codable

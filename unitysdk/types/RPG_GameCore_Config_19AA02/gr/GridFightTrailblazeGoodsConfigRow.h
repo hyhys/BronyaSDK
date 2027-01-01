@@ -1,0 +1,86 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/fwd.h"
+#include "unitysdk/types/RPG_GameCore_Config_19AA02/gr/GridFightTrailblazeGoodsType.h"
+#include "unitysdk/types/RPG_GameCore_Foundation_E0583D/te/TextID.h"
+
+#define RPG_GAMECORE_GRIDFIGHTTRAILBLAZEGOODSCONFIGROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1F832BD0)
+#define RPG_GAMECORE_GRIDFIGHTTRAILBLAZEGOODSCONFIGROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F8326F0)
+
+namespace RPG::GameCore {
+namespace offsets {
+struct GridFightTrailblazeGoodsConfigRow_Offsets {
+    static constexpr ::std::uint32_t kTypeDefIndex = 14216u;
+    static constexpr ::std::size_t kSize = 0x78u;
+    static constexpr bool kIsOpenGeneric = false;
+    static constexpr ::std::size_t kField_ParamList = 0x10u;
+    static constexpr ::std::size_t kField_EffectParamList = 0x18u;
+    static constexpr ::std::size_t kField_JsonPath = 0x20u;
+    static constexpr ::std::size_t kField_Desc = 0x28u;
+    static constexpr ::std::size_t kField_Icon = 0x30u;
+    static constexpr ::std::size_t kField_TrailGoodDesc = 0x38u;
+    static constexpr ::std::size_t kField_Type = 0x48u;
+    static constexpr ::std::size_t kField_Cost = 0x4Cu;
+    static constexpr ::std::size_t kField_TrailGoodSimpleDesc = 0x50u;
+    static constexpr ::std::size_t kField_ID = 0x60u;
+    static constexpr ::std::size_t kField_FatherGoodID = 0x64u;
+    static constexpr ::std::size_t kField_TrailGoodTitle = 0x68u;
+    static constexpr ::std::uintptr_t kRva__ctor = 0x1F832BD0u;
+    static constexpr ::std::uintptr_t kRva_FromBinary = 0x1F8326F0u;
+};
+} // namespace offsets
+
+inline static constexpr ::std::uint32_t GridFightTrailblazeGoodsConfigRow_TypeDefinitionIndex = 14216u;
+#pragma pack(push, 1)
+class GridFightTrailblazeGoodsConfigRow : public ::Il2CppObject {
+public:
+    ::Il2CppArray<::System::UInt32>* ParamList; // 0x10
+    ::Il2CppArray<::RPG::GameCore::FixPoint>* EffectParamList; // 0x18
+    ::System::String* JsonPath; // 0x20
+    ::System::String* Desc; // 0x28
+    ::System::String* Icon; // 0x30
+    ::RPG::Client::TextID TrailGoodDesc; // 0x38
+    ::RPG::GameCore::GridFightTrailblazeGoodsType Type; // 0x48
+    ::System::UInt32 Cost; // 0x4C
+    ::RPG::Client::TextID TrailGoodSimpleDesc; // 0x50
+    ::System::UInt32 ID; // 0x60
+    ::System::UInt32 FatherGoodID; // 0x64
+    ::RPG::Client::TextID TrailGoodTitle; // 0x68
+#ifndef UNITYSDK_EXTERNAL_ONLY
+    using Fn__ctor = ::System::Void (*)(void*, const ::MethodInfo*);
+    struct Hook__ctor { static constexpr ::std::uintptr_t rva = 0x1F832BD0u; static constexpr int slot = -1; static constexpr ::std::string_view name = ".ctor"; using Fn = Fn__ctor; };
+    ::System::Void _ctor(const ::MethodInfo* sdk_method_info = nullptr) {
+        if (!::hIl2Cpp || RPG_GAMECORE_GRIDFIGHTTRAILBLAZEGOODSCONFIGROW_CTOR_OFFSET == 0) {
+            return;
+        }
+        auto sdk_fn = reinterpret_cast<::System::Void (*)(void*, const ::MethodInfo*)>(static_cast<::std::uint8_t*>(::hIl2Cpp) + RPG_GAMECORE_GRIDFIGHTTRAILBLAZEGOODSCONFIGROW_CTOR_OFFSET);
+        sdk_fn(this, sdk_method_info);
+    }
+    using Fn_FromBinary = ::System::Void (*)(::FCOEMCEDLNL*, ::RPG::GameCore::GridFightTrailblazeGoodsConfigRow**, const ::MethodInfo*);
+    struct Hook_FromBinary { static constexpr ::std::uintptr_t rva = 0x1F8326F0u; static constexpr int slot = -1; static constexpr ::std::string_view name = "FromBinary"; using Fn = Fn_FromBinary; };
+    static ::System::Void FromBinary(::FCOEMCEDLNL* a1, ::RPG::GameCore::GridFightTrailblazeGoodsConfigRow** a2, const ::MethodInfo* sdk_method_info = nullptr) {
+        if (!::hIl2Cpp || RPG_GAMECORE_GRIDFIGHTTRAILBLAZEGOODSCONFIGROW_FROMBINARY_OFFSET == 0) {
+            return;
+        }
+        auto sdk_fn = reinterpret_cast<::System::Void (*)(::FCOEMCEDLNL*, ::RPG::GameCore::GridFightTrailblazeGoodsConfigRow**, const ::MethodInfo*)>(static_cast<::std::uint8_t*>(::hIl2Cpp) + RPG_GAMECORE_GRIDFIGHTTRAILBLAZEGOODSCONFIGROW_FROMBINARY_OFFSET);
+        sdk_fn(a1, a2, sdk_method_info);
+    }
+#endif // UNITYSDK_EXTERNAL_ONLY
+};
+#pragma pack(pop)
+UNITYSDK_DIAG_PUSH
+static_assert(sizeof(GridFightTrailblazeGoodsConfigRow) == 0x78, "GridFightTrailblazeGoodsConfigRow size mismatch");
+static_assert(offsetof(GridFightTrailblazeGoodsConfigRow, ParamList) == 0x10, "GridFightTrailblazeGoodsConfigRow.ParamList offset mismatch");
+static_assert(offsetof(GridFightTrailblazeGoodsConfigRow, EffectParamList) == 0x18, "GridFightTrailblazeGoodsConfigRow.EffectParamList offset mismatch");
+static_assert(offsetof(GridFightTrailblazeGoodsConfigRow, JsonPath) == 0x20, "GridFightTrailblazeGoodsConfigRow.JsonPath offset mismatch");
+static_assert(offsetof(GridFightTrailblazeGoodsConfigRow, Desc) == 0x28, "GridFightTrailblazeGoodsConfigRow.Desc offset mismatch");
+static_assert(offsetof(GridFightTrailblazeGoodsConfigRow, Icon) == 0x30, "GridFightTrailblazeGoodsConfigRow.Icon offset mismatch");
+static_assert(offsetof(GridFightTrailblazeGoodsConfigRow, TrailGoodDesc) == 0x38, "GridFightTrailblazeGoodsConfigRow.TrailGoodDesc offset mismatch");
+static_assert(offsetof(GridFightTrailblazeGoodsConfigRow, Type) == 0x48, "GridFightTrailblazeGoodsConfigRow.Type offset mismatch");
+static_assert(offsetof(GridFightTrailblazeGoodsConfigRow, Cost) == 0x4C, "GridFightTrailblazeGoodsConfigRow.Cost offset mismatch");
+static_assert(offsetof(GridFightTrailblazeGoodsConfigRow, TrailGoodSimpleDesc) == 0x50, "GridFightTrailblazeGoodsConfigRow.TrailGoodSimpleDesc offset mismatch");
+static_assert(offsetof(GridFightTrailblazeGoodsConfigRow, ID) == 0x60, "GridFightTrailblazeGoodsConfigRow.ID offset mismatch");
+static_assert(offsetof(GridFightTrailblazeGoodsConfigRow, FatherGoodID) == 0x64, "GridFightTrailblazeGoodsConfigRow.FatherGoodID offset mismatch");
+static_assert(offsetof(GridFightTrailblazeGoodsConfigRow, TrailGoodTitle) == 0x68, "GridFightTrailblazeGoodsConfigRow.TrailGoodTitle offset mismatch");
+UNITYSDK_DIAG_POP
+} // namespace RPG::GameCore

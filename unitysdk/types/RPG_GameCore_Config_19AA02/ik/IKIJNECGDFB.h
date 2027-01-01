@@ -1,0 +1,67 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/fwd.h"
+#include "unitysdk/types/RPG_GameCore_Config_19AA02/ta/TaskConfig.h"
+
+#define IKIJNECGDFB_CTOR_OFFSET UNITYSDK_OFFSET(0x1EF8AEC0)
+#define IKIJNECGDFB_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EF8AE90)
+#define IKIJNECGDFB_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1EF8AED0)
+
+namespace offsets {
+struct IKIJNECGDFB_Offsets {
+    static constexpr ::std::uint32_t kTypeDefIndex = 23465u;
+    static constexpr ::std::size_t kSize = 0x30u;
+    static constexpr bool kIsOpenGeneric = false;
+    static constexpr ::std::size_t kField_FKODHMAJOAB = 0x18u;
+    static constexpr ::std::size_t kField_FCPLACGGGKP = 0x20u;
+    static constexpr ::std::size_t kField_JMBDGIALBEN = 0x28u;
+    static constexpr ::std::uintptr_t kRva__ctor = 0x1EF8AEC0u;
+    static constexpr ::std::uintptr_t kRva_OJNNBEJLDIJ = 0x1EF8AE90u;
+    static constexpr ::std::uintptr_t kRva_MGMEGEDLMAK = 0x1EF8AED0u;
+};
+} // namespace offsets
+
+inline static constexpr ::std::uint32_t IKIJNECGDFB_TypeDefinitionIndex = 23465u;
+#pragma pack(push, 1)
+class IKIJNECGDFB : public ::RPG::GameCore::TaskConfig {
+public:
+    ::System::String* FKODHMAJOAB; // 0x18
+    ::Il2CppArray<::GOCOEDLLDFP*>* FCPLACGGGKP; // 0x20
+    ::Il2CppArray<::RPG::GameCore::TaskConfig*>* JMBDGIALBEN; // 0x28
+#ifndef UNITYSDK_EXTERNAL_ONLY
+    using Fn__ctor = ::System::Void (*)(void*, const ::MethodInfo*);
+    struct Hook__ctor { static constexpr ::std::uintptr_t rva = 0x1EF8AEC0u; static constexpr int slot = -1; static constexpr ::std::string_view name = ".ctor"; using Fn = Fn__ctor; };
+    ::System::Void _ctor(const ::MethodInfo* sdk_method_info = nullptr) {
+        if (!::hIl2Cpp || IKIJNECGDFB_CTOR_OFFSET == 0) {
+            return;
+        }
+        auto sdk_fn = reinterpret_cast<::System::Void (*)(void*, const ::MethodInfo*)>(static_cast<::std::uint8_t*>(::hIl2Cpp) + IKIJNECGDFB_CTOR_OFFSET);
+        sdk_fn(this, sdk_method_info);
+    }
+    using Fn_OJNNBEJLDIJ = ::System::Void (*)(::FCOEMCEDLNL*, ::IKIJNECGDFB**, const ::MethodInfo*);
+    struct Hook_OJNNBEJLDIJ { static constexpr ::std::uintptr_t rva = 0x1EF8AE90u; static constexpr int slot = -1; static constexpr ::std::string_view name = "OJNNBEJLDIJ"; using Fn = Fn_OJNNBEJLDIJ; };
+    static ::System::Void OJNNBEJLDIJ(::FCOEMCEDLNL* a1, ::IKIJNECGDFB** a2, const ::MethodInfo* sdk_method_info = nullptr) {
+        if (!::hIl2Cpp || IKIJNECGDFB_OJNNBEJLDIJ_OFFSET == 0) {
+            return;
+        }
+        auto sdk_fn = reinterpret_cast<::System::Void (*)(::FCOEMCEDLNL*, ::IKIJNECGDFB**, const ::MethodInfo*)>(static_cast<::std::uint8_t*>(::hIl2Cpp) + IKIJNECGDFB_OJNNBEJLDIJ_OFFSET);
+        sdk_fn(a1, a2, sdk_method_info);
+    }
+    using Fn_MGMEGEDLMAK = ::System::Void (*)(::FCOEMCEDLNL*, ::IKIJNECGDFB*, const ::MethodInfo*);
+    struct Hook_MGMEGEDLMAK { static constexpr ::std::uintptr_t rva = 0x1EF8AED0u; static constexpr int slot = -1; static constexpr ::std::string_view name = "MGMEGEDLMAK"; using Fn = Fn_MGMEGEDLMAK; };
+    static ::System::Void MGMEGEDLMAK(::FCOEMCEDLNL* a1, ::IKIJNECGDFB* a2, const ::MethodInfo* sdk_method_info = nullptr) {
+        if (!::hIl2Cpp || IKIJNECGDFB_MGMEGEDLMAK_OFFSET == 0) {
+            return;
+        }
+        auto sdk_fn = reinterpret_cast<::System::Void (*)(::FCOEMCEDLNL*, ::IKIJNECGDFB*, const ::MethodInfo*)>(static_cast<::std::uint8_t*>(::hIl2Cpp) + IKIJNECGDFB_MGMEGEDLMAK_OFFSET);
+        sdk_fn(a1, a2, sdk_method_info);
+    }
+#endif // UNITYSDK_EXTERNAL_ONLY
+};
+#pragma pack(pop)
+UNITYSDK_DIAG_PUSH
+static_assert(sizeof(IKIJNECGDFB) == 0x30, "IKIJNECGDFB size mismatch");
+static_assert(offsetof(IKIJNECGDFB, FKODHMAJOAB) == 0x18, "IKIJNECGDFB.FKODHMAJOAB offset mismatch");
+static_assert(offsetof(IKIJNECGDFB, FCPLACGGGKP) == 0x20, "IKIJNECGDFB.FCPLACGGGKP offset mismatch");
+static_assert(offsetof(IKIJNECGDFB, JMBDGIALBEN) == 0x28, "IKIJNECGDFB.JMBDGIALBEN offset mismatch");
+UNITYSDK_DIAG_POP

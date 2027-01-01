@@ -1,0 +1,21 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/fwd.h"
+
+namespace HoudiniEngineUnity {
+namespace offsets {
+struct HEU_AssetTask__BuildType_Offsets {
+    static constexpr ::std::uint32_t kTypeDefIndex = 42237u;
+    static constexpr ::std::size_t kSize = 0x4u;
+    static constexpr bool kIsOpenGeneric = false;
+};
+} // namespace offsets
+
+enum class HEU_AssetTask__BuildType : ::System::Int32 {
+    NONE_ = 0,
+    LOAD = 1,
+    COOK = 2,
+    RELOAD = 3,
+};
+static_assert(sizeof(HEU_AssetTask__BuildType) == 0x4, "HEU_AssetTask__BuildType enum size mismatch");
+} // namespace HoudiniEngineUnity

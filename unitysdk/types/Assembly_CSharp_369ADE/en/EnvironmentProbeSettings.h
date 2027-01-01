@@ -1,0 +1,30 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/fwd.h"
+
+namespace RPG::Client {
+namespace offsets {
+struct EnvironmentProbeSettings_Offsets {
+    static constexpr ::std::uint32_t kTypeDefIndex = 72945u;
+    static constexpr ::std::size_t kSize = 0x10u;
+    static constexpr bool kIsOpenGeneric = false;
+    static constexpr ::std::size_t kField_ReflectionProbePath = 0x0u;
+    static constexpr ::std::size_t kField_Texture = 0x8u;
+};
+} // namespace offsets
+
+inline static constexpr ::std::uint32_t EnvironmentProbeSettings_TypeDefinitionIndex = 72945u;
+#pragma pack(push, 1)
+struct EnvironmentProbeSettings {
+    ::System::String* ReflectionProbePath; // 0x0
+    ::UnityEngine::Texture* Texture; // 0x8
+#ifndef UNITYSDK_EXTERNAL_ONLY
+#endif // UNITYSDK_EXTERNAL_ONLY
+};
+#pragma pack(pop)
+UNITYSDK_DIAG_PUSH
+static_assert(sizeof(EnvironmentProbeSettings) == 0x10, "EnvironmentProbeSettings size mismatch");
+static_assert(offsetof(EnvironmentProbeSettings, ReflectionProbePath) == 0x0, "EnvironmentProbeSettings.ReflectionProbePath offset mismatch");
+static_assert(offsetof(EnvironmentProbeSettings, Texture) == 0x8, "EnvironmentProbeSettings.Texture offset mismatch");
+UNITYSDK_DIAG_POP
+} // namespace RPG::Client

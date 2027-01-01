@@ -1,0 +1,339 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/fwd.h"
+#include "unitysdk/types/Assembly_CSharp_369ADE/gm/GMOJFIOPIAD.h"
+
+#define LNHLOAFFHHH_CTOR_OFFSET UNITYSDK_OFFSET(0xC7AE4C0)
+#define LNHLOAFFHHH_HKELDKHOPGM_OFFSET UNITYSDK_OFFSET(0xC7AE4D0)
+#define LNHLOAFFHHH_DEBKJILBPJD_OFFSET UNITYSDK_OFFSET(0xC7AE560)
+#define LNHLOAFFHHH_JPHMMEHDLLA_OFFSET UNITYSDK_OFFSET(0xC7AE5F0)
+#define LNHLOAFFHHH_OBEJDBHIOEF_OFFSET UNITYSDK_OFFSET(0xC7AE680)
+#define LNHLOAFFHHH_EIOENACNNHD_OFFSET UNITYSDK_OFFSET(0xC7AE6F0)
+#define LNHLOAFFHHH_EMAGJAMBALI_OFFSET UNITYSDK_OFFSET(0xC7AE780)
+#define LNHLOAFFHHH_MDGNNIACGNL_OFFSET UNITYSDK_OFFSET(0xC7AE810)
+#define LNHLOAFFHHH_LAIFDNDIGKL_OFFSET UNITYSDK_OFFSET(0xC7AE8A0)
+#define LNHLOAFFHHH_MLCNIILCMKE_OFFSET UNITYSDK_OFFSET(0xC7AE930)
+#define LNHLOAFFHHH_MJDEDPDCBEM_OFFSET UNITYSDK_OFFSET(0xC7AE9C0)
+#define LNHLOAFFHHH_MPDEDENADJH_OFFSET UNITYSDK_OFFSET(0xC7AEA50)
+#define LNHLOAFFHHH_FOJGLOJGJBA_OFFSET UNITYSDK_OFFSET(0xC7AEAE0)
+#define LNHLOAFFHHH_CPMDEHADFCA_OFFSET UNITYSDK_OFFSET(0xC7AF160)
+#define LNHLOAFFHHH_BELPPBKKMMN_OFFSET UNITYSDK_OFFSET(0xC7AF1F0)
+#define LNHLOAFFHHH_ELCNNDPOFAK_OFFSET UNITYSDK_OFFSET(0xC7AF280)
+#define LNHLOAFFHHH_EJDCAOKOMNG_OFFSET UNITYSDK_OFFSET(0xC7AF310)
+#define LNHLOAFFHHH_MPHHNKLDHFJ_OFFSET UNITYSDK_OFFSET(0xC7AF3A0)
+#define LNHLOAFFHHH_DCAICGJHLPP_OFFSET UNITYSDK_OFFSET(0xC7AF430)
+#define LNHLOAFFHHH_MHPFAEGKDGG_OFFSET UNITYSDK_OFFSET(0xC7AF4C0)
+#define LNHLOAFFHHH_LCJILKAHEGN_OFFSET UNITYSDK_OFFSET(0xC7AF550)
+
+namespace offsets {
+struct LNHLOAFFHHH_Offsets {
+    static constexpr ::std::uint32_t kTypeDefIndex = 82995u;
+    static constexpr ::std::size_t kSize = 0x20u;
+    static constexpr bool kIsOpenGeneric = false;
+    static constexpr ::std::size_t kField_EEFMDEHLLFI = 0x18u;
+    static constexpr ::std::uintptr_t kRva__ctor = 0xC7AE4C0u;
+    static constexpr ::std::uintptr_t kRva_HKELDKHOPGM = 0xC7AE4D0u;
+    static constexpr int kSlot_HKELDKHOPGM = 4;
+    static constexpr ::std::uintptr_t kRva_DEBKJILBPJD = 0xC7AE560u;
+    static constexpr int kSlot_DEBKJILBPJD = 6;
+    static constexpr ::std::uintptr_t kRva_JPHMMEHDLLA = 0xC7AE5F0u;
+    static constexpr int kSlot_JPHMMEHDLLA = 7;
+    static constexpr ::std::uintptr_t kRva_OBEJDBHIOEF = 0xC7AE680u;
+    static constexpr int kSlot_OBEJDBHIOEF = 8;
+    static constexpr ::std::uintptr_t kRva_EIOENACNNHD = 0xC7AE6F0u;
+    static constexpr int kSlot_EIOENACNNHD = 12;
+    static constexpr ::std::uintptr_t kRva_EMAGJAMBALI = 0xC7AE780u;
+    static constexpr int kSlot_EMAGJAMBALI = 13;
+    static constexpr ::std::uintptr_t kRva_MDGNNIACGNL = 0xC7AE810u;
+    static constexpr int kSlot_MDGNNIACGNL = 14;
+    static constexpr ::std::uintptr_t kRva_LAIFDNDIGKL = 0xC7AE8A0u;
+    static constexpr int kSlot_LAIFDNDIGKL = 15;
+    static constexpr ::std::uintptr_t kRva_MLCNIILCMKE = 0xC7AE930u;
+    static constexpr int kSlot_MLCNIILCMKE = 23;
+    static constexpr ::std::uintptr_t kRva_MJDEDPDCBEM = 0xC7AE9C0u;
+    static constexpr int kSlot_MJDEDPDCBEM = 24;
+    static constexpr ::std::uintptr_t kRva_MPDEDENADJH = 0xC7AEA50u;
+    static constexpr int kSlot_MPDEDENADJH = 25;
+    static constexpr ::std::uintptr_t kRva_FOJGLOJGJBA = 0xC7AEAE0u;
+    static constexpr int kSlot_FOJGLOJGJBA = 26;
+    static constexpr ::std::uintptr_t kRva_CPMDEHADFCA = 0xC7AF160u;
+    static constexpr int kSlot_CPMDEHADFCA = 27;
+    static constexpr ::std::uintptr_t kRva_BELPPBKKMMN = 0xC7AF1F0u;
+    static constexpr int kSlot_BELPPBKKMMN = 30;
+    static constexpr ::std::uintptr_t kRva_ELCNNDPOFAK = 0xC7AF280u;
+    static constexpr int kSlot_ELCNNDPOFAK = 31;
+    static constexpr ::std::uintptr_t kRva_EJDCAOKOMNG = 0xC7AF310u;
+    static constexpr int kSlot_EJDCAOKOMNG = 32;
+    static constexpr ::std::uintptr_t kRva_MPHHNKLDHFJ = 0xC7AF3A0u;
+    static constexpr int kSlot_MPHHNKLDHFJ = 34;
+    static constexpr ::std::uintptr_t kRva_DCAICGJHLPP = 0xC7AF430u;
+    static constexpr int kSlot_DCAICGJHLPP = 35;
+    static constexpr ::std::uintptr_t kRva_MHPFAEGKDGG = 0xC7AF4C0u;
+    static constexpr int kSlot_MHPFAEGKDGG = 36;
+    static constexpr ::std::uintptr_t kRva_LCJILKAHEGN = 0xC7AF550u;
+    static constexpr int kSlot_LCJILKAHEGN = 37;
+};
+} // namespace offsets
+
+inline static constexpr ::std::uint32_t LNHLOAFFHHH_TypeDefinitionIndex = 82995u;
+#pragma pack(push, 1)
+class LNHLOAFFHHH : public ::GMOJFIOPIAD {
+public:
+    ::GINLLEEBIOH* EEFMDEHLLFI; // 0x18
+#ifndef UNITYSDK_EXTERNAL_ONLY
+    using Fn__ctor = ::System::Void (*)(void*, ::GINLLEEBIOH*, const ::MethodInfo*);
+    struct Hook__ctor { static constexpr ::std::uintptr_t rva = 0xC7AE4C0u; static constexpr int slot = -1; static constexpr ::std::string_view name = ".ctor"; using Fn = Fn__ctor; };
+    ::System::Void _ctor(::GINLLEEBIOH* a1, const ::MethodInfo* sdk_method_info = nullptr) {
+        if (!::hIl2Cpp || LNHLOAFFHHH_CTOR_OFFSET == 0) {
+            return;
+        }
+        auto sdk_fn = reinterpret_cast<::System::Void (*)(void*, ::GINLLEEBIOH*, const ::MethodInfo*)>(static_cast<::std::uint8_t*>(::hIl2Cpp) + LNHLOAFFHHH_CTOR_OFFSET);
+        sdk_fn(this, a1, sdk_method_info);
+    }
+    using Fn_HKELDKHOPGM = ::System::Boolean (*)(void*, ::RPG::GameCore::ChimeraDuelBranchNode*, const ::MethodInfo*);
+    struct Hook_HKELDKHOPGM { static constexpr ::std::uintptr_t rva = 0xC7AE4D0u; static constexpr int slot = 4; static constexpr ::std::string_view name = "HKELDKHOPGM"; using Fn = Fn_HKELDKHOPGM; };
+    ::System::Boolean HKELDKHOPGM(::RPG::GameCore::ChimeraDuelBranchNode* a1, const ::MethodInfo* sdk_method_info = nullptr) {
+        if (!::hIl2Cpp || LNHLOAFFHHH_HKELDKHOPGM_OFFSET == 0) {
+            return {};
+        }
+        auto sdk_fn = reinterpret_cast<::System::Boolean (*)(void*, ::RPG::GameCore::ChimeraDuelBranchNode*, const ::MethodInfo*)>(static_cast<::std::uint8_t*>(::hIl2Cpp) + LNHLOAFFHHH_HKELDKHOPGM_OFFSET);
+        return sdk_fn(this, a1, sdk_method_info);
+    }
+    ::System::Boolean CallVirtual_HKELDKHOPGM(::RPG::GameCore::ChimeraDuelBranchNode* a1) {
+        return ::unitysdk::invoke_virtual<::System::Boolean>(reinterpret_cast<::Il2CppObject*>(this), 4, a1);
+    }
+    using Fn_DEBKJILBPJD = ::System::Boolean (*)(void*, ::RPG::GameCore::ChimeraDuelRepeatNode*, const ::MethodInfo*);
+    struct Hook_DEBKJILBPJD { static constexpr ::std::uintptr_t rva = 0xC7AE560u; static constexpr int slot = 6; static constexpr ::std::string_view name = "DEBKJILBPJD"; using Fn = Fn_DEBKJILBPJD; };
+    ::System::Boolean DEBKJILBPJD(::RPG::GameCore::ChimeraDuelRepeatNode* a1, const ::MethodInfo* sdk_method_info = nullptr) {
+        if (!::hIl2Cpp || LNHLOAFFHHH_DEBKJILBPJD_OFFSET == 0) {
+            return {};
+        }
+        auto sdk_fn = reinterpret_cast<::System::Boolean (*)(void*, ::RPG::GameCore::ChimeraDuelRepeatNode*, const ::MethodInfo*)>(static_cast<::std::uint8_t*>(::hIl2Cpp) + LNHLOAFFHHH_DEBKJILBPJD_OFFSET);
+        return sdk_fn(this, a1, sdk_method_info);
+    }
+    ::System::Boolean CallVirtual_DEBKJILBPJD(::RPG::GameCore::ChimeraDuelRepeatNode* a1) {
+        return ::unitysdk::invoke_virtual<::System::Boolean>(reinterpret_cast<::Il2CppObject*>(this), 6, a1);
+    }
+    using Fn_JPHMMEHDLLA = ::System::Boolean (*)(void*, ::RPG::GameCore::ChimeraDuelModifierContainerNode*, const ::MethodInfo*);
+    struct Hook_JPHMMEHDLLA { static constexpr ::std::uintptr_t rva = 0xC7AE5F0u; static constexpr int slot = 7; static constexpr ::std::string_view name = "JPHMMEHDLLA"; using Fn = Fn_JPHMMEHDLLA; };
+    ::System::Boolean JPHMMEHDLLA(::RPG::GameCore::ChimeraDuelModifierContainerNode* a1, const ::MethodInfo* sdk_method_info = nullptr) {
+        if (!::hIl2Cpp || LNHLOAFFHHH_JPHMMEHDLLA_OFFSET == 0) {
+            return {};
+        }
+        auto sdk_fn = reinterpret_cast<::System::Boolean (*)(void*, ::RPG::GameCore::ChimeraDuelModifierContainerNode*, const ::MethodInfo*)>(static_cast<::std::uint8_t*>(::hIl2Cpp) + LNHLOAFFHHH_JPHMMEHDLLA_OFFSET);
+        return sdk_fn(this, a1, sdk_method_info);
+    }
+    ::System::Boolean CallVirtual_JPHMMEHDLLA(::RPG::GameCore::ChimeraDuelModifierContainerNode* a1) {
+        return ::unitysdk::invoke_virtual<::System::Boolean>(reinterpret_cast<::Il2CppObject*>(this), 7, a1);
+    }
+    using Fn_OBEJDBHIOEF = ::System::Boolean (*)(void*, ::RPG::GameCore::ChimeraDuelShopModifierEffectNode*, const ::MethodInfo*);
+    struct Hook_OBEJDBHIOEF { static constexpr ::std::uintptr_t rva = 0xC7AE680u; static constexpr int slot = 8; static constexpr ::std::string_view name = "OBEJDBHIOEF"; using Fn = Fn_OBEJDBHIOEF; };
+    ::System::Boolean OBEJDBHIOEF(::RPG::GameCore::ChimeraDuelShopModifierEffectNode* a1, const ::MethodInfo* sdk_method_info = nullptr) {
+        if (!::hIl2Cpp || LNHLOAFFHHH_OBEJDBHIOEF_OFFSET == 0) {
+            return {};
+        }
+        auto sdk_fn = reinterpret_cast<::System::Boolean (*)(void*, ::RPG::GameCore::ChimeraDuelShopModifierEffectNode*, const ::MethodInfo*)>(static_cast<::std::uint8_t*>(::hIl2Cpp) + LNHLOAFFHHH_OBEJDBHIOEF_OFFSET);
+        return sdk_fn(this, a1, sdk_method_info);
+    }
+    ::System::Boolean CallVirtual_OBEJDBHIOEF(::RPG::GameCore::ChimeraDuelShopModifierEffectNode* a1) {
+        return ::unitysdk::invoke_virtual<::System::Boolean>(reinterpret_cast<::Il2CppObject*>(this), 8, a1);
+    }
+    using Fn_EIOENACNNHD = ::System::Boolean (*)(void*, ::RPG::GameCore::ChimeraDuelNpcAnimatorControlNode*, const ::MethodInfo*);
+    struct Hook_EIOENACNNHD { static constexpr ::std::uintptr_t rva = 0xC7AE6F0u; static constexpr int slot = 12; static constexpr ::std::string_view name = "EIOENACNNHD"; using Fn = Fn_EIOENACNNHD; };
+    ::System::Boolean EIOENACNNHD(::RPG::GameCore::ChimeraDuelNpcAnimatorControlNode* a1, const ::MethodInfo* sdk_method_info = nullptr) {
+        if (!::hIl2Cpp || LNHLOAFFHHH_EIOENACNNHD_OFFSET == 0) {
+            return {};
+        }
+        auto sdk_fn = reinterpret_cast<::System::Boolean (*)(void*, ::RPG::GameCore::ChimeraDuelNpcAnimatorControlNode*, const ::MethodInfo*)>(static_cast<::std::uint8_t*>(::hIl2Cpp) + LNHLOAFFHHH_EIOENACNNHD_OFFSET);
+        return sdk_fn(this, a1, sdk_method_info);
+    }
+    ::System::Boolean CallVirtual_EIOENACNNHD(::RPG::GameCore::ChimeraDuelNpcAnimatorControlNode* a1) {
+        return ::unitysdk::invoke_virtual<::System::Boolean>(reinterpret_cast<::Il2CppObject*>(this), 12, a1);
+    }
+    using Fn_EMAGJAMBALI = ::System::Boolean (*)(void*, ::RPG::GameCore::ChimeraDuelNpcFireEffectNode*, const ::MethodInfo*);
+    struct Hook_EMAGJAMBALI { static constexpr ::std::uintptr_t rva = 0xC7AE780u; static constexpr int slot = 13; static constexpr ::std::string_view name = "EMAGJAMBALI"; using Fn = Fn_EMAGJAMBALI; };
+    ::System::Boolean EMAGJAMBALI(::RPG::GameCore::ChimeraDuelNpcFireEffectNode* a1, const ::MethodInfo* sdk_method_info = nullptr) {
+        if (!::hIl2Cpp || LNHLOAFFHHH_EMAGJAMBALI_OFFSET == 0) {
+            return {};
+        }
+        auto sdk_fn = reinterpret_cast<::System::Boolean (*)(void*, ::RPG::GameCore::ChimeraDuelNpcFireEffectNode*, const ::MethodInfo*)>(static_cast<::std::uint8_t*>(::hIl2Cpp) + LNHLOAFFHHH_EMAGJAMBALI_OFFSET);
+        return sdk_fn(this, a1, sdk_method_info);
+    }
+    ::System::Boolean CallVirtual_EMAGJAMBALI(::RPG::GameCore::ChimeraDuelNpcFireEffectNode* a1) {
+        return ::unitysdk::invoke_virtual<::System::Boolean>(reinterpret_cast<::Il2CppObject*>(this), 13, a1);
+    }
+    using Fn_MDGNNIACGNL = ::System::Boolean (*)(void*, ::RPG::GameCore::ChimeraDuelNpcDitherInNode*, const ::MethodInfo*);
+    struct Hook_MDGNNIACGNL { static constexpr ::std::uintptr_t rva = 0xC7AE810u; static constexpr int slot = 14; static constexpr ::std::string_view name = "MDGNNIACGNL"; using Fn = Fn_MDGNNIACGNL; };
+    ::System::Boolean MDGNNIACGNL(::RPG::GameCore::ChimeraDuelNpcDitherInNode* a1, const ::MethodInfo* sdk_method_info = nullptr) {
+        if (!::hIl2Cpp || LNHLOAFFHHH_MDGNNIACGNL_OFFSET == 0) {
+            return {};
+        }
+        auto sdk_fn = reinterpret_cast<::System::Boolean (*)(void*, ::RPG::GameCore::ChimeraDuelNpcDitherInNode*, const ::MethodInfo*)>(static_cast<::std::uint8_t*>(::hIl2Cpp) + LNHLOAFFHHH_MDGNNIACGNL_OFFSET);
+        return sdk_fn(this, a1, sdk_method_info);
+    }
+    ::System::Boolean CallVirtual_MDGNNIACGNL(::RPG::GameCore::ChimeraDuelNpcDitherInNode* a1) {
+        return ::unitysdk::invoke_virtual<::System::Boolean>(reinterpret_cast<::Il2CppObject*>(this), 14, a1);
+    }
+    using Fn_LAIFDNDIGKL = ::System::Boolean (*)(void*, ::RPG::GameCore::ChimeraDuelSpawnAllyNpcHipplenMiniNode*, const ::MethodInfo*);
+    struct Hook_LAIFDNDIGKL { static constexpr ::std::uintptr_t rva = 0xC7AE8A0u; static constexpr int slot = 15; static constexpr ::std::string_view name = "LAIFDNDIGKL"; using Fn = Fn_LAIFDNDIGKL; };
+    ::System::Boolean LAIFDNDIGKL(::RPG::GameCore::ChimeraDuelSpawnAllyNpcHipplenMiniNode* a1, const ::MethodInfo* sdk_method_info = nullptr) {
+        if (!::hIl2Cpp || LNHLOAFFHHH_LAIFDNDIGKL_OFFSET == 0) {
+            return {};
+        }
+        auto sdk_fn = reinterpret_cast<::System::Boolean (*)(void*, ::RPG::GameCore::ChimeraDuelSpawnAllyNpcHipplenMiniNode*, const ::MethodInfo*)>(static_cast<::std::uint8_t*>(::hIl2Cpp) + LNHLOAFFHHH_LAIFDNDIGKL_OFFSET);
+        return sdk_fn(this, a1, sdk_method_info);
+    }
+    ::System::Boolean CallVirtual_LAIFDNDIGKL(::RPG::GameCore::ChimeraDuelSpawnAllyNpcHipplenMiniNode* a1) {
+        return ::unitysdk::invoke_virtual<::System::Boolean>(reinterpret_cast<::Il2CppObject*>(this), 15, a1);
+    }
+    using Fn_MLCNIILCMKE = ::System::Boolean (*)(void*, ::RPG::GameCore::ChimeraDuelSummonNode*, const ::MethodInfo*);
+    struct Hook_MLCNIILCMKE { static constexpr ::std::uintptr_t rva = 0xC7AE930u; static constexpr int slot = 23; static constexpr ::std::string_view name = "MLCNIILCMKE"; using Fn = Fn_MLCNIILCMKE; };
+    ::System::Boolean MLCNIILCMKE(::RPG::GameCore::ChimeraDuelSummonNode* a1, const ::MethodInfo* sdk_method_info = nullptr) {
+        if (!::hIl2Cpp || LNHLOAFFHHH_MLCNIILCMKE_OFFSET == 0) {
+            return {};
+        }
+        auto sdk_fn = reinterpret_cast<::System::Boolean (*)(void*, ::RPG::GameCore::ChimeraDuelSummonNode*, const ::MethodInfo*)>(static_cast<::std::uint8_t*>(::hIl2Cpp) + LNHLOAFFHHH_MLCNIILCMKE_OFFSET);
+        return sdk_fn(this, a1, sdk_method_info);
+    }
+    ::System::Boolean CallVirtual_MLCNIILCMKE(::RPG::GameCore::ChimeraDuelSummonNode* a1) {
+        return ::unitysdk::invoke_virtual<::System::Boolean>(reinterpret_cast<::Il2CppObject*>(this), 23, a1);
+    }
+    using Fn_MJDEDPDCBEM = ::System::Boolean (*)(void*, ::RPG::GameCore::ChimeraDuelFireGlobalEffectNode*, const ::MethodInfo*);
+    struct Hook_MJDEDPDCBEM { static constexpr ::std::uintptr_t rva = 0xC7AE9C0u; static constexpr int slot = 24; static constexpr ::std::string_view name = "MJDEDPDCBEM"; using Fn = Fn_MJDEDPDCBEM; };
+    ::System::Boolean MJDEDPDCBEM(::RPG::GameCore::ChimeraDuelFireGlobalEffectNode* a1, const ::MethodInfo* sdk_method_info = nullptr) {
+        if (!::hIl2Cpp || LNHLOAFFHHH_MJDEDPDCBEM_OFFSET == 0) {
+            return {};
+        }
+        auto sdk_fn = reinterpret_cast<::System::Boolean (*)(void*, ::RPG::GameCore::ChimeraDuelFireGlobalEffectNode*, const ::MethodInfo*)>(static_cast<::std::uint8_t*>(::hIl2Cpp) + LNHLOAFFHHH_MJDEDPDCBEM_OFFSET);
+        return sdk_fn(this, a1, sdk_method_info);
+    }
+    ::System::Boolean CallVirtual_MJDEDPDCBEM(::RPG::GameCore::ChimeraDuelFireGlobalEffectNode* a1) {
+        return ::unitysdk::invoke_virtual<::System::Boolean>(reinterpret_cast<::Il2CppObject*>(this), 24, a1);
+    }
+    using Fn_MPDEDENADJH = ::System::Boolean (*)(void*, ::RPG::GameCore::ChimeraDuelHysilensEffectNode*, const ::MethodInfo*);
+    struct Hook_MPDEDENADJH { static constexpr ::std::uintptr_t rva = 0xC7AEA50u; static constexpr int slot = 25; static constexpr ::std::string_view name = "MPDEDENADJH"; using Fn = Fn_MPDEDENADJH; };
+    ::System::Boolean MPDEDENADJH(::RPG::GameCore::ChimeraDuelHysilensEffectNode* a1, const ::MethodInfo* sdk_method_info = nullptr) {
+        if (!::hIl2Cpp || LNHLOAFFHHH_MPDEDENADJH_OFFSET == 0) {
+            return {};
+        }
+        auto sdk_fn = reinterpret_cast<::System::Boolean (*)(void*, ::RPG::GameCore::ChimeraDuelHysilensEffectNode*, const ::MethodInfo*)>(static_cast<::std::uint8_t*>(::hIl2Cpp) + LNHLOAFFHHH_MPDEDENADJH_OFFSET);
+        return sdk_fn(this, a1, sdk_method_info);
+    }
+    ::System::Boolean CallVirtual_MPDEDENADJH(::RPG::GameCore::ChimeraDuelHysilensEffectNode* a1) {
+        return ::unitysdk::invoke_virtual<::System::Boolean>(reinterpret_cast<::Il2CppObject*>(this), 25, a1);
+    }
+    using Fn_FOJGLOJGJBA = ::System::Boolean (*)(void*, ::RPG::GameCore::ChimeraDuelTalkNode*, const ::MethodInfo*);
+    struct Hook_FOJGLOJGJBA { static constexpr ::std::uintptr_t rva = 0xC7AEAE0u; static constexpr int slot = 26; static constexpr ::std::string_view name = "FOJGLOJGJBA"; using Fn = Fn_FOJGLOJGJBA; };
+    ::System::Boolean FOJGLOJGJBA(::RPG::GameCore::ChimeraDuelTalkNode* a1, const ::MethodInfo* sdk_method_info = nullptr) {
+        if (!::hIl2Cpp || LNHLOAFFHHH_FOJGLOJGJBA_OFFSET == 0) {
+            return {};
+        }
+        auto sdk_fn = reinterpret_cast<::System::Boolean (*)(void*, ::RPG::GameCore::ChimeraDuelTalkNode*, const ::MethodInfo*)>(static_cast<::std::uint8_t*>(::hIl2Cpp) + LNHLOAFFHHH_FOJGLOJGJBA_OFFSET);
+        return sdk_fn(this, a1, sdk_method_info);
+    }
+    ::System::Boolean CallVirtual_FOJGLOJGJBA(::RPG::GameCore::ChimeraDuelTalkNode* a1) {
+        return ::unitysdk::invoke_virtual<::System::Boolean>(reinterpret_cast<::Il2CppObject*>(this), 26, a1);
+    }
+    using Fn_CPMDEHADFCA = ::System::Boolean (*)(void*, ::RPG::GameCore::ChimeraDuelCustomTalkNode*, const ::MethodInfo*);
+    struct Hook_CPMDEHADFCA { static constexpr ::std::uintptr_t rva = 0xC7AF160u; static constexpr int slot = 27; static constexpr ::std::string_view name = "CPMDEHADFCA"; using Fn = Fn_CPMDEHADFCA; };
+    ::System::Boolean CPMDEHADFCA(::RPG::GameCore::ChimeraDuelCustomTalkNode* a1, const ::MethodInfo* sdk_method_info = nullptr) {
+        if (!::hIl2Cpp || LNHLOAFFHHH_CPMDEHADFCA_OFFSET == 0) {
+            return {};
+        }
+        auto sdk_fn = reinterpret_cast<::System::Boolean (*)(void*, ::RPG::GameCore::ChimeraDuelCustomTalkNode*, const ::MethodInfo*)>(static_cast<::std::uint8_t*>(::hIl2Cpp) + LNHLOAFFHHH_CPMDEHADFCA_OFFSET);
+        return sdk_fn(this, a1, sdk_method_info);
+    }
+    ::System::Boolean CallVirtual_CPMDEHADFCA(::RPG::GameCore::ChimeraDuelCustomTalkNode* a1) {
+        return ::unitysdk::invoke_virtual<::System::Boolean>(reinterpret_cast<::Il2CppObject*>(this), 27, a1);
+    }
+    using Fn_BELPPBKKMMN = ::System::Boolean (*)(void*, ::RPG::GameCore::ChimeraDuelReplaceSavedEntitiesNode*, const ::MethodInfo*);
+    struct Hook_BELPPBKKMMN { static constexpr ::std::uintptr_t rva = 0xC7AF1F0u; static constexpr int slot = 30; static constexpr ::std::string_view name = "BELPPBKKMMN"; using Fn = Fn_BELPPBKKMMN; };
+    ::System::Boolean BELPPBKKMMN(::RPG::GameCore::ChimeraDuelReplaceSavedEntitiesNode* a1, const ::MethodInfo* sdk_method_info = nullptr) {
+        if (!::hIl2Cpp || LNHLOAFFHHH_BELPPBKKMMN_OFFSET == 0) {
+            return {};
+        }
+        auto sdk_fn = reinterpret_cast<::System::Boolean (*)(void*, ::RPG::GameCore::ChimeraDuelReplaceSavedEntitiesNode*, const ::MethodInfo*)>(static_cast<::std::uint8_t*>(::hIl2Cpp) + LNHLOAFFHHH_BELPPBKKMMN_OFFSET);
+        return sdk_fn(this, a1, sdk_method_info);
+    }
+    ::System::Boolean CallVirtual_BELPPBKKMMN(::RPG::GameCore::ChimeraDuelReplaceSavedEntitiesNode* a1) {
+        return ::unitysdk::invoke_virtual<::System::Boolean>(reinterpret_cast<::Il2CppObject*>(this), 30, a1);
+    }
+    using Fn_ELCNNDPOFAK = ::System::Boolean (*)(void*, ::RPG::GameCore::ChimeraDuelNpcLeaveNode*, const ::MethodInfo*);
+    struct Hook_ELCNNDPOFAK { static constexpr ::std::uintptr_t rva = 0xC7AF280u; static constexpr int slot = 31; static constexpr ::std::string_view name = "ELCNNDPOFAK"; using Fn = Fn_ELCNNDPOFAK; };
+    ::System::Boolean ELCNNDPOFAK(::RPG::GameCore::ChimeraDuelNpcLeaveNode* a1, const ::MethodInfo* sdk_method_info = nullptr) {
+        if (!::hIl2Cpp || LNHLOAFFHHH_ELCNNDPOFAK_OFFSET == 0) {
+            return {};
+        }
+        auto sdk_fn = reinterpret_cast<::System::Boolean (*)(void*, ::RPG::GameCore::ChimeraDuelNpcLeaveNode*, const ::MethodInfo*)>(static_cast<::std::uint8_t*>(::hIl2Cpp) + LNHLOAFFHHH_ELCNNDPOFAK_OFFSET);
+        return sdk_fn(this, a1, sdk_method_info);
+    }
+    ::System::Boolean CallVirtual_ELCNNDPOFAK(::RPG::GameCore::ChimeraDuelNpcLeaveNode* a1) {
+        return ::unitysdk::invoke_virtual<::System::Boolean>(reinterpret_cast<::Il2CppObject*>(this), 31, a1);
+    }
+    using Fn_EJDCAOKOMNG = ::System::Boolean (*)(void*, ::RPG::GameCore::ChimeraDuelCreateChimeraNode*, const ::MethodInfo*);
+    struct Hook_EJDCAOKOMNG { static constexpr ::std::uintptr_t rva = 0xC7AF310u; static constexpr int slot = 32; static constexpr ::std::string_view name = "EJDCAOKOMNG"; using Fn = Fn_EJDCAOKOMNG; };
+    ::System::Boolean EJDCAOKOMNG(::RPG::GameCore::ChimeraDuelCreateChimeraNode* a1, const ::MethodInfo* sdk_method_info = nullptr) {
+        if (!::hIl2Cpp || LNHLOAFFHHH_EJDCAOKOMNG_OFFSET == 0) {
+            return {};
+        }
+        auto sdk_fn = reinterpret_cast<::System::Boolean (*)(void*, ::RPG::GameCore::ChimeraDuelCreateChimeraNode*, const ::MethodInfo*)>(static_cast<::std::uint8_t*>(::hIl2Cpp) + LNHLOAFFHHH_EJDCAOKOMNG_OFFSET);
+        return sdk_fn(this, a1, sdk_method_info);
+    }
+    ::System::Boolean CallVirtual_EJDCAOKOMNG(::RPG::GameCore::ChimeraDuelCreateChimeraNode* a1) {
+        return ::unitysdk::invoke_virtual<::System::Boolean>(reinterpret_cast<::Il2CppObject*>(this), 32, a1);
+    }
+    using Fn_MPHHNKLDHFJ = ::System::Boolean (*)(void*, ::RPG::GameCore::ChimeraDuelUIMoveToSummonQueueNode*, const ::MethodInfo*);
+    struct Hook_MPHHNKLDHFJ { static constexpr ::std::uintptr_t rva = 0xC7AF3A0u; static constexpr int slot = 34; static constexpr ::std::string_view name = "MPHHNKLDHFJ"; using Fn = Fn_MPHHNKLDHFJ; };
+    ::System::Boolean MPHHNKLDHFJ(::RPG::GameCore::ChimeraDuelUIMoveToSummonQueueNode* a1, const ::MethodInfo* sdk_method_info = nullptr) {
+        if (!::hIl2Cpp || LNHLOAFFHHH_MPHHNKLDHFJ_OFFSET == 0) {
+            return {};
+        }
+        auto sdk_fn = reinterpret_cast<::System::Boolean (*)(void*, ::RPG::GameCore::ChimeraDuelUIMoveToSummonQueueNode*, const ::MethodInfo*)>(static_cast<::std::uint8_t*>(::hIl2Cpp) + LNHLOAFFHHH_MPHHNKLDHFJ_OFFSET);
+        return sdk_fn(this, a1, sdk_method_info);
+    }
+    ::System::Boolean CallVirtual_MPHHNKLDHFJ(::RPG::GameCore::ChimeraDuelUIMoveToSummonQueueNode* a1) {
+        return ::unitysdk::invoke_virtual<::System::Boolean>(reinterpret_cast<::Il2CppObject*>(this), 34, a1);
+    }
+    using Fn_DCAICGJHLPP = ::System::Boolean (*)(void*, ::RPG::GameCore::ChimeraDuelAttackJumpTextNode*, const ::MethodInfo*);
+    struct Hook_DCAICGJHLPP { static constexpr ::std::uintptr_t rva = 0xC7AF430u; static constexpr int slot = 35; static constexpr ::std::string_view name = "DCAICGJHLPP"; using Fn = Fn_DCAICGJHLPP; };
+    ::System::Boolean DCAICGJHLPP(::RPG::GameCore::ChimeraDuelAttackJumpTextNode* a1, const ::MethodInfo* sdk_method_info = nullptr) {
+        if (!::hIl2Cpp || LNHLOAFFHHH_DCAICGJHLPP_OFFSET == 0) {
+            return {};
+        }
+        auto sdk_fn = reinterpret_cast<::System::Boolean (*)(void*, ::RPG::GameCore::ChimeraDuelAttackJumpTextNode*, const ::MethodInfo*)>(static_cast<::std::uint8_t*>(::hIl2Cpp) + LNHLOAFFHHH_DCAICGJHLPP_OFFSET);
+        return sdk_fn(this, a1, sdk_method_info);
+    }
+    ::System::Boolean CallVirtual_DCAICGJHLPP(::RPG::GameCore::ChimeraDuelAttackJumpTextNode* a1) {
+        return ::unitysdk::invoke_virtual<::System::Boolean>(reinterpret_cast<::Il2CppObject*>(this), 35, a1);
+    }
+    using Fn_MHPFAEGKDGG = ::System::Boolean (*)(void*, ::RPG::GameCore::ChimeraDuelSetChimeraLightWeightActiveNode*, const ::MethodInfo*);
+    struct Hook_MHPFAEGKDGG { static constexpr ::std::uintptr_t rva = 0xC7AF4C0u; static constexpr int slot = 36; static constexpr ::std::string_view name = "MHPFAEGKDGG"; using Fn = Fn_MHPFAEGKDGG; };
+    ::System::Boolean MHPFAEGKDGG(::RPG::GameCore::ChimeraDuelSetChimeraLightWeightActiveNode* a1, const ::MethodInfo* sdk_method_info = nullptr) {
+        if (!::hIl2Cpp || LNHLOAFFHHH_MHPFAEGKDGG_OFFSET == 0) {
+            return {};
+        }
+        auto sdk_fn = reinterpret_cast<::System::Boolean (*)(void*, ::RPG::GameCore::ChimeraDuelSetChimeraLightWeightActiveNode*, const ::MethodInfo*)>(static_cast<::std::uint8_t*>(::hIl2Cpp) + LNHLOAFFHHH_MHPFAEGKDGG_OFFSET);
+        return sdk_fn(this, a1, sdk_method_info);
+    }
+    ::System::Boolean CallVirtual_MHPFAEGKDGG(::RPG::GameCore::ChimeraDuelSetChimeraLightWeightActiveNode* a1) {
+        return ::unitysdk::invoke_virtual<::System::Boolean>(reinterpret_cast<::Il2CppObject*>(this), 36, a1);
+    }
+    using Fn_LCJILKAHEGN = ::System::Boolean (*)(void*, ::RPG::GameCore::ChimeraDuelReorderChimeraNode*, const ::MethodInfo*);
+    struct Hook_LCJILKAHEGN { static constexpr ::std::uintptr_t rva = 0xC7AF550u; static constexpr int slot = 37; static constexpr ::std::string_view name = "LCJILKAHEGN"; using Fn = Fn_LCJILKAHEGN; };
+    ::System::Boolean LCJILKAHEGN(::RPG::GameCore::ChimeraDuelReorderChimeraNode* a1, const ::MethodInfo* sdk_method_info = nullptr) {
+        if (!::hIl2Cpp || LNHLOAFFHHH_LCJILKAHEGN_OFFSET == 0) {
+            return {};
+        }
+        auto sdk_fn = reinterpret_cast<::System::Boolean (*)(void*, ::RPG::GameCore::ChimeraDuelReorderChimeraNode*, const ::MethodInfo*)>(static_cast<::std::uint8_t*>(::hIl2Cpp) + LNHLOAFFHHH_LCJILKAHEGN_OFFSET);
+        return sdk_fn(this, a1, sdk_method_info);
+    }
+    ::System::Boolean CallVirtual_LCJILKAHEGN(::RPG::GameCore::ChimeraDuelReorderChimeraNode* a1) {
+        return ::unitysdk::invoke_virtual<::System::Boolean>(reinterpret_cast<::Il2CppObject*>(this), 37, a1);
+    }
+#endif // UNITYSDK_EXTERNAL_ONLY
+};
+#pragma pack(pop)
+UNITYSDK_DIAG_PUSH
+static_assert(sizeof(LNHLOAFFHHH) == 0x20, "LNHLOAFFHHH size mismatch");
+static_assert(offsetof(LNHLOAFFHHH, EEFMDEHLLFI) == 0x18, "LNHLOAFFHHH.EEFMDEHLLFI offset mismatch");
+UNITYSDK_DIAG_POP

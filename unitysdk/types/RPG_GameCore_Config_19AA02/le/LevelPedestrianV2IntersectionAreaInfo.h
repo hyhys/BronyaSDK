@@ -1,0 +1,62 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/fwd.h"
+#include "unitysdk/types/RPG_GameCore_Config_19AA02/js/JsonConfig.h"
+#include "unitysdk/types/RPG_GameCore_Foundation_E0583D/mv/MVector3.h"
+
+#define RPG_GAMECORE_LEVELPEDESTRIANV2INTERSECTIONAREAINFO_CTOR_OFFSET UNITYSDK_OFFSET(0x1F8B0BB0)
+#define RPG_GAMECORE_LEVELPEDESTRIANV2INTERSECTIONAREAINFO_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F8B09F0)
+
+namespace RPG::GameCore {
+namespace offsets {
+struct LevelPedestrianV2IntersectionAreaInfo_Offsets {
+    static constexpr ::std::uint32_t kTypeDefIndex = 18083u;
+    static constexpr ::std::size_t kSize = 0x30u;
+    static constexpr bool kIsOpenGeneric = false;
+    static constexpr ::std::size_t kField_LimitPoint = 0x10u;
+    static constexpr ::std::size_t kField_LimitDirection = 0x1Cu;
+    static constexpr ::std::size_t kField_LimitWidth = 0x28u;
+    static constexpr ::std::size_t kField_LimitDistance = 0x2Cu;
+    static constexpr ::std::uintptr_t kRva__ctor = 0x1F8B0BB0u;
+    static constexpr ::std::uintptr_t kRva_OJNNBEJLDIJ = 0x1F8B09F0u;
+};
+} // namespace offsets
+
+inline static constexpr ::std::uint32_t LevelPedestrianV2IntersectionAreaInfo_TypeDefinitionIndex = 18083u;
+#pragma pack(push, 1)
+class LevelPedestrianV2IntersectionAreaInfo : public ::RPG::GameCore::JsonConfig {
+public:
+    ::RPG::MVector3 LimitPoint; // 0x10
+    ::RPG::MVector3 LimitDirection; // 0x1C
+    ::System::Single LimitWidth; // 0x28
+    ::System::Single LimitDistance; // 0x2C
+#ifndef UNITYSDK_EXTERNAL_ONLY
+    using Fn__ctor = ::System::Void (*)(void*, const ::MethodInfo*);
+    struct Hook__ctor { static constexpr ::std::uintptr_t rva = 0x1F8B0BB0u; static constexpr int slot = -1; static constexpr ::std::string_view name = ".ctor"; using Fn = Fn__ctor; };
+    ::System::Void _ctor(const ::MethodInfo* sdk_method_info = nullptr) {
+        if (!::hIl2Cpp || RPG_GAMECORE_LEVELPEDESTRIANV2INTERSECTIONAREAINFO_CTOR_OFFSET == 0) {
+            return;
+        }
+        auto sdk_fn = reinterpret_cast<::System::Void (*)(void*, const ::MethodInfo*)>(static_cast<::std::uint8_t*>(::hIl2Cpp) + RPG_GAMECORE_LEVELPEDESTRIANV2INTERSECTIONAREAINFO_CTOR_OFFSET);
+        sdk_fn(this, sdk_method_info);
+    }
+    using Fn_OJNNBEJLDIJ = ::System::Void (*)(::FCOEMCEDLNL*, ::RPG::GameCore::LevelPedestrianV2IntersectionAreaInfo**, const ::MethodInfo*);
+    struct Hook_OJNNBEJLDIJ { static constexpr ::std::uintptr_t rva = 0x1F8B09F0u; static constexpr int slot = -1; static constexpr ::std::string_view name = "OJNNBEJLDIJ"; using Fn = Fn_OJNNBEJLDIJ; };
+    static ::System::Void OJNNBEJLDIJ(::FCOEMCEDLNL* a1, ::RPG::GameCore::LevelPedestrianV2IntersectionAreaInfo** a2, const ::MethodInfo* sdk_method_info = nullptr) {
+        if (!::hIl2Cpp || RPG_GAMECORE_LEVELPEDESTRIANV2INTERSECTIONAREAINFO_OJNNBEJLDIJ_OFFSET == 0) {
+            return;
+        }
+        auto sdk_fn = reinterpret_cast<::System::Void (*)(::FCOEMCEDLNL*, ::RPG::GameCore::LevelPedestrianV2IntersectionAreaInfo**, const ::MethodInfo*)>(static_cast<::std::uint8_t*>(::hIl2Cpp) + RPG_GAMECORE_LEVELPEDESTRIANV2INTERSECTIONAREAINFO_OJNNBEJLDIJ_OFFSET);
+        sdk_fn(a1, a2, sdk_method_info);
+    }
+#endif // UNITYSDK_EXTERNAL_ONLY
+};
+#pragma pack(pop)
+UNITYSDK_DIAG_PUSH
+static_assert(sizeof(LevelPedestrianV2IntersectionAreaInfo) == 0x30, "LevelPedestrianV2IntersectionAreaInfo size mismatch");
+static_assert(offsetof(LevelPedestrianV2IntersectionAreaInfo, LimitPoint) == 0x10, "LevelPedestrianV2IntersectionAreaInfo.LimitPoint offset mismatch");
+static_assert(offsetof(LevelPedestrianV2IntersectionAreaInfo, LimitDirection) == 0x1C, "LevelPedestrianV2IntersectionAreaInfo.LimitDirection offset mismatch");
+static_assert(offsetof(LevelPedestrianV2IntersectionAreaInfo, LimitWidth) == 0x28, "LevelPedestrianV2IntersectionAreaInfo.LimitWidth offset mismatch");
+static_assert(offsetof(LevelPedestrianV2IntersectionAreaInfo, LimitDistance) == 0x2C, "LevelPedestrianV2IntersectionAreaInfo.LimitDistance offset mismatch");
+UNITYSDK_DIAG_POP
+} // namespace RPG::GameCore

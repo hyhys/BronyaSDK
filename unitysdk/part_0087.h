@@ -1,0 +1,12 @@
+#pragma once
+#include "unitysdk.h"
+#include "fwd.h"
+#include "types/UnityEngine_ParticleSystemMo_C0377F/ParticleSystem__ForceOverLifetimeModule.h"
+#include "types/UnityEngine_ParticleSystemMo_C0377F/ParticleSystem__ColorOverLifetimeModule.h"
+#include "types/UnityEngine_ParticleSystemMo_C0377F/ParticleSystem__ColorBySpeedModule.h"
+#include "types/UnityEngine_ParticleSystemMo_C0377F/ParticleSystem__SizeOverLifetimeModule.h"
+#include "types/UnityEngine_ParticleSystemMo_C0377F/ParticleSystem__SizeBySpeedModule.h"
+#include "types/UnityEngine_ParticleSystemMo_C0377F/ParticleSystem__RotationOverLifetimeModule.h"
+#include "types/UnityEngine_ParticleSystemMo_C0377F/ParticleSystem__RotationBySpeedModule.h"
+#include "types/UnityEngine_ParticleSystemMo_C0377F/ParticleSystem__ExternalForcesModule.h"
+#include "types/UnityEngine_ParticleSystemMo_C0377F/ParticleSystem__NoiseModule.h"

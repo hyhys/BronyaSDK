@@ -1,0 +1,21 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/fwd.h"
+
+namespace RPGTools::Timeline {
+namespace offsets {
+struct AnimatorParam__ParamType_Offsets {
+    static constexpr ::std::uint32_t kTypeDefIndex = 50011u;
+    static constexpr ::std::size_t kSize = 0x4u;
+    static constexpr bool kIsOpenGeneric = false;
+};
+} // namespace offsets
+
+enum class AnimatorParam__ParamType : ::System::Int32 {
+    Float = 0,
+    Int = 1,
+    Bool = 2,
+    Trigger = 3,
+};
+static_assert(sizeof(AnimatorParam__ParamType) == 0x4, "AnimatorParam__ParamType enum size mismatch");
+} // namespace RPGTools::Timeline

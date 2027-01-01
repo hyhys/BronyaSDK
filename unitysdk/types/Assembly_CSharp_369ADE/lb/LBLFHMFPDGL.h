@@ -1,0 +1,86 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/fwd.h"
+#include "unitysdk/types/Assembly_CSharp_369ADE/cp/CPNMGDFKAGG.h"
+
+#define LBLFHMFPDGL_CTOR_OFFSET UNITYSDK_OFFSET(0xC5DBBC0)
+#define LBLFHMFPDGL_GET_PERCENT_OFFSET UNITYSDK_OFFSET(0xC5DBBB0)
+#define LBLFHMFPDGL_MOKNCFJICIC_OFFSET UNITYSDK_OFFSET(0xC5DBC70)
+#define LBLFHMFPDGL_DHFBDMHFNIK_OFFSET UNITYSDK_OFFSET(0xC5DBCD0)
+
+namespace offsets {
+struct LBLFHMFPDGL_Offsets {
+    static constexpr ::std::uint32_t kTypeDefIndex = 82529u;
+    static constexpr ::std::size_t kSize = 0x28u;
+    static constexpr bool kIsOpenGeneric = false;
+    static constexpr ::std::size_t kField_KPBJFIENEKF = 0x18u;
+    static constexpr ::std::size_t kField_CHIFIODLPCB = 0x20u;
+    static constexpr ::std::size_t kField_m_Percent_k_u_BackingField = 0x24u;
+    static constexpr ::std::uintptr_t kRva__ctor = 0xC5DBBC0u;
+    static constexpr ::std::uintptr_t kRva_get_Percent = 0xC5DBBB0u;
+    static constexpr ::std::uintptr_t kRva_MOKNCFJICIC = 0xC5DBC70u;
+    static constexpr int kSlot_MOKNCFJICIC = 4;
+    static constexpr ::std::uintptr_t kRva_DHFBDMHFNIK = 0xC5DBCD0u;
+    static constexpr int kSlot_DHFBDMHFNIK = 5;
+};
+} // namespace offsets
+
+inline static constexpr ::std::uint32_t LBLFHMFPDGL_TypeDefinitionIndex = 82529u;
+#pragma pack(push, 1)
+class LBLFHMFPDGL : public ::CPNMGDFKAGG {
+public:
+    ::CKECKEGKIMJ* KPBJFIENEKF; // 0x18
+    ::System::Int32 CHIFIODLPCB; // 0x20
+    ::System::Single m_Percent_k_u_BackingField; // 0x24
+#ifndef UNITYSDK_EXTERNAL_ONLY
+    using Fn__ctor = ::System::Void (*)(void*, ::System::String*, ::CKECKEGKIMJ*, ::System::Single, const ::MethodInfo*);
+    struct Hook__ctor { static constexpr ::std::uintptr_t rva = 0xC5DBBC0u; static constexpr int slot = -1; static constexpr ::std::string_view name = ".ctor"; using Fn = Fn__ctor; };
+    ::System::Void _ctor(::System::String* a1, ::CKECKEGKIMJ* a2, ::System::Single a3, const ::MethodInfo* sdk_method_info = nullptr) {
+        if (!::hIl2Cpp || LBLFHMFPDGL_CTOR_OFFSET == 0) {
+            return;
+        }
+        auto sdk_fn = reinterpret_cast<::System::Void (*)(void*, ::System::String*, ::CKECKEGKIMJ*, ::System::Single, const ::MethodInfo*)>(static_cast<::std::uint8_t*>(::hIl2Cpp) + LBLFHMFPDGL_CTOR_OFFSET);
+        sdk_fn(this, a1, a2, a3, sdk_method_info);
+    }
+    using Fn_get_Percent = ::System::Single (*)(void*, const ::MethodInfo*);
+    struct Hook_get_Percent { static constexpr ::std::uintptr_t rva = 0xC5DBBB0u; static constexpr int slot = -1; static constexpr ::std::string_view name = "get_Percent"; using Fn = Fn_get_Percent; };
+    ::System::Single get_Percent(const ::MethodInfo* sdk_method_info = nullptr) {
+        if (!::hIl2Cpp || LBLFHMFPDGL_GET_PERCENT_OFFSET == 0) {
+            return {};
+        }
+        auto sdk_fn = reinterpret_cast<::System::Single (*)(void*, const ::MethodInfo*)>(static_cast<::std::uint8_t*>(::hIl2Cpp) + LBLFHMFPDGL_GET_PERCENT_OFFSET);
+        return sdk_fn(this, sdk_method_info);
+    }
+    using Fn_MOKNCFJICIC = ::System::Void (*)(void*, const ::MethodInfo*);
+    struct Hook_MOKNCFJICIC { static constexpr ::std::uintptr_t rva = 0xC5DBC70u; static constexpr int slot = 4; static constexpr ::std::string_view name = "MOKNCFJICIC"; using Fn = Fn_MOKNCFJICIC; };
+    ::System::Void MOKNCFJICIC(const ::MethodInfo* sdk_method_info = nullptr) {
+        if (!::hIl2Cpp || LBLFHMFPDGL_MOKNCFJICIC_OFFSET == 0) {
+            return;
+        }
+        auto sdk_fn = reinterpret_cast<::System::Void (*)(void*, const ::MethodInfo*)>(static_cast<::std::uint8_t*>(::hIl2Cpp) + LBLFHMFPDGL_MOKNCFJICIC_OFFSET);
+        sdk_fn(this, sdk_method_info);
+    }
+    ::System::Void CallVirtual_MOKNCFJICIC() {
+        return ::unitysdk::invoke_virtual<::System::Void>(reinterpret_cast<::Il2CppObject*>(this), 4);
+    }
+    using Fn_DHFBDMHFNIK = ::System::Void (*)(void*, const ::MethodInfo*);
+    struct Hook_DHFBDMHFNIK { static constexpr ::std::uintptr_t rva = 0xC5DBCD0u; static constexpr int slot = 5; static constexpr ::std::string_view name = "DHFBDMHFNIK"; using Fn = Fn_DHFBDMHFNIK; };
+    ::System::Void DHFBDMHFNIK(const ::MethodInfo* sdk_method_info = nullptr) {
+        if (!::hIl2Cpp || LBLFHMFPDGL_DHFBDMHFNIK_OFFSET == 0) {
+            return;
+        }
+        auto sdk_fn = reinterpret_cast<::System::Void (*)(void*, const ::MethodInfo*)>(static_cast<::std::uint8_t*>(::hIl2Cpp) + LBLFHMFPDGL_DHFBDMHFNIK_OFFSET);
+        sdk_fn(this, sdk_method_info);
+    }
+    ::System::Void CallVirtual_DHFBDMHFNIK() {
+        return ::unitysdk::invoke_virtual<::System::Void>(reinterpret_cast<::Il2CppObject*>(this), 5);
+    }
+#endif // UNITYSDK_EXTERNAL_ONLY
+};
+#pragma pack(pop)
+UNITYSDK_DIAG_PUSH
+static_assert(sizeof(LBLFHMFPDGL) == 0x28, "LBLFHMFPDGL size mismatch");
+static_assert(offsetof(LBLFHMFPDGL, KPBJFIENEKF) == 0x18, "LBLFHMFPDGL.KPBJFIENEKF offset mismatch");
+static_assert(offsetof(LBLFHMFPDGL, CHIFIODLPCB) == 0x20, "LBLFHMFPDGL.CHIFIODLPCB offset mismatch");
+static_assert(offsetof(LBLFHMFPDGL, m_Percent_k_u_BackingField) == 0x24, "LBLFHMFPDGL.m_Percent_k_u_BackingField offset mismatch");
+UNITYSDK_DIAG_POP

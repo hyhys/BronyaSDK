@@ -1,0 +1,12 @@
+#pragma once
+#include "unitysdk.h"
+#include "fwd.h"
+#include "types/Assembly_CSharp_369ADE/ty/Type_52651.h"
+#include "types/Assembly_CSharp_369ADE/ty/Type_52652.h"
+#include "types/Assembly_CSharp_369ADE/ty/Type_52653.h"
+#include "types/Assembly_CSharp_369ADE/ty/Type_52654.h"
+#include "types/Assembly_CSharp_369ADE/ty/Type_52655.h"
+#include "types/Assembly_CSharp_369ADE/ty/Type_52656.h"
+#include "types/Assembly_CSharp_369ADE/ty/Type_52657.h"
+#include "types/Assembly_CSharp_369ADE/ty/Type_52658.h"
+#include "types/Assembly_CSharp_369ADE/ty/Type_52659.h"

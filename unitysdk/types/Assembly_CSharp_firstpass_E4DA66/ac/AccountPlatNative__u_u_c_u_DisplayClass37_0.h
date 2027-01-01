@@ -1,0 +1,51 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/fwd.h"
+
+#define MIHOYO_SDK_ACCOUNTPLATNATIVE_U_U_C_U_DISPLAYCLASS37_0_CTOR_OFFSET UNITYSDK_OFFSET(0xB8EDD90)
+#define MIHOYO_SDK_ACCOUNTPLATNATIVE_U_U_C_U_DISPLAYCLASS37_0_HOYOSDKINTERNALNOTIFICATION_B_0_OFFSET UNITYSDK_OFFSET(0xB8EDDA0)
+
+namespace MiHoYo::SDK {
+namespace offsets {
+struct AccountPlatNative__u_u_c_u_DisplayClass37_0_Offsets {
+    static constexpr ::std::uint32_t kTypeDefIndex = 47953u;
+    static constexpr ::std::size_t kSize = 0x18u;
+    static constexpr bool kIsOpenGeneric = false;
+    static constexpr ::std::size_t kField_strArgs = 0x10u;
+    static constexpr ::std::uintptr_t kRva__ctor = 0xB8EDD90u;
+    static constexpr ::std::uintptr_t kRva_m_HoYoSDKInternalNotification_b_u_0 = 0xB8EDDA0u;
+};
+} // namespace offsets
+
+inline static constexpr ::std::uint32_t AccountPlatNative__u_u_c_u_DisplayClass37_0_TypeDefinitionIndex = 47953u;
+#pragma pack(push, 1)
+class AccountPlatNative__u_u_c_u_DisplayClass37_0 : public ::Il2CppObject {
+public:
+    ::System::String* strArgs; // 0x10
+#ifndef UNITYSDK_EXTERNAL_ONLY
+    using Fn__ctor = ::System::Void (*)(void*, const ::MethodInfo*);
+    struct Hook__ctor { static constexpr ::std::uintptr_t rva = 0xB8EDD90u; static constexpr int slot = -1; static constexpr ::std::string_view name = ".ctor"; using Fn = Fn__ctor; };
+    ::System::Void _ctor(const ::MethodInfo* sdk_method_info = nullptr) {
+        if (!::hIl2Cpp || MIHOYO_SDK_ACCOUNTPLATNATIVE_U_U_C_U_DISPLAYCLASS37_0_CTOR_OFFSET == 0) {
+            return;
+        }
+        auto sdk_fn = reinterpret_cast<::System::Void (*)(void*, const ::MethodInfo*)>(static_cast<::std::uint8_t*>(::hIl2Cpp) + MIHOYO_SDK_ACCOUNTPLATNATIVE_U_U_C_U_DISPLAYCLASS37_0_CTOR_OFFSET);
+        sdk_fn(this, sdk_method_info);
+    }
+    using Fn_m_HoYoSDKInternalNotification_b_u_0 = ::System::Void (*)(void*, const ::MethodInfo*);
+    struct Hook_m_HoYoSDKInternalNotification_b_u_0 { static constexpr ::std::uintptr_t rva = 0xB8EDDA0u; static constexpr int slot = -1; static constexpr ::std::string_view name = "<HoYoSDKInternalNotification>b__0"; using Fn = Fn_m_HoYoSDKInternalNotification_b_u_0; };
+    ::System::Void m_HoYoSDKInternalNotification_b_u_0(const ::MethodInfo* sdk_method_info = nullptr) {
+        if (!::hIl2Cpp || MIHOYO_SDK_ACCOUNTPLATNATIVE_U_U_C_U_DISPLAYCLASS37_0_HOYOSDKINTERNALNOTIFICATION_B_0_OFFSET == 0) {
+            return;
+        }
+        auto sdk_fn = reinterpret_cast<::System::Void (*)(void*, const ::MethodInfo*)>(static_cast<::std::uint8_t*>(::hIl2Cpp) + MIHOYO_SDK_ACCOUNTPLATNATIVE_U_U_C_U_DISPLAYCLASS37_0_HOYOSDKINTERNALNOTIFICATION_B_0_OFFSET);
+        sdk_fn(this, sdk_method_info);
+    }
+#endif // UNITYSDK_EXTERNAL_ONLY
+};
+#pragma pack(pop)
+UNITYSDK_DIAG_PUSH
+static_assert(sizeof(AccountPlatNative__u_u_c_u_DisplayClass37_0) == 0x18, "AccountPlatNative__u_u_c_u_DisplayClass37_0 size mismatch");
+static_assert(offsetof(AccountPlatNative__u_u_c_u_DisplayClass37_0, strArgs) == 0x10, "AccountPlatNative__u_u_c_u_DisplayClass37_0.strArgs offset mismatch");
+UNITYSDK_DIAG_POP
+} // namespace MiHoYo::SDK

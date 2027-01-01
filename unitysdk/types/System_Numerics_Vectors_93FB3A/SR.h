@@ -1,0 +1,25 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/fwd.h"
+
+namespace FxResources::System::Numerics::Vectors {
+namespace offsets {
+struct SR_Offsets {
+    static constexpr ::std::uint32_t kTypeDefIndex = 3853u;
+    static constexpr ::std::size_t kSize = 0x10u;
+    static constexpr bool kIsOpenGeneric = false;
+};
+} // namespace offsets
+
+inline static constexpr ::std::uint32_t SR_TypeDefinitionIndex = 3853u;
+#pragma pack(push, 1)
+class SR : public ::Il2CppObject {
+public:
+#ifndef UNITYSDK_EXTERNAL_ONLY
+#endif // UNITYSDK_EXTERNAL_ONLY
+};
+#pragma pack(pop)
+UNITYSDK_DIAG_PUSH
+static_assert(sizeof(SR) == 0x10, "SR size mismatch");
+UNITYSDK_DIAG_POP
+} // namespace FxResources::System::Numerics::Vectors

@@ -1,0 +1,10 @@
+#pragma once
+#include "unitysdk.h"
+#include "fwd.h"
+#include "types/Assembly_CSharp_369ADE/hp/HPICNGFLLCA.h"
+#include "types/Assembly_CSharp_369ADE/ab/AbilityStatic.h"
+#include "types/Assembly_CSharp_369ADE/ab/AbilityStatic__u_u_c.h"
+#include "types/Assembly_CSharp_369ADE/ab/AbilityStatic__u_u_c_u_DisplayClass84_0.h"
+#include "types/Assembly_CSharp_369ADE/im/IMGGLIKONAG.h"
+#include "types/Assembly_CSharp_369ADE/de/DEIKONKBCAK.h"
+#include "types/Assembly_CSharp_369ADE/ae/AEEKMHCMBPL.h"

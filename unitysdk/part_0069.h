@@ -1,0 +1,11 @@
+#pragma once
+#include "unitysdk.h"
+#include "fwd.h"
+#include "types/UnityEngine_CoreModule_1759DF/re/Renderer.h"
+#include "types/UnityEngine_CoreModule_1759DF/re/RenderSettings.h"
+#include "types/UnityEngine_CoreModule_1759DF/sh/Shader.h"
+#include "types/UnityEngine_CoreModule_1759DF/ma/Material.h"
+#include "types/UnityEngine_CoreModule_1759DF/fl/Flare.h"
+#include "types/UnityEngine_CoreModule_1759DF/pr/Projector.h"
+#include "types/UnityEngine_CoreModule_1759DF/li/LightBakingOutput.h"
+#include "types/UnityEngine_CoreModule_1759DF/li/LightShadowCasterMode.h"

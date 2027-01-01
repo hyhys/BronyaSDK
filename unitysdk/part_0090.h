@@ -1,0 +1,10 @@
+#pragma once
+#include "unitysdk.h"
+#include "fwd.h"
+#include "types/UnityEngine_PhysicsModule_4E7323/Physics.h"
+#include "types/UnityEngine_TerrainModule_AF9881/Terrain.h"
+#include "types/UnityEngine_TerrainModule_AF9881/TerrainAdditionalComponent.h"
+#include "types/UnityEngine_TerrainModule_AF9881/TreePrototype.h"
+#include "types/UnityEngine_TerrainModule_AF9881/DetailRenderMode.h"
+#include "types/UnityEngine_TerrainModule_AF9881/DetailPrototype.h"
+#include "types/UnityEngine_TerrainModule_AF9881/TreeInstance.h"

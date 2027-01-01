@@ -1,0 +1,54 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/fwd.h"
+#include "unitysdk/types/RPG_GameCore_Config_19AA02/js/JsonConfig.h"
+#include "unitysdk/types/RPG_GameCore_Foundation_E0583D/te/TextID.h"
+
+#define PEMAHMMMPIF_CTOR_OFFSET UNITYSDK_OFFSET(0x1F37A830)
+#define PEMAHMMMPIF_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F37A690)
+
+namespace offsets {
+struct PEMAHMMMPIF_Offsets {
+    static constexpr ::std::uint32_t kTypeDefIndex = 24421u;
+    static constexpr ::std::size_t kSize = 0x28u;
+    static constexpr bool kIsOpenGeneric = false;
+    static constexpr ::std::size_t kField_PBLPLDJKPEI = 0x10u;
+    static constexpr ::std::size_t kField_HODEGKDKNIM = 0x18u;
+    static constexpr ::std::uintptr_t kRva__ctor = 0x1F37A830u;
+    static constexpr ::std::uintptr_t kRva_OJNNBEJLDIJ = 0x1F37A690u;
+};
+} // namespace offsets
+
+inline static constexpr ::std::uint32_t PEMAHMMMPIF_TypeDefinitionIndex = 24421u;
+#pragma pack(push, 1)
+class PEMAHMMMPIF : public ::RPG::GameCore::JsonConfig {
+public:
+    ::Il2CppArray<::RPG::GameCore::DynamicFloat*>* PBLPLDJKPEI; // 0x10
+    ::RPG::Client::TextID HODEGKDKNIM; // 0x18
+#ifndef UNITYSDK_EXTERNAL_ONLY
+    using Fn__ctor = ::System::Void (*)(void*, const ::MethodInfo*);
+    struct Hook__ctor { static constexpr ::std::uintptr_t rva = 0x1F37A830u; static constexpr int slot = -1; static constexpr ::std::string_view name = ".ctor"; using Fn = Fn__ctor; };
+    ::System::Void _ctor(const ::MethodInfo* sdk_method_info = nullptr) {
+        if (!::hIl2Cpp || PEMAHMMMPIF_CTOR_OFFSET == 0) {
+            return;
+        }
+        auto sdk_fn = reinterpret_cast<::System::Void (*)(void*, const ::MethodInfo*)>(static_cast<::std::uint8_t*>(::hIl2Cpp) + PEMAHMMMPIF_CTOR_OFFSET);
+        sdk_fn(this, sdk_method_info);
+    }
+    using Fn_OJNNBEJLDIJ = ::System::Void (*)(::FCOEMCEDLNL*, ::PEMAHMMMPIF**, const ::MethodInfo*);
+    struct Hook_OJNNBEJLDIJ { static constexpr ::std::uintptr_t rva = 0x1F37A690u; static constexpr int slot = -1; static constexpr ::std::string_view name = "OJNNBEJLDIJ"; using Fn = Fn_OJNNBEJLDIJ; };
+    static ::System::Void OJNNBEJLDIJ(::FCOEMCEDLNL* a1, ::PEMAHMMMPIF** a2, const ::MethodInfo* sdk_method_info = nullptr) {
+        if (!::hIl2Cpp || PEMAHMMMPIF_OJNNBEJLDIJ_OFFSET == 0) {
+            return;
+        }
+        auto sdk_fn = reinterpret_cast<::System::Void (*)(::FCOEMCEDLNL*, ::PEMAHMMMPIF**, const ::MethodInfo*)>(static_cast<::std::uint8_t*>(::hIl2Cpp) + PEMAHMMMPIF_OJNNBEJLDIJ_OFFSET);
+        sdk_fn(a1, a2, sdk_method_info);
+    }
+#endif // UNITYSDK_EXTERNAL_ONLY
+};
+#pragma pack(pop)
+UNITYSDK_DIAG_PUSH
+static_assert(sizeof(PEMAHMMMPIF) == 0x28, "PEMAHMMMPIF size mismatch");
+static_assert(offsetof(PEMAHMMMPIF, PBLPLDJKPEI) == 0x10, "PEMAHMMMPIF.PBLPLDJKPEI offset mismatch");
+static_assert(offsetof(PEMAHMMMPIF, HODEGKDKNIM) == 0x18, "PEMAHMMMPIF.HODEGKDKNIM offset mismatch");
+UNITYSDK_DIAG_POP

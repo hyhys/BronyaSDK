@@ -1,0 +1,276 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/fwd.h"
+
+#define JEODEMHEBKC_CTOR_OFFSET UNITYSDK_OFFSET(0x209099A0)
+#define JEODEMHEBKC_CTOR_OFFSET_2 UNITYSDK_OFFSET(0x209099B0)
+#define JEODEMHEBKC_CCTOR_OFFSET UNITYSDK_OFFSET(0x2090A0B0)
+#define JEODEMHEBKC_JJGHOBBFNJD_OFFSET UNITYSDK_OFFSET(0x20909930)
+#define JEODEMHEBKC_PB_GOOGLE_PROTOBUF_IMESSAGE_GET_DESCRIPTOR_OFFSET UNITYSDK_OFFSET(0x20909990)
+#define JEODEMHEBKC_CLONE_OFFSET UNITYSDK_OFFSET(0x209099E0)
+#define JEODEMHEBKC_MOKGANHMKII_OFFSET UNITYSDK_OFFSET(0x20909A50)
+#define JEODEMHEBKC_GMHHHNEBJEP_OFFSET UNITYSDK_OFFSET(0x20909A60)
+#define JEODEMHEBKC_JODBIKCOKPA_OFFSET UNITYSDK_OFFSET(0x20909A70)
+#define JEODEMHEBKC_MGHDAHFEGHK_OFFSET UNITYSDK_OFFSET(0x20909A80)
+#define JEODEMHEBKC_EQUALS_OFFSET UNITYSDK_OFFSET(0x20909A90)
+#define JEODEMHEBKC_EQUALS_OFFSET_2 UNITYSDK_OFFSET(0x20909BA0)
+#define JEODEMHEBKC_GETHASHCODE_OFFSET UNITYSDK_OFFSET(0x20909C70)
+#define JEODEMHEBKC_TOSTRING_OFFSET UNITYSDK_OFFSET(0x20909CA0)
+#define JEODEMHEBKC_WRITETO_OFFSET UNITYSDK_OFFSET(0x20909D00)
+#define JEODEMHEBKC_CALCULATESIZE_OFFSET UNITYSDK_OFFSET(0x20909DE0)
+#define JEODEMHEBKC_MERGEFROM_OFFSET UNITYSDK_OFFSET(0x20909EF0)
+#define JEODEMHEBKC_MERGEFROM_OFFSET_2 UNITYSDK_OFFSET(0x20909F30)
+
+namespace offsets {
+struct JEODEMHEBKC_Offsets {
+    static constexpr ::std::uint32_t kTypeDefIndex = 27529u;
+    static constexpr ::std::size_t kSize = 0x20u;
+    static constexpr bool kIsOpenGeneric = false;
+    static constexpr ::std::size_t kField_DHHIJOGAOFI = 0x10u;
+    static constexpr ::std::size_t kField_LAPDJOMDENI = 0x18u;
+    static constexpr ::std::size_t kField_KEALMALFHLF = 0x1Cu;
+    static constexpr ::std::uint32_t kStatic_CHLCMCKIGKG = 0x46F70u;
+    static constexpr ::std::uintptr_t kRva__ctor = 0x209099A0u;
+    static constexpr ::std::uintptr_t kRva__ctor_2 = 0x209099B0u;
+    static constexpr ::std::uintptr_t kRva__cctor = 0x2090A0B0u;
+    static constexpr ::std::uintptr_t kRva_JJGHOBBFNJD = 0x20909930u;
+    static constexpr ::std::uintptr_t kRva_pb_u_Google_Protobuf_IMessage_get_Descriptor = 0x20909990u;
+    static constexpr int kSlot_pb_u_Google_Protobuf_IMessage_get_Descriptor = 8;
+    static constexpr ::std::uintptr_t kRva_Clone = 0x209099E0u;
+    static constexpr int kSlot_Clone = 10;
+    static constexpr ::std::uintptr_t kRva_MOKGANHMKII = 0x20909A50u;
+    static constexpr ::std::uintptr_t kRva_GMHHHNEBJEP = 0x20909A60u;
+    static constexpr ::std::uintptr_t kRva_JODBIKCOKPA = 0x20909A70u;
+    static constexpr ::std::uintptr_t kRva_MGHDAHFEGHK = 0x20909A80u;
+    static constexpr ::std::uintptr_t kRva_Equals = 0x20909A90u;
+    static constexpr int kSlot_Equals = 0;
+    static constexpr ::std::uintptr_t kRva_Equals_2 = 0x20909BA0u;
+    static constexpr int kSlot_Equals_2 = 9;
+    static constexpr ::std::uintptr_t kRva_GetHashCode = 0x20909C70u;
+    static constexpr int kSlot_GetHashCode = 2;
+    static constexpr ::std::uintptr_t kRva_ToString = 0x20909CA0u;
+    static constexpr int kSlot_ToString = 3;
+    static constexpr ::std::uintptr_t kRva_WriteTo = 0x20909D00u;
+    static constexpr int kSlot_WriteTo = 6;
+    static constexpr ::std::uintptr_t kRva_CalculateSize = 0x20909DE0u;
+    static constexpr int kSlot_CalculateSize = 7;
+    static constexpr ::std::uintptr_t kRva_MergeFrom = 0x20909EF0u;
+    static constexpr int kSlot_MergeFrom = 4;
+    static constexpr ::std::uintptr_t kRva_MergeFrom_2 = 0x20909F30u;
+    static constexpr int kSlot_MergeFrom_2 = 5;
+};
+} // namespace offsets
+
+inline static constexpr ::std::uint32_t JEODEMHEBKC_TypeDefinitionIndex = 27529u;
+#pragma pack(push, 1)
+class JEODEMHEBKC : public ::Il2CppObject {
+public:
+    using u_u_c = ::JEODEMHEBKC__u_u_c;
+    ::Google::Protobuf::UnknownFieldSet* DHHIJOGAOFI; // 0x10
+    ::System::UInt32 LAPDJOMDENI; // 0x18
+    ::System::UInt32 KEALMALFHLF; // 0x1C
+#ifndef UNITYSDK_EXTERNAL_ONLY
+    [[nodiscard]] static ::Il2CppObject** StaticGet_CHLCMCKIGKG() noexcept {
+        return reinterpret_cast<::Il2CppObject**>(::Il2CppClass::GetStaticFieldFromIndex(JEODEMHEBKC_TypeDefinitionIndex, 0x46F70u));
+    }
+    using Fn__ctor = ::System::Void (*)(void*, const ::MethodInfo*);
+    struct Hook__ctor { static constexpr ::std::uintptr_t rva = 0x209099A0u; static constexpr int slot = -1; static constexpr ::std::string_view name = ".ctor"; using Fn = Fn__ctor; };
+    ::System::Void _ctor(const ::MethodInfo* sdk_method_info = nullptr) {
+        if (!::hIl2Cpp || JEODEMHEBKC_CTOR_OFFSET == 0) {
+            return;
+        }
+        auto sdk_fn = reinterpret_cast<::System::Void (*)(void*, const ::MethodInfo*)>(static_cast<::std::uint8_t*>(::hIl2Cpp) + JEODEMHEBKC_CTOR_OFFSET);
+        sdk_fn(this, sdk_method_info);
+    }
+    using Fn__ctor_2 = ::System::Void (*)(void*, ::JEODEMHEBKC*, const ::MethodInfo*);
+    struct Hook__ctor_2 { static constexpr ::std::uintptr_t rva = 0x209099B0u; static constexpr int slot = -1; static constexpr ::std::string_view name = ".ctor"; using Fn = Fn__ctor_2; };
+    ::System::Void _ctor_2(::JEODEMHEBKC* a1, const ::MethodInfo* sdk_method_info = nullptr) {
+        if (!::hIl2Cpp || JEODEMHEBKC_CTOR_OFFSET_2 == 0) {
+            return;
+        }
+        auto sdk_fn = reinterpret_cast<::System::Void (*)(void*, ::JEODEMHEBKC*, const ::MethodInfo*)>(static_cast<::std::uint8_t*>(::hIl2Cpp) + JEODEMHEBKC_CTOR_OFFSET_2);
+        sdk_fn(this, a1, sdk_method_info);
+    }
+    using Fn__cctor = ::System::Void (*)(const ::MethodInfo*);
+    struct Hook__cctor { static constexpr ::std::uintptr_t rva = 0x2090A0B0u; static constexpr int slot = -1; static constexpr ::std::string_view name = ".cctor"; using Fn = Fn__cctor; };
+    static ::System::Void _cctor(const ::MethodInfo* sdk_method_info = nullptr) {
+        if (!::hIl2Cpp || JEODEMHEBKC_CCTOR_OFFSET == 0) {
+            return;
+        }
+        auto sdk_fn = reinterpret_cast<::System::Void (*)(const ::MethodInfo*)>(static_cast<::std::uint8_t*>(::hIl2Cpp) + JEODEMHEBKC_CCTOR_OFFSET);
+        sdk_fn(sdk_method_info);
+    }
+    using Fn_JJGHOBBFNJD = ::Il2CppObject* (*)(const ::MethodInfo*);
+    struct Hook_JJGHOBBFNJD { static constexpr ::std::uintptr_t rva = 0x20909930u; static constexpr int slot = -1; static constexpr ::std::string_view name = "JJGHOBBFNJD"; using Fn = Fn_JJGHOBBFNJD; };
+    static ::Il2CppObject* JJGHOBBFNJD(const ::MethodInfo* sdk_method_info = nullptr) {
+        if (!::hIl2Cpp || JEODEMHEBKC_JJGHOBBFNJD_OFFSET == 0) {
+            return nullptr;
+        }
+        auto sdk_fn = reinterpret_cast<::Il2CppObject* (*)(const ::MethodInfo*)>(static_cast<::std::uint8_t*>(::hIl2Cpp) + JEODEMHEBKC_JJGHOBBFNJD_OFFSET);
+        return sdk_fn(sdk_method_info);
+    }
+    using Fn_pb_u_Google_Protobuf_IMessage_get_Descriptor = ::Google::Protobuf::Reflection::MessageDescriptor* (*)(void*, const ::MethodInfo*);
+    struct Hook_pb_u_Google_Protobuf_IMessage_get_Descriptor { static constexpr ::std::uintptr_t rva = 0x20909990u; static constexpr int slot = 8; static constexpr ::std::string_view name = "pb::Google.Protobuf.IMessage.get_Descriptor"; using Fn = Fn_pb_u_Google_Protobuf_IMessage_get_Descriptor; };
+    ::Google::Protobuf::Reflection::MessageDescriptor* pb_u_Google_Protobuf_IMessage_get_Descriptor(const ::MethodInfo* sdk_method_info = nullptr) {
+        if (!::hIl2Cpp || JEODEMHEBKC_PB_GOOGLE_PROTOBUF_IMESSAGE_GET_DESCRIPTOR_OFFSET == 0) {
+            return nullptr;
+        }
+        auto sdk_fn = reinterpret_cast<::Google::Protobuf::Reflection::MessageDescriptor* (*)(void*, const ::MethodInfo*)>(static_cast<::std::uint8_t*>(::hIl2Cpp) + JEODEMHEBKC_PB_GOOGLE_PROTOBUF_IMESSAGE_GET_DESCRIPTOR_OFFSET);
+        return sdk_fn(this, sdk_method_info);
+    }
+    ::Google::Protobuf::Reflection::MessageDescriptor* CallVirtual_pb_u_Google_Protobuf_IMessage_get_Descriptor() {
+        return ::unitysdk::invoke_virtual<::Google::Protobuf::Reflection::MessageDescriptor*>(reinterpret_cast<::Il2CppObject*>(this), 8);
+    }
+    using Fn_Clone = ::JEODEMHEBKC* (*)(void*, const ::MethodInfo*);
+    struct Hook_Clone { static constexpr ::std::uintptr_t rva = 0x209099E0u; static constexpr int slot = 10; static constexpr ::std::string_view name = "Clone"; using Fn = Fn_Clone; };
+    ::JEODEMHEBKC* Clone(const ::MethodInfo* sdk_method_info = nullptr) {
+        if (!::hIl2Cpp || JEODEMHEBKC_CLONE_OFFSET == 0) {
+            return nullptr;
+        }
+        auto sdk_fn = reinterpret_cast<::JEODEMHEBKC* (*)(void*, const ::MethodInfo*)>(static_cast<::std::uint8_t*>(::hIl2Cpp) + JEODEMHEBKC_CLONE_OFFSET);
+        return sdk_fn(this, sdk_method_info);
+    }
+    ::JEODEMHEBKC* CallVirtual_Clone() {
+        return ::unitysdk::invoke_virtual<::JEODEMHEBKC*>(reinterpret_cast<::Il2CppObject*>(this), 10);
+    }
+    using Fn_MOKGANHMKII = ::System::UInt32 (*)(void*, const ::MethodInfo*);
+    struct Hook_MOKGANHMKII { static constexpr ::std::uintptr_t rva = 0x20909A50u; static constexpr int slot = -1; static constexpr ::std::string_view name = "MOKGANHMKII"; using Fn = Fn_MOKGANHMKII; };
+    ::System::UInt32 MOKGANHMKII(const ::MethodInfo* sdk_method_info = nullptr) {
+        if (!::hIl2Cpp || JEODEMHEBKC_MOKGANHMKII_OFFSET == 0) {
+            return {};
+        }
+        auto sdk_fn = reinterpret_cast<::System::UInt32 (*)(void*, const ::MethodInfo*)>(static_cast<::std::uint8_t*>(::hIl2Cpp) + JEODEMHEBKC_MOKGANHMKII_OFFSET);
+        return sdk_fn(this, sdk_method_info);
+    }
+    using Fn_GMHHHNEBJEP = ::System::Void (*)(void*, ::System::UInt32, const ::MethodInfo*);
+    struct Hook_GMHHHNEBJEP { static constexpr ::std::uintptr_t rva = 0x20909A60u; static constexpr int slot = -1; static constexpr ::std::string_view name = "GMHHHNEBJEP"; using Fn = Fn_GMHHHNEBJEP; };
+    ::System::Void GMHHHNEBJEP(::System::UInt32 a1, const ::MethodInfo* sdk_method_info = nullptr) {
+        if (!::hIl2Cpp || JEODEMHEBKC_GMHHHNEBJEP_OFFSET == 0) {
+            return;
+        }
+        auto sdk_fn = reinterpret_cast<::System::Void (*)(void*, ::System::UInt32, const ::MethodInfo*)>(static_cast<::std::uint8_t*>(::hIl2Cpp) + JEODEMHEBKC_GMHHHNEBJEP_OFFSET);
+        sdk_fn(this, a1, sdk_method_info);
+    }
+    using Fn_JODBIKCOKPA = ::System::UInt32 (*)(void*, const ::MethodInfo*);
+    struct Hook_JODBIKCOKPA { static constexpr ::std::uintptr_t rva = 0x20909A70u; static constexpr int slot = -1; static constexpr ::std::string_view name = "JODBIKCOKPA"; using Fn = Fn_JODBIKCOKPA; };
+    ::System::UInt32 JODBIKCOKPA(const ::MethodInfo* sdk_method_info = nullptr) {
+        if (!::hIl2Cpp || JEODEMHEBKC_JODBIKCOKPA_OFFSET == 0) {
+            return {};
+        }
+        auto sdk_fn = reinterpret_cast<::System::UInt32 (*)(void*, const ::MethodInfo*)>(static_cast<::std::uint8_t*>(::hIl2Cpp) + JEODEMHEBKC_JODBIKCOKPA_OFFSET);
+        return sdk_fn(this, sdk_method_info);
+    }
+    using Fn_MGHDAHFEGHK = ::System::Void (*)(void*, ::System::UInt32, const ::MethodInfo*);
+    struct Hook_MGHDAHFEGHK { static constexpr ::std::uintptr_t rva = 0x20909A80u; static constexpr int slot = -1; static constexpr ::std::string_view name = "MGHDAHFEGHK"; using Fn = Fn_MGHDAHFEGHK; };
+    ::System::Void MGHDAHFEGHK(::System::UInt32 a1, const ::MethodInfo* sdk_method_info = nullptr) {
+        if (!::hIl2Cpp || JEODEMHEBKC_MGHDAHFEGHK_OFFSET == 0) {
+            return;
+        }
+        auto sdk_fn = reinterpret_cast<::System::Void (*)(void*, ::System::UInt32, const ::MethodInfo*)>(static_cast<::std::uint8_t*>(::hIl2Cpp) + JEODEMHEBKC_MGHDAHFEGHK_OFFSET);
+        sdk_fn(this, a1, sdk_method_info);
+    }
+    using Fn_Equals = ::System::Boolean (*)(void*, ::Il2CppObject*, const ::MethodInfo*);
+    struct Hook_Equals { static constexpr ::std::uintptr_t rva = 0x20909A90u; static constexpr int slot = 0; static constexpr ::std::string_view name = "Equals"; using Fn = Fn_Equals; };
+    ::System::Boolean Equals(::Il2CppObject* a1, const ::MethodInfo* sdk_method_info = nullptr) {
+        if (!::hIl2Cpp || JEODEMHEBKC_EQUALS_OFFSET == 0) {
+            return {};
+        }
+        auto sdk_fn = reinterpret_cast<::System::Boolean (*)(void*, ::Il2CppObject*, const ::MethodInfo*)>(static_cast<::std::uint8_t*>(::hIl2Cpp) + JEODEMHEBKC_EQUALS_OFFSET);
+        return sdk_fn(this, a1, sdk_method_info);
+    }
+    ::System::Boolean CallVirtual_Equals(::Il2CppObject* a1) {
+        return ::unitysdk::invoke_virtual<::System::Boolean>(reinterpret_cast<::Il2CppObject*>(this), 0, a1);
+    }
+    using Fn_Equals_2 = ::System::Boolean (*)(void*, ::JEODEMHEBKC*, const ::MethodInfo*);
+    struct Hook_Equals_2 { static constexpr ::std::uintptr_t rva = 0x20909BA0u; static constexpr int slot = 9; static constexpr ::std::string_view name = "Equals"; using Fn = Fn_Equals_2; };
+    ::System::Boolean Equals_2(::JEODEMHEBKC* a1, const ::MethodInfo* sdk_method_info = nullptr) {
+        if (!::hIl2Cpp || JEODEMHEBKC_EQUALS_OFFSET_2 == 0) {
+            return {};
+        }
+        auto sdk_fn = reinterpret_cast<::System::Boolean (*)(void*, ::JEODEMHEBKC*, const ::MethodInfo*)>(static_cast<::std::uint8_t*>(::hIl2Cpp) + JEODEMHEBKC_EQUALS_OFFSET_2);
+        return sdk_fn(this, a1, sdk_method_info);
+    }
+    ::System::Boolean CallVirtual_Equals_2(::JEODEMHEBKC* a1) {
+        return ::unitysdk::invoke_virtual<::System::Boolean>(reinterpret_cast<::Il2CppObject*>(this), 9, a1);
+    }
+    using Fn_GetHashCode = ::System::Int32 (*)(void*, const ::MethodInfo*);
+    struct Hook_GetHashCode { static constexpr ::std::uintptr_t rva = 0x20909C70u; static constexpr int slot = 2; static constexpr ::std::string_view name = "GetHashCode"; using Fn = Fn_GetHashCode; };
+    ::System::Int32 GetHashCode(const ::MethodInfo* sdk_method_info = nullptr) {
+        if (!::hIl2Cpp || JEODEMHEBKC_GETHASHCODE_OFFSET == 0) {
+            return {};
+        }
+        auto sdk_fn = reinterpret_cast<::System::Int32 (*)(void*, const ::MethodInfo*)>(static_cast<::std::uint8_t*>(::hIl2Cpp) + JEODEMHEBKC_GETHASHCODE_OFFSET);
+        return sdk_fn(this, sdk_method_info);
+    }
+    ::System::Int32 CallVirtual_GetHashCode() {
+        return ::unitysdk::invoke_virtual<::System::Int32>(reinterpret_cast<::Il2CppObject*>(this), 2);
+    }
+    using Fn_ToString = ::System::String* (*)(void*, const ::MethodInfo*);
+    struct Hook_ToString { static constexpr ::std::uintptr_t rva = 0x20909CA0u; static constexpr int slot = 3; static constexpr ::std::string_view name = "ToString"; using Fn = Fn_ToString; };
+    ::System::String* ToString(const ::MethodInfo* sdk_method_info = nullptr) {
+        if (!::hIl2Cpp || JEODEMHEBKC_TOSTRING_OFFSET == 0) {
+            return nullptr;
+        }
+        auto sdk_fn = reinterpret_cast<::System::String* (*)(void*, const ::MethodInfo*)>(static_cast<::std::uint8_t*>(::hIl2Cpp) + JEODEMHEBKC_TOSTRING_OFFSET);
+        return sdk_fn(this, sdk_method_info);
+    }
+    ::System::String* CallVirtual_ToString() {
+        return ::unitysdk::invoke_virtual<::System::String*>(reinterpret_cast<::Il2CppObject*>(this), 3);
+    }
+    using Fn_WriteTo = ::System::Void (*)(void*, ::Google::Protobuf::CodedOutputStream*, const ::MethodInfo*);
+    struct Hook_WriteTo { static constexpr ::std::uintptr_t rva = 0x20909D00u; static constexpr int slot = 6; static constexpr ::std::string_view name = "WriteTo"; using Fn = Fn_WriteTo; };
+    ::System::Void WriteTo(::Google::Protobuf::CodedOutputStream* a1, const ::MethodInfo* sdk_method_info = nullptr) {
+        if (!::hIl2Cpp || JEODEMHEBKC_WRITETO_OFFSET == 0) {
+            return;
+        }
+        auto sdk_fn = reinterpret_cast<::System::Void (*)(void*, ::Google::Protobuf::CodedOutputStream*, const ::MethodInfo*)>(static_cast<::std::uint8_t*>(::hIl2Cpp) + JEODEMHEBKC_WRITETO_OFFSET);
+        sdk_fn(this, a1, sdk_method_info);
+    }
+    ::System::Void CallVirtual_WriteTo(::Google::Protobuf::CodedOutputStream* a1) {
+        return ::unitysdk::invoke_virtual<::System::Void>(reinterpret_cast<::Il2CppObject*>(this), 6, a1);
+    }
+    using Fn_CalculateSize = ::System::Int32 (*)(void*, const ::MethodInfo*);
+    struct Hook_CalculateSize { static constexpr ::std::uintptr_t rva = 0x20909DE0u; static constexpr int slot = 7; static constexpr ::std::string_view name = "CalculateSize"; using Fn = Fn_CalculateSize; };
+    ::System::Int32 CalculateSize(const ::MethodInfo* sdk_method_info = nullptr) {
+        if (!::hIl2Cpp || JEODEMHEBKC_CALCULATESIZE_OFFSET == 0) {
+            return {};
+        }
+        auto sdk_fn = reinterpret_cast<::System::Int32 (*)(void*, const ::MethodInfo*)>(static_cast<::std::uint8_t*>(::hIl2Cpp) + JEODEMHEBKC_CALCULATESIZE_OFFSET);
+        return sdk_fn(this, sdk_method_info);
+    }
+    ::System::Int32 CallVirtual_CalculateSize() {
+        return ::unitysdk::invoke_virtual<::System::Int32>(reinterpret_cast<::Il2CppObject*>(this), 7);
+    }
+    using Fn_MergeFrom = ::System::Void (*)(void*, ::JEODEMHEBKC*, const ::MethodInfo*);
+    struct Hook_MergeFrom { static constexpr ::std::uintptr_t rva = 0x20909EF0u; static constexpr int slot = 4; static constexpr ::std::string_view name = "MergeFrom"; using Fn = Fn_MergeFrom; };
+    ::System::Void MergeFrom(::JEODEMHEBKC* a1, const ::MethodInfo* sdk_method_info = nullptr) {
+        if (!::hIl2Cpp || JEODEMHEBKC_MERGEFROM_OFFSET == 0) {
+            return;
+        }
+        auto sdk_fn = reinterpret_cast<::System::Void (*)(void*, ::JEODEMHEBKC*, const ::MethodInfo*)>(static_cast<::std::uint8_t*>(::hIl2Cpp) + JEODEMHEBKC_MERGEFROM_OFFSET);
+        sdk_fn(this, a1, sdk_method_info);
+    }
+    ::System::Void CallVirtual_MergeFrom(::JEODEMHEBKC* a1) {
+        return ::unitysdk::invoke_virtual<::System::Void>(reinterpret_cast<::Il2CppObject*>(this), 4, a1);
+    }
+    using Fn_MergeFrom_2 = ::System::Void (*)(void*, ::Google::Protobuf::CodedInputStream*, const ::MethodInfo*);
+    struct Hook_MergeFrom_2 { static constexpr ::std::uintptr_t rva = 0x20909F30u; static constexpr int slot = 5; static constexpr ::std::string_view name = "MergeFrom"; using Fn = Fn_MergeFrom_2; };
+    ::System::Void MergeFrom_2(::Google::Protobuf::CodedInputStream* a1, const ::MethodInfo* sdk_method_info = nullptr) {
+        if (!::hIl2Cpp || JEODEMHEBKC_MERGEFROM_OFFSET_2 == 0) {
+            return;
+        }
+        auto sdk_fn = reinterpret_cast<::System::Void (*)(void*, ::Google::Protobuf::CodedInputStream*, const ::MethodInfo*)>(static_cast<::std::uint8_t*>(::hIl2Cpp) + JEODEMHEBKC_MERGEFROM_OFFSET_2);
+        sdk_fn(this, a1, sdk_method_info);
+    }
+    ::System::Void CallVirtual_MergeFrom_2(::Google::Protobuf::CodedInputStream* a1) {
+        return ::unitysdk::invoke_virtual<::System::Void>(reinterpret_cast<::Il2CppObject*>(this), 5, a1);
+    }
+#endif // UNITYSDK_EXTERNAL_ONLY
+};
+#pragma pack(pop)
+UNITYSDK_DIAG_PUSH
+static_assert(sizeof(JEODEMHEBKC) == 0x20, "JEODEMHEBKC size mismatch");
+static_assert(offsetof(JEODEMHEBKC, DHHIJOGAOFI) == 0x10, "JEODEMHEBKC.DHHIJOGAOFI offset mismatch");
+static_assert(offsetof(JEODEMHEBKC, LAPDJOMDENI) == 0x18, "JEODEMHEBKC.LAPDJOMDENI offset mismatch");
+static_assert(offsetof(JEODEMHEBKC, KEALMALFHLF) == 0x1C, "JEODEMHEBKC.KEALMALFHLF offset mismatch");
+UNITYSDK_DIAG_POP

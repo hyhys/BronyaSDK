@@ -1,0 +1,9 @@
+#pragma once
+#include "unitysdk.h"
+#include "fwd.h"
+#include "types/RPG_Client_LittleGame_CCD01D/eh/EHOFEPBAHNK.h"
+#include "types/RPG_Client_LittleGame_CCD01D/eh/EHOFEPBAHNK__u_u_c.h"
+#include "types/RPG_Client_LittleGame_CCD01D/oc/OCPOIDCNJDA.h"
+#include "types/RPG_Client_LittleGame_CCD01D/og/OGNKCFNIPCJ.h"
+#include "types/RPG_Client_LittleGame_CCD01D/kd/KDLFNBJAKLJ.h"
+#include "types/RPG_Client_LittleGame_CCD01D/kd/KDLFNBJAKLJ__u_u_c.h"

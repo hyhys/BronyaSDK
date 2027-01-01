@@ -1,0 +1,9 @@
+#pragma once
+#include "unitysdk.h"
+#include "fwd.h"
+#include "types/RPG_Client_LittleGame_CCD01D/el/ElfRestaurantGameEntity.h"
+#include "types/RPG_Client_LittleGame_CCD01D/gc/GCPNPKEOHPA.h"
+#include "types/RPG_Client_LittleGame_CCD01D/ba/BAAADOPPCPM.h"
+#include "types/RPG_Client_LittleGame_CCD01D/ba/BAAADOPPCPM__u_u_c.h"
+#include "types/RPG_Client_LittleGame_CCD01D/kn/KNOGDAADPAF.h"
+#include "types/RPG_Client_LittleGame_CCD01D/ob/OBOIFMPIDGF.h"

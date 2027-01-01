@@ -1,0 +1,51 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/fwd.h"
+
+#define PHLHNGJGOHK_CTOR_OFFSET UNITYSDK_OFFSET(0x1EA06A50)
+
+namespace offsets {
+struct PHLHNGJGOHK_Offsets {
+    static constexpr ::std::uint32_t kTypeDefIndex = 43554u;
+    static constexpr ::std::size_t kSize = 0x28u;
+    static constexpr bool kIsOpenGeneric = false;
+    static constexpr ::std::size_t kField_OPNPNOPKKNF = 0x10u;
+    static constexpr ::std::size_t kField_POJIJMMGAFB = 0x14u;
+    static constexpr ::std::size_t kField_DFICEGNKJIA = 0x18u;
+    static constexpr ::std::size_t kField_GFBNEGMKDPB = 0x1Cu;
+    static constexpr ::std::size_t kField_OMGGBIEPJJE = 0x20u;
+    static constexpr ::std::uintptr_t kRva__ctor = 0x1EA06A50u;
+};
+} // namespace offsets
+
+inline static constexpr ::std::uint32_t PHLHNGJGOHK_TypeDefinitionIndex = 43554u;
+#pragma pack(push, 1)
+class PHLHNGJGOHK : public ::Il2CppObject {
+public:
+    ::System::Int32 OPNPNOPKKNF; // 0x10
+    ::System::Int32 POJIJMMGAFB; // 0x14
+    ::System::Int32 DFICEGNKJIA; // 0x18
+    ::System::Int32 GFBNEGMKDPB; // 0x1C
+    ::System::Int32 OMGGBIEPJJE; // 0x20
+    ::std::uint8_t _tail_pad_0x24[0x4];
+#ifndef UNITYSDK_EXTERNAL_ONLY
+    using Fn__ctor = ::System::Void (*)(void*, const ::MethodInfo*);
+    struct Hook__ctor { static constexpr ::std::uintptr_t rva = 0x1EA06A50u; static constexpr int slot = -1; static constexpr ::std::string_view name = ".ctor"; using Fn = Fn__ctor; };
+    ::System::Void _ctor(const ::MethodInfo* sdk_method_info = nullptr) {
+        if (!::hIl2Cpp || PHLHNGJGOHK_CTOR_OFFSET == 0) {
+            return;
+        }
+        auto sdk_fn = reinterpret_cast<::System::Void (*)(void*, const ::MethodInfo*)>(static_cast<::std::uint8_t*>(::hIl2Cpp) + PHLHNGJGOHK_CTOR_OFFSET);
+        sdk_fn(this, sdk_method_info);
+    }
+#endif // UNITYSDK_EXTERNAL_ONLY
+};
+#pragma pack(pop)
+UNITYSDK_DIAG_PUSH
+static_assert(sizeof(PHLHNGJGOHK) == 0x28, "PHLHNGJGOHK size mismatch");
+static_assert(offsetof(PHLHNGJGOHK, OPNPNOPKKNF) == 0x10, "PHLHNGJGOHK.OPNPNOPKKNF offset mismatch");
+static_assert(offsetof(PHLHNGJGOHK, POJIJMMGAFB) == 0x14, "PHLHNGJGOHK.POJIJMMGAFB offset mismatch");
+static_assert(offsetof(PHLHNGJGOHK, DFICEGNKJIA) == 0x18, "PHLHNGJGOHK.DFICEGNKJIA offset mismatch");
+static_assert(offsetof(PHLHNGJGOHK, GFBNEGMKDPB) == 0x1C, "PHLHNGJGOHK.GFBNEGMKDPB offset mismatch");
+static_assert(offsetof(PHLHNGJGOHK, OMGGBIEPJJE) == 0x20, "PHLHNGJGOHK.OMGGBIEPJJE offset mismatch");
+UNITYSDK_DIAG_POP

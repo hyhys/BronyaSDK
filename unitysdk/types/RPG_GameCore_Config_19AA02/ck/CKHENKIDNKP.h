@@ -1,0 +1,56 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/fwd.h"
+
+#define CKHENKIDNKP_CTOR_OFFSET UNITYSDK_OFFSET(0x1FD7A5D0)
+#define CKHENKIDNKP_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FD7A460)
+
+namespace offsets {
+struct CKHENKIDNKP_Offsets {
+    static constexpr ::std::uint32_t kTypeDefIndex = 11975u;
+    static constexpr ::std::size_t kSize = 0x20u;
+    static constexpr bool kIsOpenGeneric = false;
+    static constexpr ::std::size_t kField_DOBKKDIECDO = 0x10u;
+    static constexpr ::std::size_t kField_PHFMCACHFIJ = 0x14u;
+    static constexpr ::std::size_t kField_HNEIIAGADGO = 0x18u;
+    static constexpr ::std::uintptr_t kRva__ctor = 0x1FD7A5D0u;
+    static constexpr ::std::uintptr_t kRva_OJNNBEJLDIJ = 0x1FD7A460u;
+};
+} // namespace offsets
+
+inline static constexpr ::std::uint32_t CKHENKIDNKP_TypeDefinitionIndex = 11975u;
+#pragma pack(push, 1)
+class CKHENKIDNKP : public ::Il2CppObject {
+public:
+    ::System::UInt32 DOBKKDIECDO; // 0x10
+    ::System::UInt32 PHFMCACHFIJ; // 0x14
+    ::System::UInt32 HNEIIAGADGO; // 0x18
+    ::std::uint8_t _tail_pad_0x1C[0x4];
+#ifndef UNITYSDK_EXTERNAL_ONLY
+    using Fn__ctor = ::System::Void (*)(void*, const ::MethodInfo*);
+    struct Hook__ctor { static constexpr ::std::uintptr_t rva = 0x1FD7A5D0u; static constexpr int slot = -1; static constexpr ::std::string_view name = ".ctor"; using Fn = Fn__ctor; };
+    ::System::Void _ctor(const ::MethodInfo* sdk_method_info = nullptr) {
+        if (!::hIl2Cpp || CKHENKIDNKP_CTOR_OFFSET == 0) {
+            return;
+        }
+        auto sdk_fn = reinterpret_cast<::System::Void (*)(void*, const ::MethodInfo*)>(static_cast<::std::uint8_t*>(::hIl2Cpp) + CKHENKIDNKP_CTOR_OFFSET);
+        sdk_fn(this, sdk_method_info);
+    }
+    using Fn_OJNNBEJLDIJ = ::System::Void (*)(::FCOEMCEDLNL*, ::CKHENKIDNKP**, const ::MethodInfo*);
+    struct Hook_OJNNBEJLDIJ { static constexpr ::std::uintptr_t rva = 0x1FD7A460u; static constexpr int slot = -1; static constexpr ::std::string_view name = "OJNNBEJLDIJ"; using Fn = Fn_OJNNBEJLDIJ; };
+    static ::System::Void OJNNBEJLDIJ(::FCOEMCEDLNL* a1, ::CKHENKIDNKP** a2, const ::MethodInfo* sdk_method_info = nullptr) {
+        if (!::hIl2Cpp || CKHENKIDNKP_OJNNBEJLDIJ_OFFSET == 0) {
+            return;
+        }
+        auto sdk_fn = reinterpret_cast<::System::Void (*)(::FCOEMCEDLNL*, ::CKHENKIDNKP**, const ::MethodInfo*)>(static_cast<::std::uint8_t*>(::hIl2Cpp) + CKHENKIDNKP_OJNNBEJLDIJ_OFFSET);
+        sdk_fn(a1, a2, sdk_method_info);
+    }
+#endif // UNITYSDK_EXTERNAL_ONLY
+};
+#pragma pack(pop)
+UNITYSDK_DIAG_PUSH
+static_assert(sizeof(CKHENKIDNKP) == 0x20, "CKHENKIDNKP size mismatch");
+static_assert(offsetof(CKHENKIDNKP, DOBKKDIECDO) == 0x10, "CKHENKIDNKP.DOBKKDIECDO offset mismatch");
+static_assert(offsetof(CKHENKIDNKP, PHFMCACHFIJ) == 0x14, "CKHENKIDNKP.PHFMCACHFIJ offset mismatch");
+static_assert(offsetof(CKHENKIDNKP, HNEIIAGADGO) == 0x18, "CKHENKIDNKP.HNEIIAGADGO offset mismatch");
+UNITYSDK_DIAG_POP

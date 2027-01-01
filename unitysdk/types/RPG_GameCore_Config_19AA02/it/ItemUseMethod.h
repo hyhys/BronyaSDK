@@ -1,0 +1,43 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/fwd.h"
+
+namespace RPG::GameCore {
+namespace offsets {
+struct ItemUseMethod_Offsets {
+    static constexpr ::std::uint32_t kTypeDefIndex = 14373u;
+    static constexpr ::std::size_t kSize = 0x4u;
+    static constexpr bool kIsOpenGeneric = false;
+};
+} // namespace offsets
+
+enum class ItemUseMethod : ::System::Int32 {
+    Unknown = 0,
+    FixedRewardGift = 101,
+    RandomRewardGift = 102,
+    PlayerSelectedReward = 103,
+    PlayerSelectedRewardPack = 104,
+    TeamFoodBenefit = 201,
+    TeamSpecificFoodBenefit = 202,
+    ExternalSystemFoodBenefit = 203,
+    FindChest = 204,
+    PlayerSelectedDropGift = 301,
+    TreasureMap = 401,
+    Recipe = 501,
+    PerformanceProp = 601,
+    MonthlyCard = 701,
+    BPUnlock68 = 702,
+    BPUnlock128 = 703,
+    BPUpgradeFrom68To128 = 704,
+    AutoConversionItem = 801,
+    TravelBrochureUse = 901,
+    TravelBrochurePasterUse = 902,
+    PetSummonRecall = 1001,
+    ClientGoto = 1101,
+    FightFestMemorialPaper = 2501,
+    Anniv3rdLiveItem = 4201,
+    AsatPramadDiceItem = 4701,
+    BangbooDriveDisc = 4801,
+};
+static_assert(sizeof(ItemUseMethod) == 0x4, "ItemUseMethod enum size mismatch");
+} // namespace RPG::GameCore

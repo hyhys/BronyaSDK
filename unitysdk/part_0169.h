@@ -1,0 +1,10 @@
+#pragma once
+#include "unitysdk.h"
+#include "fwd.h"
+#include "types/RPG_GameCore_Config_19AA02/gu/GunPlayModeType.h"
+#include "types/RPG_GameCore_Config_19AA02/op/OperationTypeMask.h"
+#include "types/RPG_GameCore_Config_19AA02/ch/ChimeraTalkConditionType.h"
+#include "types/RPG_GameCore_Config_19AA02/re/RedDotType.h"
+#include "types/RPG_GameCore_Config_19AA02/el/ElfBehaviorStateType.h"
+#include "types/RPG_GameCore_Config_19AA02/fi/FiveDimSimpleProjectileMoveType.h"
+#include "types/RPG_GameCore_Config_19AA02/fi/FiveDimGrenadierAttackType.h"

@@ -1,0 +1,65 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/fwd.h"
+#include "unitysdk/types/RPG_GameCore_Config_19AA02/te/TeamTowersStatisticType.h"
+#include "unitysdk/types/RPG_GameCore_Foundation_E0583D/te/TextID.h"
+
+#define OJNEALELKJB_CTOR_OFFSET UNITYSDK_OFFSET(0x1F329390)
+#define OJNEALELKJB_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F329100)
+
+namespace offsets {
+struct OJNEALELKJB_Offsets {
+    static constexpr ::std::uint32_t kTypeDefIndex = 12911u;
+    static constexpr ::std::size_t kSize = 0x38u;
+    static constexpr bool kIsOpenGeneric = false;
+    static constexpr ::std::size_t kField_PBLPLDJKPEI = 0x10u;
+    static constexpr ::std::size_t kField_NMAHGFAPENI = 0x18u;
+    static constexpr ::std::size_t kField_GNLGHALIPLD = 0x28u;
+    static constexpr ::std::size_t kField_GMPGDEINODK = 0x2Cu;
+    static constexpr ::std::size_t kField_PHFMCACHFIJ = 0x30u;
+    static constexpr ::std::uintptr_t kRva__ctor = 0x1F329390u;
+    static constexpr ::std::uintptr_t kRva_OJNNBEJLDIJ = 0x1F329100u;
+};
+} // namespace offsets
+
+inline static constexpr ::std::uint32_t OJNEALELKJB_TypeDefinitionIndex = 12911u;
+#pragma pack(push, 1)
+class OJNEALELKJB : public ::Il2CppObject {
+public:
+    ::Il2CppArray<::System::UInt32>* PBLPLDJKPEI; // 0x10
+    ::RPG::Client::TextID NMAHGFAPENI; // 0x18
+    ::System::Boolean GNLGHALIPLD; // 0x28
+    ::std::uint8_t _pad_0x29[0x3];
+    ::RPG::GameCore::TeamTowersStatisticType GMPGDEINODK; // 0x2C
+    ::System::UInt32 PHFMCACHFIJ; // 0x30
+    ::std::uint8_t _tail_pad_0x34[0x4];
+#ifndef UNITYSDK_EXTERNAL_ONLY
+    using Fn__ctor = ::System::Void (*)(void*, const ::MethodInfo*);
+    struct Hook__ctor { static constexpr ::std::uintptr_t rva = 0x1F329390u; static constexpr int slot = -1; static constexpr ::std::string_view name = ".ctor"; using Fn = Fn__ctor; };
+    ::System::Void _ctor(const ::MethodInfo* sdk_method_info = nullptr) {
+        if (!::hIl2Cpp || OJNEALELKJB_CTOR_OFFSET == 0) {
+            return;
+        }
+        auto sdk_fn = reinterpret_cast<::System::Void (*)(void*, const ::MethodInfo*)>(static_cast<::std::uint8_t*>(::hIl2Cpp) + OJNEALELKJB_CTOR_OFFSET);
+        sdk_fn(this, sdk_method_info);
+    }
+    using Fn_OJNNBEJLDIJ = ::System::Void (*)(::FCOEMCEDLNL*, ::OJNEALELKJB**, const ::MethodInfo*);
+    struct Hook_OJNNBEJLDIJ { static constexpr ::std::uintptr_t rva = 0x1F329100u; static constexpr int slot = -1; static constexpr ::std::string_view name = "OJNNBEJLDIJ"; using Fn = Fn_OJNNBEJLDIJ; };
+    static ::System::Void OJNNBEJLDIJ(::FCOEMCEDLNL* a1, ::OJNEALELKJB** a2, const ::MethodInfo* sdk_method_info = nullptr) {
+        if (!::hIl2Cpp || OJNEALELKJB_OJNNBEJLDIJ_OFFSET == 0) {
+            return;
+        }
+        auto sdk_fn = reinterpret_cast<::System::Void (*)(::FCOEMCEDLNL*, ::OJNEALELKJB**, const ::MethodInfo*)>(static_cast<::std::uint8_t*>(::hIl2Cpp) + OJNEALELKJB_OJNNBEJLDIJ_OFFSET);
+        sdk_fn(a1, a2, sdk_method_info);
+    }
+#endif // UNITYSDK_EXTERNAL_ONLY
+};
+#pragma pack(pop)
+UNITYSDK_DIAG_PUSH
+static_assert(sizeof(OJNEALELKJB) == 0x38, "OJNEALELKJB size mismatch");
+static_assert(offsetof(OJNEALELKJB, PBLPLDJKPEI) == 0x10, "OJNEALELKJB.PBLPLDJKPEI offset mismatch");
+static_assert(offsetof(OJNEALELKJB, NMAHGFAPENI) == 0x18, "OJNEALELKJB.NMAHGFAPENI offset mismatch");
+static_assert(offsetof(OJNEALELKJB, GNLGHALIPLD) == 0x28, "OJNEALELKJB.GNLGHALIPLD offset mismatch");
+static_assert(offsetof(OJNEALELKJB, GMPGDEINODK) == 0x2C, "OJNEALELKJB.GMPGDEINODK offset mismatch");
+static_assert(offsetof(OJNEALELKJB, PHFMCACHFIJ) == 0x30, "OJNEALELKJB.PHFMCACHFIJ offset mismatch");
+UNITYSDK_DIAG_POP

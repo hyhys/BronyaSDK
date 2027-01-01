@@ -1,0 +1,77 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/fwd.h"
+#include "unitysdk/types/RPG_GameCore_Config_19AA02/ta/TaskConfig.h"
+
+#define RPG_GAMECORE_PLAYSCREENCRACK_CTOR_OFFSET UNITYSDK_OFFSET(0x1F9F4480)
+#define RPG_GAMECORE_PLAYSCREENCRACK_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F9F4450)
+#define RPG_GAMECORE_PLAYSCREENCRACK_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1F9F4490)
+
+namespace RPG::GameCore {
+namespace offsets {
+struct PlayScreenCrack_Offsets {
+    static constexpr ::std::uint32_t kTypeDefIndex = 21873u;
+    static constexpr ::std::size_t kSize = 0x38u;
+    static constexpr bool kIsOpenGeneric = false;
+    static constexpr ::std::size_t kField_ScreenCrackUI = 0x18u;
+    static constexpr ::std::size_t kField_EffectPath = 0x20u;
+    static constexpr ::std::size_t kField_UniqueEffectName = 0x28u;
+    static constexpr ::std::size_t kField_ExecuteOnSkip = 0x30u;
+    static constexpr ::std::size_t kField_IsOnlyEffect = 0x31u;
+    static constexpr ::std::uintptr_t kRva__ctor = 0x1F9F4480u;
+    static constexpr ::std::uintptr_t kRva_OJNNBEJLDIJ = 0x1F9F4450u;
+    static constexpr ::std::uintptr_t kRva_MGMEGEDLMAK = 0x1F9F4490u;
+};
+} // namespace offsets
+
+inline static constexpr ::std::uint32_t PlayScreenCrack_TypeDefinitionIndex = 21873u;
+#pragma pack(push, 1)
+class PlayScreenCrack : public ::RPG::GameCore::TaskConfig {
+public:
+    ::System::Boolean ScreenCrackUI; // 0x18
+    ::std::uint8_t _pad_0x19[0x7];
+    ::System::String* EffectPath; // 0x20
+    ::System::String* UniqueEffectName; // 0x28
+    ::System::Boolean ExecuteOnSkip; // 0x30
+    ::System::Boolean IsOnlyEffect; // 0x31
+    ::std::uint8_t _tail_pad_0x32[0x6];
+#ifndef UNITYSDK_EXTERNAL_ONLY
+    using Fn__ctor = ::System::Void (*)(void*, const ::MethodInfo*);
+    struct Hook__ctor { static constexpr ::std::uintptr_t rva = 0x1F9F4480u; static constexpr int slot = -1; static constexpr ::std::string_view name = ".ctor"; using Fn = Fn__ctor; };
+    ::System::Void _ctor(const ::MethodInfo* sdk_method_info = nullptr) {
+        if (!::hIl2Cpp || RPG_GAMECORE_PLAYSCREENCRACK_CTOR_OFFSET == 0) {
+            return;
+        }
+        auto sdk_fn = reinterpret_cast<::System::Void (*)(void*, const ::MethodInfo*)>(static_cast<::std::uint8_t*>(::hIl2Cpp) + RPG_GAMECORE_PLAYSCREENCRACK_CTOR_OFFSET);
+        sdk_fn(this, sdk_method_info);
+    }
+    using Fn_OJNNBEJLDIJ = ::System::Void (*)(::FCOEMCEDLNL*, ::RPG::GameCore::PlayScreenCrack**, const ::MethodInfo*);
+    struct Hook_OJNNBEJLDIJ { static constexpr ::std::uintptr_t rva = 0x1F9F4450u; static constexpr int slot = -1; static constexpr ::std::string_view name = "OJNNBEJLDIJ"; using Fn = Fn_OJNNBEJLDIJ; };
+    static ::System::Void OJNNBEJLDIJ(::FCOEMCEDLNL* a1, ::RPG::GameCore::PlayScreenCrack** a2, const ::MethodInfo* sdk_method_info = nullptr) {
+        if (!::hIl2Cpp || RPG_GAMECORE_PLAYSCREENCRACK_OJNNBEJLDIJ_OFFSET == 0) {
+            return;
+        }
+        auto sdk_fn = reinterpret_cast<::System::Void (*)(::FCOEMCEDLNL*, ::RPG::GameCore::PlayScreenCrack**, const ::MethodInfo*)>(static_cast<::std::uint8_t*>(::hIl2Cpp) + RPG_GAMECORE_PLAYSCREENCRACK_OJNNBEJLDIJ_OFFSET);
+        sdk_fn(a1, a2, sdk_method_info);
+    }
+    using Fn_MGMEGEDLMAK = ::System::Void (*)(::FCOEMCEDLNL*, ::RPG::GameCore::PlayScreenCrack*, const ::MethodInfo*);
+    struct Hook_MGMEGEDLMAK { static constexpr ::std::uintptr_t rva = 0x1F9F4490u; static constexpr int slot = -1; static constexpr ::std::string_view name = "MGMEGEDLMAK"; using Fn = Fn_MGMEGEDLMAK; };
+    static ::System::Void MGMEGEDLMAK(::FCOEMCEDLNL* a1, ::RPG::GameCore::PlayScreenCrack* a2, const ::MethodInfo* sdk_method_info = nullptr) {
+        if (!::hIl2Cpp || RPG_GAMECORE_PLAYSCREENCRACK_MGMEGEDLMAK_OFFSET == 0) {
+            return;
+        }
+        auto sdk_fn = reinterpret_cast<::System::Void (*)(::FCOEMCEDLNL*, ::RPG::GameCore::PlayScreenCrack*, const ::MethodInfo*)>(static_cast<::std::uint8_t*>(::hIl2Cpp) + RPG_GAMECORE_PLAYSCREENCRACK_MGMEGEDLMAK_OFFSET);
+        sdk_fn(a1, a2, sdk_method_info);
+    }
+#endif // UNITYSDK_EXTERNAL_ONLY
+};
+#pragma pack(pop)
+UNITYSDK_DIAG_PUSH
+static_assert(sizeof(PlayScreenCrack) == 0x38, "PlayScreenCrack size mismatch");
+static_assert(offsetof(PlayScreenCrack, ScreenCrackUI) == 0x18, "PlayScreenCrack.ScreenCrackUI offset mismatch");
+static_assert(offsetof(PlayScreenCrack, EffectPath) == 0x20, "PlayScreenCrack.EffectPath offset mismatch");
+static_assert(offsetof(PlayScreenCrack, UniqueEffectName) == 0x28, "PlayScreenCrack.UniqueEffectName offset mismatch");
+static_assert(offsetof(PlayScreenCrack, ExecuteOnSkip) == 0x30, "PlayScreenCrack.ExecuteOnSkip offset mismatch");
+static_assert(offsetof(PlayScreenCrack, IsOnlyEffect) == 0x31, "PlayScreenCrack.IsOnlyEffect offset mismatch");
+UNITYSDK_DIAG_POP
+} // namespace RPG::GameCore

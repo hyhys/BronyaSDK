@@ -1,0 +1,42 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/fwd.h"
+
+namespace System::Net::Sockets {
+namespace offsets {
+struct ProtocolType_Offsets {
+    static constexpr ::std::uint32_t kTypeDefIndex = 2900u;
+    static constexpr ::std::size_t kSize = 0x4u;
+    static constexpr bool kIsOpenGeneric = false;
+};
+} // namespace offsets
+
+enum class ProtocolType : ::System::Int32 {
+    IP = 0,
+    IPv6HopByHopOptions = 0,
+    Icmp = 1,
+    Igmp = 2,
+    Ggp = 3,
+    IPv4 = 4,
+    Tcp = 6,
+    Pup = 12,
+    Udp = 17,
+    Idp = 22,
+    IPv6 = 41,
+    IPv6RoutingHeader = 43,
+    IPv6FragmentHeader = 44,
+    IPSecEncapsulatingSecurityPayload = 50,
+    IPSecAuthenticationHeader = 51,
+    IcmpV6 = 58,
+    IPv6NoNextHeader = 59,
+    IPv6DestinationOptions = 60,
+    ND = 77,
+    Raw = 255,
+    Unspecified = 0,
+    Ipx = 1000,
+    Spx = 1256,
+    SpxII = 1257,
+    Unknown = -1,
+};
+static_assert(sizeof(ProtocolType) == 0x4, "ProtocolType enum size mismatch");
+} // namespace System::Net::Sockets

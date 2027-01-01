@@ -1,0 +1,80 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/fwd.h"
+
+namespace offsets {
+struct PJMJNHAAEJI_Offsets {
+    static constexpr ::std::uint32_t kTypeDefIndex = 31745u;
+    static constexpr ::std::size_t kSize = 0x4u;
+    static constexpr bool kIsOpenGeneric = false;
+};
+} // namespace offsets
+
+enum class PJMJNHAAEJI : ::System::Int32 {
+    NLCDGIPGFDJ = 0,
+    CBNDGIIPLMO = 509,
+    CGKIELNBHNA = 599,
+    OOMBCGNBJLD = 579,
+    GEJIPGDJKKD = 537,
+    LADMHGLHLII = 538,
+    COMGFFPDCOG = 583,
+    OBCPFMLDLGB = 565,
+    LMNJNBKLOOD = 501,
+    ABNNGDHPHDF = 522,
+    OFHOBHEFDPC = 521,
+    HKCBBMLBDIN = 582,
+    MNIDAHEFKFK = 548,
+    MPDKCBCAGDF = 508,
+    FECICLJCAFL = 545,
+    MFCMIAMBBEC = 562,
+    FKPGIKABEAB = 520,
+    HHGAPHPJFPK = 580,
+    DNCGAOEGPCP = 573,
+    DLFCAFHBNBE = 578,
+    AAOJDKEKDAO = 596,
+    OIOKFFNKBFC = 556,
+    PPNGKFOEJGD = 557,
+    LKNBCOIJJGI = 513,
+    JFHCDAHPPIH = 559,
+    OJHCLMLDEGK = 504,
+    IGMNCCBODAG = 554,
+    ODCPEBBOLFF = 529,
+    OADCHIFMOOD = 567,
+    KNFEOFFOAGI = 588,
+    POEGCEBFMAI = 525,
+    MAKCAJECILF = 595,
+    ODLKJILKFCO = 502,
+    GOCLEJJCIBP = 591,
+    NCPCJBKIKPD = 577,
+    JEBHMEPGCLJ = 536,
+    NHEPOMHDCNF = 541,
+    LOONEBMOOFH = 518,
+    FEDPBDBPKMJ = 543,
+    IOOGNEIAKHD = 526,
+    LMGDHOHBDPF = 563,
+    GKJEAMCIEHI = 507,
+    KFPEBAEFDAL = 569,
+    PKGPGALLLEP = 533,
+    BLHGFLFCOMG = 546,
+    MAHFKODPCCB = 517,
+    MELJBPCLCLL = 586,
+    MBIKIPPENMH = 584,
+    DJAPPGIAEGI = 575,
+    DPHGNLFFPKK = 564,
+    COBOGCBECGG = 544,
+    LGPNFPPBBHO = 587,
+    KDCMKMJGELA = 532,
+    LBADMKELDFB = 560,
+    BDGHPCAEBDM = 585,
+    HPOIBILHIJN = 553,
+    AJLDGEGGIBM = 542,
+    ODGABBCODFH = 524,
+    FBGBMMBKONJ = 515,
+    GKAHFJDJOLJ = 581,
+    BIEKJBHKLJC = 514,
+    PAPNMEBIHAN = 512,
+    EBLAOGFGMCI = 600,
+    OEPGKMAEOPC = 519,
+    AGNAJJMIJLE = 590,
+};
+static_assert(sizeof(PJMJNHAAEJI) == 0x4, "PJMJNHAAEJI enum size mismatch");

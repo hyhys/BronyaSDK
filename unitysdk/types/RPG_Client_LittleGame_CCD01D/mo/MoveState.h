@@ -1,0 +1,66 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/fwd.h"
+
+namespace RPG::Client::LittleGame::Move {
+namespace offsets {
+struct MoveState_Offsets {
+    static constexpr ::std::uint32_t kTypeDefIndex = 45340u;
+    static constexpr ::std::size_t kSize = 0x4u;
+    static constexpr bool kIsOpenGeneric = false;
+};
+} // namespace offsets
+
+enum class MoveState : ::System::Int32 {
+    None = 0,
+    Ground = 1,
+    Jump = 2,
+    Fall = 3,
+    Land = 4,
+    SwitchSurface = 5,
+    WallSlide = 6,
+    WallJump = 7,
+    WallJumpAlt = 8,
+    WallLadder = 9,
+    LadderFlip = 10,
+    TrampolineJump = 11,
+    TrampolineJumpAlt = 12,
+    TrampolineFall = 13,
+    DoubleJump = 14,
+    DoubleJumpAlt = 15,
+    LadderJump = 16,
+    WallJumpUpward = 17,
+    PortalOut = 18,
+    PortalIn = 19,
+    ResetProtection = 20,
+    BeatBack = 21,
+    MascotBeatBack = 22,
+    FlappyJumpMove = 23,
+    FlappyJumpMoveAlt = 24,
+    MusicJump = 25,
+    MusicAirJump = 26,
+    MusicAirJumpAlt = 27,
+    TrampolineMusicJump = 28,
+    TrampolineMusicJumpAlt = 29,
+    MusicFall = 30,
+    SkillInAir = 31,
+    SkillOnGround = 32,
+    LedgeFlip = 33,
+    ConveyorFlip = 34,
+    PendingResetProtection = 35,
+    PendingTeleportProtection = 36,
+    TeleportProtection = 37,
+    DashPrepare = 38,
+    Dash = 39,
+    DashAlt = 40,
+    DashSwitchSurface = 41,
+    SwitchSurfaceWithCleanerBot = 42,
+    CleanerBotFlip = 43,
+    FRVReset = 44,
+    FRVWorldRotate = 45,
+    FRVCrushToDeath = 46,
+    FRVCrossTunnel = 47,
+    FRVResetProtected = 48,
+};
+static_assert(sizeof(MoveState) == 0x4, "MoveState enum size mismatch");
+} // namespace RPG::Client::LittleGame::Move

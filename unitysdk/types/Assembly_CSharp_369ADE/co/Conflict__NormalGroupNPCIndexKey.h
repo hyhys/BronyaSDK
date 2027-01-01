@@ -1,0 +1,73 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/fwd.h"
+
+#define CONFLICT_NORMALGROUPNPCINDEXKEY_CTOR_OFFSET UNITYSDK_OFFSET(0x19340)
+#define CONFLICT_NORMALGROUPNPCINDEXKEY_EQUALS_OFFSET UNITYSDK_OFFSET(0x104590)
+#define CONFLICT_NORMALGROUPNPCINDEXKEY_TOSTRING_OFFSET UNITYSDK_OFFSET(0x104600)
+
+namespace offsets {
+struct Conflict__NormalGroupNPCIndexKey_Offsets {
+    static constexpr ::std::uint32_t kTypeDefIndex = 49026u;
+    static constexpr ::std::size_t kSize = 0xCu;
+    static constexpr bool kIsOpenGeneric = false;
+    static constexpr ::std::size_t kField_GroupID = 0x0u;
+    static constexpr ::std::size_t kField_InstanceID = 0x4u;
+    static constexpr ::std::size_t kField_ConflictID = 0x8u;
+    static constexpr ::std::uintptr_t kRva__ctor = 0x19340u;
+    static constexpr ::std::uintptr_t kRva_Equals = 0x104590u;
+    static constexpr int kSlot_Equals = 4;
+    static constexpr ::std::uintptr_t kRva_ToString = 0x104600u;
+    static constexpr int kSlot_ToString = 3;
+};
+} // namespace offsets
+
+inline static constexpr ::std::uint32_t Conflict__NormalGroupNPCIndexKey_TypeDefinitionIndex = 49026u;
+#pragma pack(push, 1)
+struct Conflict__NormalGroupNPCIndexKey {
+    ::System::UInt32 GroupID; // 0x0
+    ::System::UInt32 InstanceID; // 0x4
+    ::System::UInt32 ConflictID; // 0x8
+#ifndef UNITYSDK_EXTERNAL_ONLY
+    using Fn__ctor = ::System::Void (*)(void*, ::System::UInt32, ::System::UInt32, ::System::UInt32, const ::MethodInfo*);
+    struct Hook__ctor { static constexpr ::std::uintptr_t rva = 0x19340u; static constexpr int slot = -1; static constexpr ::std::string_view name = ".ctor"; using Fn = Fn__ctor; };
+    ::System::Void _ctor(::System::UInt32 a1, ::System::UInt32 a2, ::System::UInt32 a3, const ::MethodInfo* sdk_method_info = nullptr) {
+        if (!::hIl2Cpp || CONFLICT_NORMALGROUPNPCINDEXKEY_CTOR_OFFSET == 0) {
+            return;
+        }
+        auto sdk_fn = reinterpret_cast<::System::Void (*)(void*, ::System::UInt32, ::System::UInt32, ::System::UInt32, const ::MethodInfo*)>(static_cast<::std::uint8_t*>(::hIl2Cpp) + CONFLICT_NORMALGROUPNPCINDEXKEY_CTOR_OFFSET);
+        sdk_fn(this, a1, a2, a3, sdk_method_info);
+    }
+    using Fn_Equals = ::System::Boolean (*)(void*, ::Conflict__NormalGroupNPCIndexKey, const ::MethodInfo*);
+    struct Hook_Equals { static constexpr ::std::uintptr_t rva = 0x104590u; static constexpr int slot = 4; static constexpr ::std::string_view name = "Equals"; using Fn = Fn_Equals; };
+    ::System::Boolean Equals(::Conflict__NormalGroupNPCIndexKey a1, const ::MethodInfo* sdk_method_info = nullptr) {
+        if (!::hIl2Cpp || CONFLICT_NORMALGROUPNPCINDEXKEY_EQUALS_OFFSET == 0) {
+            return {};
+        }
+        auto sdk_fn = reinterpret_cast<::System::Boolean (*)(void*, ::Conflict__NormalGroupNPCIndexKey, const ::MethodInfo*)>(static_cast<::std::uint8_t*>(::hIl2Cpp) + CONFLICT_NORMALGROUPNPCINDEXKEY_EQUALS_OFFSET);
+        return sdk_fn(this, a1, sdk_method_info);
+    }
+    ::System::Boolean CallVirtual_Equals(::Conflict__NormalGroupNPCIndexKey a1) {
+        return ::unitysdk::invoke_virtual<::System::Boolean>(reinterpret_cast<::Il2CppObject*>(this), 4, a1);
+    }
+    using Fn_ToString = ::System::String* (*)(void*, const ::MethodInfo*);
+    struct Hook_ToString { static constexpr ::std::uintptr_t rva = 0x104600u; static constexpr int slot = 3; static constexpr ::std::string_view name = "ToString"; using Fn = Fn_ToString; };
+    ::System::String* ToString(const ::MethodInfo* sdk_method_info = nullptr) {
+        if (!::hIl2Cpp || CONFLICT_NORMALGROUPNPCINDEXKEY_TOSTRING_OFFSET == 0) {
+            return nullptr;
+        }
+        auto sdk_fn = reinterpret_cast<::System::String* (*)(void*, const ::MethodInfo*)>(static_cast<::std::uint8_t*>(::hIl2Cpp) + CONFLICT_NORMALGROUPNPCINDEXKEY_TOSTRING_OFFSET);
+        return sdk_fn(this, sdk_method_info);
+    }
+    ::System::String* CallVirtual_ToString() {
+        return ::unitysdk::invoke_virtual<::System::String*>(reinterpret_cast<::Il2CppObject*>(this), 3);
+    }
+#endif // UNITYSDK_EXTERNAL_ONLY
+};
+#pragma pack(pop)
+UNITYSDK_DIAG_PUSH
+static_assert(sizeof(Conflict__NormalGroupNPCIndexKey) == 0xC, "Conflict__NormalGroupNPCIndexKey size mismatch");
+static_assert(offsetof(Conflict__NormalGroupNPCIndexKey, GroupID) == 0x0, "Conflict__NormalGroupNPCIndexKey.GroupID offset mismatch");
+static_assert(offsetof(Conflict__NormalGroupNPCIndexKey, InstanceID) == 0x4, "Conflict__NormalGroupNPCIndexKey.InstanceID offset mismatch");
+static_assert(offsetof(Conflict__NormalGroupNPCIndexKey, ConflictID) == 0x8, "Conflict__NormalGroupNPCIndexKey.ConflictID offset mismatch");
+UNITYSDK_DIAG_POP

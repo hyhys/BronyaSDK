@@ -1,0 +1,84 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/fwd.h"
+#include "unitysdk/types/RPG_GameCore_Config_19AA02/ta/TaskConfig.h"
+#include "unitysdk/types/RPG_GameCore_FixedMath_B13D54/FixPoint.h"
+
+#define EKBAMCGELAK_CTOR_OFFSET UNITYSDK_OFFSET(0x1EDE2600)
+#define EKBAMCGELAK_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EDE25C0)
+#define EKBAMCGELAK_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1EDE2610)
+
+namespace offsets {
+struct EKBAMCGELAK_Offsets {
+    static constexpr ::std::uint32_t kTypeDefIndex = 25246u;
+    static constexpr ::std::size_t kSize = 0x50u;
+    static constexpr bool kIsOpenGeneric = false;
+    static constexpr ::std::size_t kField_PJCICCBNBEI = 0x18u;
+    static constexpr ::std::size_t kField_BKNDLCGHANK = 0x20u;
+    static constexpr ::std::size_t kField_FJFCBBOCICK = 0x28u;
+    static constexpr ::std::size_t kField_HILNFHCPEAD = 0x30u;
+    static constexpr ::std::size_t kField_FHMKCLNLGOP = 0x38u;
+    static constexpr ::std::size_t kField_JKDFIMCIKFJ = 0x40u;
+    static constexpr ::std::size_t kField_HCDEOKNIGKG = 0x48u;
+    static constexpr ::std::size_t kField_FKJPBMMCHFL = 0x4Cu;
+    static constexpr ::std::uintptr_t kRva__ctor = 0x1EDE2600u;
+    static constexpr ::std::uintptr_t kRva_OJNNBEJLDIJ = 0x1EDE25C0u;
+    static constexpr ::std::uintptr_t kRva_MGMEGEDLMAK = 0x1EDE2610u;
+};
+} // namespace offsets
+
+inline static constexpr ::std::uint32_t EKBAMCGELAK_TypeDefinitionIndex = 25246u;
+#pragma pack(push, 1)
+class EKBAMCGELAK : public ::RPG::GameCore::TaskConfig {
+public:
+    ::RPG::GameCore::ProjectileData* PJCICCBNBEI; // 0x18
+    ::Il2CppArray<::RPG::GameCore::TaskConfig*>* BKNDLCGHANK; // 0x20
+    ::RPG::GameCore::NewProjectileConfig* FJFCBBOCICK; // 0x28
+    ::RPG::GameCore::TargetEvaluator* HILNFHCPEAD; // 0x30
+    ::RPG::GameCore::TargetEvaluator* FHMKCLNLGOP; // 0x38
+    ::RPG::GameCore::FixPoint JKDFIMCIKFJ; // 0x40
+    ::System::Int32 HCDEOKNIGKG; // 0x48
+    ::System::Boolean FKJPBMMCHFL; // 0x4C
+    ::std::uint8_t _tail_pad_0x4D[0x3];
+#ifndef UNITYSDK_EXTERNAL_ONLY
+    using Fn__ctor = ::System::Void (*)(void*, const ::MethodInfo*);
+    struct Hook__ctor { static constexpr ::std::uintptr_t rva = 0x1EDE2600u; static constexpr int slot = -1; static constexpr ::std::string_view name = ".ctor"; using Fn = Fn__ctor; };
+    ::System::Void _ctor(const ::MethodInfo* sdk_method_info = nullptr) {
+        if (!::hIl2Cpp || EKBAMCGELAK_CTOR_OFFSET == 0) {
+            return;
+        }
+        auto sdk_fn = reinterpret_cast<::System::Void (*)(void*, const ::MethodInfo*)>(static_cast<::std::uint8_t*>(::hIl2Cpp) + EKBAMCGELAK_CTOR_OFFSET);
+        sdk_fn(this, sdk_method_info);
+    }
+    using Fn_OJNNBEJLDIJ = ::System::Void (*)(::FCOEMCEDLNL*, ::EKBAMCGELAK**, const ::MethodInfo*);
+    struct Hook_OJNNBEJLDIJ { static constexpr ::std::uintptr_t rva = 0x1EDE25C0u; static constexpr int slot = -1; static constexpr ::std::string_view name = "OJNNBEJLDIJ"; using Fn = Fn_OJNNBEJLDIJ; };
+    static ::System::Void OJNNBEJLDIJ(::FCOEMCEDLNL* a1, ::EKBAMCGELAK** a2, const ::MethodInfo* sdk_method_info = nullptr) {
+        if (!::hIl2Cpp || EKBAMCGELAK_OJNNBEJLDIJ_OFFSET == 0) {
+            return;
+        }
+        auto sdk_fn = reinterpret_cast<::System::Void (*)(::FCOEMCEDLNL*, ::EKBAMCGELAK**, const ::MethodInfo*)>(static_cast<::std::uint8_t*>(::hIl2Cpp) + EKBAMCGELAK_OJNNBEJLDIJ_OFFSET);
+        sdk_fn(a1, a2, sdk_method_info);
+    }
+    using Fn_MGMEGEDLMAK = ::System::Void (*)(::FCOEMCEDLNL*, ::EKBAMCGELAK*, const ::MethodInfo*);
+    struct Hook_MGMEGEDLMAK { static constexpr ::std::uintptr_t rva = 0x1EDE2610u; static constexpr int slot = -1; static constexpr ::std::string_view name = "MGMEGEDLMAK"; using Fn = Fn_MGMEGEDLMAK; };
+    static ::System::Void MGMEGEDLMAK(::FCOEMCEDLNL* a1, ::EKBAMCGELAK* a2, const ::MethodInfo* sdk_method_info = nullptr) {
+        if (!::hIl2Cpp || EKBAMCGELAK_MGMEGEDLMAK_OFFSET == 0) {
+            return;
+        }
+        auto sdk_fn = reinterpret_cast<::System::Void (*)(::FCOEMCEDLNL*, ::EKBAMCGELAK*, const ::MethodInfo*)>(static_cast<::std::uint8_t*>(::hIl2Cpp) + EKBAMCGELAK_MGMEGEDLMAK_OFFSET);
+        sdk_fn(a1, a2, sdk_method_info);
+    }
+#endif // UNITYSDK_EXTERNAL_ONLY
+};
+#pragma pack(pop)
+UNITYSDK_DIAG_PUSH
+static_assert(sizeof(EKBAMCGELAK) == 0x50, "EKBAMCGELAK size mismatch");
+static_assert(offsetof(EKBAMCGELAK, PJCICCBNBEI) == 0x18, "EKBAMCGELAK.PJCICCBNBEI offset mismatch");
+static_assert(offsetof(EKBAMCGELAK, BKNDLCGHANK) == 0x20, "EKBAMCGELAK.BKNDLCGHANK offset mismatch");
+static_assert(offsetof(EKBAMCGELAK, FJFCBBOCICK) == 0x28, "EKBAMCGELAK.FJFCBBOCICK offset mismatch");
+static_assert(offsetof(EKBAMCGELAK, HILNFHCPEAD) == 0x30, "EKBAMCGELAK.HILNFHCPEAD offset mismatch");
+static_assert(offsetof(EKBAMCGELAK, FHMKCLNLGOP) == 0x38, "EKBAMCGELAK.FHMKCLNLGOP offset mismatch");
+static_assert(offsetof(EKBAMCGELAK, JKDFIMCIKFJ) == 0x40, "EKBAMCGELAK.JKDFIMCIKFJ offset mismatch");
+static_assert(offsetof(EKBAMCGELAK, HCDEOKNIGKG) == 0x48, "EKBAMCGELAK.HCDEOKNIGKG offset mismatch");
+static_assert(offsetof(EKBAMCGELAK, FKJPBMMCHFL) == 0x4C, "EKBAMCGELAK.FKJPBMMCHFL offset mismatch");
+UNITYSDK_DIAG_POP

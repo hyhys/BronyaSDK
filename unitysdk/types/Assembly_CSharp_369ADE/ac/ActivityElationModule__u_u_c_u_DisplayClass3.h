@@ -1,0 +1,51 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/fwd.h"
+
+#define RPG_CLIENT_ACTIVITYELATIONMODULE_U_U_C_U_DISPLAYCLASS36_0_CTOR_OFFSET UNITYSDK_OFFSET(0xD607E00)
+#define RPG_CLIENT_ACTIVITYELATIONMODULE_U_U_C_U_DISPLAYCLASS36_0_SETSTAGERESULT_B_0_OFFSET UNITYSDK_OFFSET(0xD608150)
+
+namespace RPG::Client {
+namespace offsets {
+struct ActivityElationModule__u_u_c_u_DisplayClass36_0_Offsets {
+    static constexpr ::std::uint32_t kTypeDefIndex = 64071u;
+    static constexpr ::std::size_t kSize = 0x18u;
+    static constexpr bool kIsOpenGeneric = false;
+    static constexpr ::std::size_t kField_levelData = 0x10u;
+    static constexpr ::std::uintptr_t kRva__ctor = 0xD607E00u;
+    static constexpr ::std::uintptr_t kRva_u_u_SetStageResult_b_u_0 = 0xD608150u;
+};
+} // namespace offsets
+
+inline static constexpr ::std::uint32_t ActivityElationModule__u_u_c_u_DisplayClass36_0_TypeDefinitionIndex = 64071u;
+#pragma pack(push, 1)
+class ActivityElationModule__u_u_c_u_DisplayClass36_0 : public ::Il2CppObject {
+public:
+    ::DABIJNBDBBA* levelData; // 0x10
+#ifndef UNITYSDK_EXTERNAL_ONLY
+    using Fn__ctor = ::System::Void (*)(void*, const ::MethodInfo*);
+    struct Hook__ctor { static constexpr ::std::uintptr_t rva = 0xD607E00u; static constexpr int slot = -1; static constexpr ::std::string_view name = ".ctor"; using Fn = Fn__ctor; };
+    ::System::Void _ctor(const ::MethodInfo* sdk_method_info = nullptr) {
+        if (!::hIl2Cpp || RPG_CLIENT_ACTIVITYELATIONMODULE_U_U_C_U_DISPLAYCLASS36_0_CTOR_OFFSET == 0) {
+            return;
+        }
+        auto sdk_fn = reinterpret_cast<::System::Void (*)(void*, const ::MethodInfo*)>(static_cast<::std::uint8_t*>(::hIl2Cpp) + RPG_CLIENT_ACTIVITYELATIONMODULE_U_U_C_U_DISPLAYCLASS36_0_CTOR_OFFSET);
+        sdk_fn(this, sdk_method_info);
+    }
+    using Fn_u_u_SetStageResult_b_u_0 = ::System::Boolean (*)(void*, ::RPG::Client::ActivityElationStage*, const ::MethodInfo*);
+    struct Hook_u_u_SetStageResult_b_u_0 { static constexpr ::std::uintptr_t rva = 0xD608150u; static constexpr int slot = -1; static constexpr ::std::string_view name = "<_SetStageResult>b__0"; using Fn = Fn_u_u_SetStageResult_b_u_0; };
+    ::System::Boolean u_u_SetStageResult_b_u_0(::RPG::Client::ActivityElationStage* a1, const ::MethodInfo* sdk_method_info = nullptr) {
+        if (!::hIl2Cpp || RPG_CLIENT_ACTIVITYELATIONMODULE_U_U_C_U_DISPLAYCLASS36_0_SETSTAGERESULT_B_0_OFFSET == 0) {
+            return {};
+        }
+        auto sdk_fn = reinterpret_cast<::System::Boolean (*)(void*, ::RPG::Client::ActivityElationStage*, const ::MethodInfo*)>(static_cast<::std::uint8_t*>(::hIl2Cpp) + RPG_CLIENT_ACTIVITYELATIONMODULE_U_U_C_U_DISPLAYCLASS36_0_SETSTAGERESULT_B_0_OFFSET);
+        return sdk_fn(this, a1, sdk_method_info);
+    }
+#endif // UNITYSDK_EXTERNAL_ONLY
+};
+#pragma pack(pop)
+UNITYSDK_DIAG_PUSH
+static_assert(sizeof(ActivityElationModule__u_u_c_u_DisplayClass36_0) == 0x18, "ActivityElationModule__u_u_c_u_DisplayClass36_0 size mismatch");
+static_assert(offsetof(ActivityElationModule__u_u_c_u_DisplayClass36_0, levelData) == 0x10, "ActivityElationModule__u_u_c_u_DisplayClass36_0.levelData offset mismatch");
+UNITYSDK_DIAG_POP
+} // namespace RPG::Client

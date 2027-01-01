@@ -1,0 +1,92 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/fwd.h"
+
+namespace RPG::GameCore {
+namespace offsets {
+struct LittleGameEntityType_Offsets {
+    static constexpr ::std::uint32_t kTypeDefIndex = 19619u;
+    static constexpr ::std::size_t kSize = 0x4u;
+    static constexpr bool kIsOpenGeneric = false;
+};
+} // namespace offsets
+
+enum class LittleGameEntityType : ::System::Int32 {
+    None = 0,
+    LittleGameAnchor = 1,
+    LittleGameTrigger = 2,
+    LittleGameGroup = 3,
+    LittleGameCurve = 4,
+    TRFGameConfig = 30101,
+    TRFCube = 30102,
+    TRFSpawnPoint = 30103,
+    TRFTerminus = 30104,
+    TRFTrigger = 30105,
+    TRFBackground = 30106,
+    TRFSwitch = 30107,
+    TRFTeleportGate = 30108,
+    FiveDimSurface = 40101,
+    FiveDimProp = 40102,
+    FiveDimEntry = 40103,
+    FiveDimScrollAgent = 40104,
+    FiveDimLevelCamera = 40105,
+    FiveDimStage = 40106,
+    FiveDimMusicDirector = 40107,
+    FiveDimDanmuManager = 40108,
+    FiveDimWindowController = 40110,
+    FiveDimWindow = 40111,
+    FiveDimWindowSlot = 40112,
+    PingPongBoard = 30201,
+    PingPongEnemy = 30202,
+    PingPongPatrolRoute = 30203,
+    PingPongLevelSetting = 30204,
+    ParkourCharacter = 33101,
+    ParkourInteractItem = 33102,
+    ParkourLevel = 33109,
+    MarbleField = 32101,
+    MarblePoint = 32102,
+    MarbleItem = 32103,
+    ElfField = 34101,
+    ElfCustomer = 34102,
+    ElfWaiter = 34103,
+    ElfTable = 34104,
+    ElfLevelTable = 34105,
+    ElfWayPointGraph = 34106,
+    ElfEntry = 34107,
+    ElfWaitQueue = 34108,
+    ElfFood = 34109,
+    ElfObstacle = 34110,
+    ElfTakeOutWindow = 34111,
+    ElfExtraPayTable = 34112,
+    ElfDecorator = 34113,
+    ElfDevice = 34114,
+    ElfLevelDrinkMachine = 34115,
+    ElfChef = 34116,
+    ElfSpecialTable = 34117,
+    ElfUnknown = 34120,
+    CakeRaceField = 37101,
+    CakeRaceStage = 37102,
+    CakeRaceRegion = 37103,
+    CakeRaceCell = 37104,
+    CakeRaceCat = 37105,
+    CakeRaceTrap = 37106,
+    CakeRaceBlock = 37107,
+    FourRotateVoxelCommon = 40201,
+    FourRotateVoxelSceneItem = 40202,
+    FourRotateVoxelPlayer = 40203,
+    FourRotateVoxelCamera = 40204,
+    FourRotateVoxelProp = 40205,
+    RPGDemoField = 41101,
+    RPGDemoBall = 41102,
+    RPGDemoBlock = 41103,
+    RPGDemoPlayerBall = 41104,
+    ChenLingFesField = 43101,
+    ChenLingFesVisitor = 43102,
+    ChenLingFesItem = 43103,
+    ChenLingFesLevel = 43104,
+    ChenLingFesCell = 43105,
+    TeamTowersField = 44101,
+    TeamTowersBrick = 44102,
+};
+static_assert(sizeof(LittleGameEntityType) == 0x4, "LittleGameEntityType enum size mismatch");
+} // namespace RPG::GameCore

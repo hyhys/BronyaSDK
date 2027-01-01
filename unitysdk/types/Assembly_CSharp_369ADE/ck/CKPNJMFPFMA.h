@@ -1,0 +1,55 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/fwd.h"
+#include "unitysdk/types/Assembly_CSharp_369ADE/mk/MKINHDIFEBD.h"
+
+#define CKPNJMFPFMA_CTOR_OFFSET UNITYSDK_OFFSET(0xED3F220)
+#define CKPNJMFPFMA_DDAIPDEDJBK_OFFSET UNITYSDK_OFFSET(0xED3F300)
+
+namespace offsets {
+struct CKPNJMFPFMA_Offsets {
+    static constexpr ::std::uint32_t kTypeDefIndex = 81759u;
+    static constexpr ::std::size_t kSize = 0x20u;
+    static constexpr bool kIsOpenGeneric = false;
+    static constexpr ::std::size_t kField_AAMPDBBPEBD = 0x18u;
+    static constexpr ::std::uintptr_t kRva__ctor = 0xED3F220u;
+    static constexpr ::std::uintptr_t kRva_DDAIPDEDJBK = 0xED3F300u;
+    static constexpr int kSlot_DDAIPDEDJBK = 5;
+};
+} // namespace offsets
+
+inline static constexpr ::std::uint32_t CKPNJMFPFMA_TypeDefinitionIndex = 81759u;
+#pragma pack(push, 1)
+class CKPNJMFPFMA : public ::MKINHDIFEBD {
+public:
+    using u_u_O = ::CKPNJMFPFMA__u_u_O;
+    ::Il2CppList<::MKINHDIFEBD*>* AAMPDBBPEBD; // 0x18
+#ifndef UNITYSDK_EXTERNAL_ONLY
+    using Fn__ctor = ::System::Void (*)(void*, ::RPG::GameCore::ChimeraDuelEntityCompositeComparer*, const ::MethodInfo*);
+    struct Hook__ctor { static constexpr ::std::uintptr_t rva = 0xED3F220u; static constexpr int slot = -1; static constexpr ::std::string_view name = ".ctor"; using Fn = Fn__ctor; };
+    ::System::Void _ctor(::RPG::GameCore::ChimeraDuelEntityCompositeComparer* a1, const ::MethodInfo* sdk_method_info = nullptr) {
+        if (!::hIl2Cpp || CKPNJMFPFMA_CTOR_OFFSET == 0) {
+            return;
+        }
+        auto sdk_fn = reinterpret_cast<::System::Void (*)(void*, ::RPG::GameCore::ChimeraDuelEntityCompositeComparer*, const ::MethodInfo*)>(static_cast<::std::uint8_t*>(::hIl2Cpp) + CKPNJMFPFMA_CTOR_OFFSET);
+        sdk_fn(this, a1, sdk_method_info);
+    }
+    using Fn_DDAIPDEDJBK = ::System::Int32 (*)(void*, ::KAKADGHNMFK*, ::KAKADGHNMFK*, const ::MethodInfo*);
+    struct Hook_DDAIPDEDJBK { static constexpr ::std::uintptr_t rva = 0xED3F300u; static constexpr int slot = 5; static constexpr ::std::string_view name = "DDAIPDEDJBK"; using Fn = Fn_DDAIPDEDJBK; };
+    ::System::Int32 DDAIPDEDJBK(::KAKADGHNMFK* a1, ::KAKADGHNMFK* a2, const ::MethodInfo* sdk_method_info = nullptr) {
+        if (!::hIl2Cpp || CKPNJMFPFMA_DDAIPDEDJBK_OFFSET == 0) {
+            return {};
+        }
+        auto sdk_fn = reinterpret_cast<::System::Int32 (*)(void*, ::KAKADGHNMFK*, ::KAKADGHNMFK*, const ::MethodInfo*)>(static_cast<::std::uint8_t*>(::hIl2Cpp) + CKPNJMFPFMA_DDAIPDEDJBK_OFFSET);
+        return sdk_fn(this, a1, a2, sdk_method_info);
+    }
+    ::System::Int32 CallVirtual_DDAIPDEDJBK(::KAKADGHNMFK* a1, ::KAKADGHNMFK* a2) {
+        return ::unitysdk::invoke_virtual<::System::Int32>(reinterpret_cast<::Il2CppObject*>(this), 5, a1, a2);
+    }
+#endif // UNITYSDK_EXTERNAL_ONLY
+};
+#pragma pack(pop)
+UNITYSDK_DIAG_PUSH
+static_assert(sizeof(CKPNJMFPFMA) == 0x20, "CKPNJMFPFMA size mismatch");
+static_assert(offsetof(CKPNJMFPFMA, AAMPDBBPEBD) == 0x18, "CKPNJMFPFMA.AAMPDBBPEBD offset mismatch");
+UNITYSDK_DIAG_POP

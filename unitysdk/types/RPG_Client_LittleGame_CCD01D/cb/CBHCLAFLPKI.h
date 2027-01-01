@@ -1,0 +1,42 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/fwd.h"
+#include "unitysdk/types/RPG_Client_LittleGameShare_A31700/kl/KLNKLOMDIIC.h"
+
+#define CBHCLAFLPKI_CTOR_OFFSET UNITYSDK_OFFSET(0x1EA30DD0)
+
+namespace offsets {
+struct CBHCLAFLPKI_Offsets {
+    static constexpr ::std::uint32_t kTypeDefIndex = 44916u;
+    static constexpr ::std::size_t kSize = 0xE0u;
+    static constexpr bool kIsOpenGeneric = false;
+    static constexpr ::std::size_t kField_ADKGNFINANA = 0x10u;
+    static constexpr ::std::size_t kField_HGIIPPHFNIP = 0x78u;
+    static constexpr ::std::uintptr_t kRva__ctor = 0x1EA30DD0u;
+};
+} // namespace offsets
+
+inline static constexpr ::std::uint32_t CBHCLAFLPKI_TypeDefinitionIndex = 44916u;
+#pragma pack(push, 1)
+class CBHCLAFLPKI : public ::Il2CppObject {
+public:
+    ::KLNKLOMDIIC ADKGNFINANA; // 0x10
+    ::KLNKLOMDIIC HGIIPPHFNIP; // 0x78
+#ifndef UNITYSDK_EXTERNAL_ONLY
+    using Fn__ctor = ::System::Void (*)(void*, const ::MethodInfo*);
+    struct Hook__ctor { static constexpr ::std::uintptr_t rva = 0x1EA30DD0u; static constexpr int slot = -1; static constexpr ::std::string_view name = ".ctor"; using Fn = Fn__ctor; };
+    ::System::Void _ctor(const ::MethodInfo* sdk_method_info = nullptr) {
+        if (!::hIl2Cpp || CBHCLAFLPKI_CTOR_OFFSET == 0) {
+            return;
+        }
+        auto sdk_fn = reinterpret_cast<::System::Void (*)(void*, const ::MethodInfo*)>(static_cast<::std::uint8_t*>(::hIl2Cpp) + CBHCLAFLPKI_CTOR_OFFSET);
+        sdk_fn(this, sdk_method_info);
+    }
+#endif // UNITYSDK_EXTERNAL_ONLY
+};
+#pragma pack(pop)
+UNITYSDK_DIAG_PUSH
+static_assert(sizeof(CBHCLAFLPKI) == 0xE0, "CBHCLAFLPKI size mismatch");
+static_assert(offsetof(CBHCLAFLPKI, ADKGNFINANA) == 0x10, "CBHCLAFLPKI.ADKGNFINANA offset mismatch");
+static_assert(offsetof(CBHCLAFLPKI, HGIIPPHFNIP) == 0x78, "CBHCLAFLPKI.HGIIPPHFNIP offset mismatch");
+UNITYSDK_DIAG_POP

@@ -1,0 +1,67 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/fwd.h"
+
+namespace RPG::GameCore {
+namespace offsets {
+struct RogueDialogueEventType_Offsets {
+    static constexpr ::std::uint32_t kTypeDefIndex = 13583u;
+    static constexpr ::std::size_t kSize = 0x4u;
+    static constexpr bool kIsOpenGeneric = false;
+};
+} // namespace offsets
+
+enum class RogueDialogueEventType : ::System::Int32 {
+    None = 0,
+    GetItem = 1,
+    GetItemByPercent = 2,
+    ChangeLineupData = 3,
+    ChangeLineupDataByCurrent = 4,
+    ReviveAvatar = 5,
+    TriggerDialogueEventList = 6,
+    TriggerRandomEventList = 7,
+    RepeatableGamble = 8,
+    DisposableGamble = 9,
+    TriggerBattle = 10,
+    TriggerDialogueEventListByCondition = 11,
+    ChangeRogueNpcWeight = 12,
+    GetCoinByLoseCoin = 13,
+    TriggerRogueBuffSelect = 101,
+    TriggerRogueBuffEnhance = 102,
+    TriggerRogueBuffDrop = 103,
+    GetRogueBuff = 104,
+    EnhanceRogueBuff = 105,
+    RemoveRogueBuff = 106,
+    GetAllRogueBuffInGroup = 107,
+    ReplaceRogueBuff = 108,
+    ReplaceRogueBuffKeepLevel = 109,
+    GetRogueBuffByMiracleCount = 110,
+    TriggerRogueBuffReforge = 111,
+    GetAllRogueBuffInGroupAndGetItem = 112,
+    TriggerRogueMiracleSelect = 201,
+    TriggerRogueMiracleDestroy = 202,
+    TriggerRogueMiracleRepair = 203,
+    TriggerRogueMiracleDrop = 204,
+    TriggerDestroyedRogueMiracleSelect = 205,
+    GetRogueMiracle = 206,
+    DestroyRogueMiracle = 207,
+    RemoveRogueMiracle = 208,
+    RepairRogueMiracle = 209,
+    GetDestroyedRogueMiracle = 210,
+    ChangeRogueMiracleToRogueCoin = 211,
+    ChangeRogueMiracleToRogueMiracle = 212,
+    ChangeRogueMiracleToRogueBuff = 213,
+    ChangeDestroyedRogueMiracleToRogueBuff = 214,
+    DestroyRogueMiracleThenGetRogueMiracle = 215,
+    TriggerRogueMiracleTrade = 216,
+    TriggerRogueMiracleDropWithEvent = 217,
+    ChangeDestroyedRogueMiracleToRogueMiracle = 218,
+    FinishChessRogue = 301,
+    GetChessRogueCheatDice = 302,
+    GetChessRogueRerollDice = 303,
+    ChangeChessRogueActionPoint = 304,
+    SetChessRogueNextStartCellAdventureRoomType = 305,
+    ChangeNousValue = 306,
+};
+static_assert(sizeof(RogueDialogueEventType) == 0x4, "RogueDialogueEventType enum size mismatch");
+} // namespace RPG::GameCore

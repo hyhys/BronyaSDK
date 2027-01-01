@@ -1,0 +1,13 @@
+#pragma once
+#include "unitysdk.h"
+#include "fwd.h"
+#include "types/RPG_GameCore_Config_19AA02/hi/HIMNCHPOGAA.h"
+#include "types/RPG_GameCore_Config_19AA02/nf/NFCMGCNLJPI.h"
+#include "types/RPG_GameCore_Config_19AA02/co/CONNPMPEHDB.h"
+#include "types/RPG_GameCore_Config_19AA02/kf/KFFDKAAEJEF.h"
+#include "types/RPG_GameCore_Config_19AA02/ea/EAEBBJDMKDK.h"
+#include "types/RPG_GameCore_Config_19AA02/nc/NCLJDKIIKNI.h"
+#include "types/RPG_GameCore_Config_19AA02/jf/JFHKPHELENA.h"
+#include "types/RPG_GameCore_Config_19AA02/bn/BNLNMAFOBJB.h"
+#include "types/RPG_GameCore_Config_19AA02/fo/FOKHGDGLNJM.h"
+#include "types/RPG_GameCore_Config_19AA02/lf/LFPKIAKHDIK.h"

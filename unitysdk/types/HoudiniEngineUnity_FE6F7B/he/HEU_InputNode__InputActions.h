@@ -1,0 +1,20 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/fwd.h"
+
+namespace HoudiniEngineUnity {
+namespace offsets {
+struct HEU_InputNode__InputActions_Offsets {
+    static constexpr ::std::uint32_t kTypeDefIndex = 42039u;
+    static constexpr ::std::size_t kSize = 0x4u;
+    static constexpr bool kIsOpenGeneric = false;
+};
+} // namespace offsets
+
+enum class HEU_InputNode__InputActions : ::System::Int32 {
+    ACTION = 0,
+    DELETE_ = 1,
+    INSERT = 2,
+};
+static_assert(sizeof(HEU_InputNode__InputActions) == 0x4, "HEU_InputNode__InputActions enum size mismatch");
+} // namespace HoudiniEngineUnity

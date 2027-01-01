@@ -1,0 +1,83 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/fwd.h"
+#include "unitysdk/types/RPG_GameCore_Config_19AA02/js/JsonConfig.h"
+#include "unitysdk/types/RPG_GameCore_Config_19AA02/vc/VCameraBlendType.h"
+
+#define RPG_GAMECORE_VCAMERABLEND_PERFORMANCETRANSITION_CTOR_OFFSET UNITYSDK_OFFSET(0x1FD36EC0)
+#define RPG_GAMECORE_VCAMERABLEND_PERFORMANCETRANSITION_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FD36AF0)
+
+namespace RPG::GameCore {
+namespace offsets {
+struct VCameraBlend_PerformanceTransition_Offsets {
+    static constexpr ::std::uint32_t kTypeDefIndex = 17018u;
+    static constexpr ::std::size_t kSize = 0x40u;
+    static constexpr bool kIsOpenGeneric = false;
+    static constexpr ::std::size_t kField_ExportToJson = 0x10u;
+    static constexpr ::std::size_t kField_BlendType = 0x14u;
+    static constexpr ::std::size_t kField_UseDefaultBlendCurve = 0x18u;
+    static constexpr ::std::size_t kField_CustomCurveName = 0x20u;
+    static constexpr ::std::size_t kField_BlendTime = 0x28u;
+    static constexpr ::std::size_t kField_FOVSmoothDampTime = 0x2Cu;
+    static constexpr ::std::size_t kField_FrameBlendSwitch = 0x30u;
+    static constexpr ::std::size_t kField_FrameBlendDelay = 0x34u;
+    static constexpr ::std::size_t kField_FrameBlendWeightStart = 0x38u;
+    static constexpr ::std::size_t kField_FrameBlendDuration = 0x3Cu;
+    static constexpr ::std::uintptr_t kRva__ctor = 0x1FD36EC0u;
+    static constexpr ::std::uintptr_t kRva_OJNNBEJLDIJ = 0x1FD36AF0u;
+};
+} // namespace offsets
+
+inline static constexpr ::std::uint32_t VCameraBlend_PerformanceTransition_TypeDefinitionIndex = 17018u;
+#pragma pack(push, 1)
+class VCameraBlend_PerformanceTransition : public ::RPG::GameCore::JsonConfig {
+public:
+    ::System::Boolean ExportToJson; // 0x10
+    ::std::uint8_t _pad_0x11[0x3];
+    ::RPG::GameCore::VCameraBlendType BlendType; // 0x14
+    ::System::Boolean UseDefaultBlendCurve; // 0x18
+    ::std::uint8_t _pad_0x19[0x7];
+    ::System::String* CustomCurveName; // 0x20
+    ::System::Single BlendTime; // 0x28
+    ::System::Single FOVSmoothDampTime; // 0x2C
+    ::System::Boolean FrameBlendSwitch; // 0x30
+    ::std::uint8_t _pad_0x31[0x3];
+    ::System::Single FrameBlendDelay; // 0x34
+    ::System::Single FrameBlendWeightStart; // 0x38
+    ::System::Single FrameBlendDuration; // 0x3C
+#ifndef UNITYSDK_EXTERNAL_ONLY
+    using Fn__ctor = ::System::Void (*)(void*, const ::MethodInfo*);
+    struct Hook__ctor { static constexpr ::std::uintptr_t rva = 0x1FD36EC0u; static constexpr int slot = -1; static constexpr ::std::string_view name = ".ctor"; using Fn = Fn__ctor; };
+    ::System::Void _ctor(const ::MethodInfo* sdk_method_info = nullptr) {
+        if (!::hIl2Cpp || RPG_GAMECORE_VCAMERABLEND_PERFORMANCETRANSITION_CTOR_OFFSET == 0) {
+            return;
+        }
+        auto sdk_fn = reinterpret_cast<::System::Void (*)(void*, const ::MethodInfo*)>(static_cast<::std::uint8_t*>(::hIl2Cpp) + RPG_GAMECORE_VCAMERABLEND_PERFORMANCETRANSITION_CTOR_OFFSET);
+        sdk_fn(this, sdk_method_info);
+    }
+    using Fn_OJNNBEJLDIJ = ::System::Void (*)(::FCOEMCEDLNL*, ::RPG::GameCore::VCameraBlend_PerformanceTransition**, const ::MethodInfo*);
+    struct Hook_OJNNBEJLDIJ { static constexpr ::std::uintptr_t rva = 0x1FD36AF0u; static constexpr int slot = -1; static constexpr ::std::string_view name = "OJNNBEJLDIJ"; using Fn = Fn_OJNNBEJLDIJ; };
+    static ::System::Void OJNNBEJLDIJ(::FCOEMCEDLNL* a1, ::RPG::GameCore::VCameraBlend_PerformanceTransition** a2, const ::MethodInfo* sdk_method_info = nullptr) {
+        if (!::hIl2Cpp || RPG_GAMECORE_VCAMERABLEND_PERFORMANCETRANSITION_OJNNBEJLDIJ_OFFSET == 0) {
+            return;
+        }
+        auto sdk_fn = reinterpret_cast<::System::Void (*)(::FCOEMCEDLNL*, ::RPG::GameCore::VCameraBlend_PerformanceTransition**, const ::MethodInfo*)>(static_cast<::std::uint8_t*>(::hIl2Cpp) + RPG_GAMECORE_VCAMERABLEND_PERFORMANCETRANSITION_OJNNBEJLDIJ_OFFSET);
+        sdk_fn(a1, a2, sdk_method_info);
+    }
+#endif // UNITYSDK_EXTERNAL_ONLY
+};
+#pragma pack(pop)
+UNITYSDK_DIAG_PUSH
+static_assert(sizeof(VCameraBlend_PerformanceTransition) == 0x40, "VCameraBlend_PerformanceTransition size mismatch");
+static_assert(offsetof(VCameraBlend_PerformanceTransition, ExportToJson) == 0x10, "VCameraBlend_PerformanceTransition.ExportToJson offset mismatch");
+static_assert(offsetof(VCameraBlend_PerformanceTransition, BlendType) == 0x14, "VCameraBlend_PerformanceTransition.BlendType offset mismatch");
+static_assert(offsetof(VCameraBlend_PerformanceTransition, UseDefaultBlendCurve) == 0x18, "VCameraBlend_PerformanceTransition.UseDefaultBlendCurve offset mismatch");
+static_assert(offsetof(VCameraBlend_PerformanceTransition, CustomCurveName) == 0x20, "VCameraBlend_PerformanceTransition.CustomCurveName offset mismatch");
+static_assert(offsetof(VCameraBlend_PerformanceTransition, BlendTime) == 0x28, "VCameraBlend_PerformanceTransition.BlendTime offset mismatch");
+static_assert(offsetof(VCameraBlend_PerformanceTransition, FOVSmoothDampTime) == 0x2C, "VCameraBlend_PerformanceTransition.FOVSmoothDampTime offset mismatch");
+static_assert(offsetof(VCameraBlend_PerformanceTransition, FrameBlendSwitch) == 0x30, "VCameraBlend_PerformanceTransition.FrameBlendSwitch offset mismatch");
+static_assert(offsetof(VCameraBlend_PerformanceTransition, FrameBlendDelay) == 0x34, "VCameraBlend_PerformanceTransition.FrameBlendDelay offset mismatch");
+static_assert(offsetof(VCameraBlend_PerformanceTransition, FrameBlendWeightStart) == 0x38, "VCameraBlend_PerformanceTransition.FrameBlendWeightStart offset mismatch");
+static_assert(offsetof(VCameraBlend_PerformanceTransition, FrameBlendDuration) == 0x3C, "VCameraBlend_PerformanceTransition.FrameBlendDuration offset mismatch");
+UNITYSDK_DIAG_POP
+} // namespace RPG::GameCore

@@ -1,0 +1,65 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/fwd.h"
+
+#define PCOECPCKLEG_U_U_C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1E7B1290)
+#define PCOECPCKLEG_U_U_C_CTOR_OFFSET UNITYSDK_OFFSET(0x1E7B12D0)
+#define PCOECPCKLEG_U_U_C_REMOVEENDBUFFS_B_8_0_OFFSET UNITYSDK_OFFSET(0x1E7B12E0)
+
+namespace offsets {
+struct PCOECPCKLEG__u_u_c_Offsets {
+    static constexpr ::std::uint32_t kTypeDefIndex = 38876u;
+    static constexpr ::std::size_t kSize = 0x10u;
+    static constexpr bool kIsOpenGeneric = false;
+    static constexpr ::std::uint32_t kStatic_u_u_9 = 0x69A60u;
+    static constexpr ::std::uint32_t kStatic_u_u_9_u_8_0 = 0x69A68u;
+    static constexpr ::std::uintptr_t kRva__cctor = 0x1E7B1290u;
+    static constexpr ::std::uintptr_t kRva__ctor = 0x1E7B12D0u;
+    static constexpr ::std::uintptr_t kRva_m_RemoveEndBuffs_b_u_8_0 = 0x1E7B12E0u;
+};
+} // namespace offsets
+
+inline static constexpr ::std::uint32_t PCOECPCKLEG__u_u_c_TypeDefinitionIndex = 38876u;
+#pragma pack(push, 1)
+class PCOECPCKLEG__u_u_c : public ::Il2CppObject {
+public:
+#ifndef UNITYSDK_EXTERNAL_ONLY
+    [[nodiscard]] static ::PCOECPCKLEG__u_u_c** StaticGet_u_u_9() noexcept {
+        return reinterpret_cast<::PCOECPCKLEG__u_u_c**>(::Il2CppClass::GetStaticFieldFromIndex(PCOECPCKLEG__u_u_c_TypeDefinitionIndex, 0x69A60u));
+    }
+    [[nodiscard]] static ::Il2CppObject** StaticGet_u_u_9_u_8_0() noexcept {
+        return reinterpret_cast<::Il2CppObject**>(::Il2CppClass::GetStaticFieldFromIndex(PCOECPCKLEG__u_u_c_TypeDefinitionIndex, 0x69A68u));
+    }
+    using Fn__cctor = ::System::Void (*)(const ::MethodInfo*);
+    struct Hook__cctor { static constexpr ::std::uintptr_t rva = 0x1E7B1290u; static constexpr int slot = -1; static constexpr ::std::string_view name = ".cctor"; using Fn = Fn__cctor; };
+    static ::System::Void _cctor(const ::MethodInfo* sdk_method_info = nullptr) {
+        if (!::hIl2Cpp || PCOECPCKLEG_U_U_C_CCTOR_OFFSET == 0) {
+            return;
+        }
+        auto sdk_fn = reinterpret_cast<::System::Void (*)(const ::MethodInfo*)>(static_cast<::std::uint8_t*>(::hIl2Cpp) + PCOECPCKLEG_U_U_C_CCTOR_OFFSET);
+        sdk_fn(sdk_method_info);
+    }
+    using Fn__ctor = ::System::Void (*)(void*, const ::MethodInfo*);
+    struct Hook__ctor { static constexpr ::std::uintptr_t rva = 0x1E7B12D0u; static constexpr int slot = -1; static constexpr ::std::string_view name = ".ctor"; using Fn = Fn__ctor; };
+    ::System::Void _ctor(const ::MethodInfo* sdk_method_info = nullptr) {
+        if (!::hIl2Cpp || PCOECPCKLEG_U_U_C_CTOR_OFFSET == 0) {
+            return;
+        }
+        auto sdk_fn = reinterpret_cast<::System::Void (*)(void*, const ::MethodInfo*)>(static_cast<::std::uint8_t*>(::hIl2Cpp) + PCOECPCKLEG_U_U_C_CTOR_OFFSET);
+        sdk_fn(this, sdk_method_info);
+    }
+    using Fn_m_RemoveEndBuffs_b_u_8_0 = ::System::Boolean (*)(void*, ::ENDEAPMHAOI*, const ::MethodInfo*);
+    struct Hook_m_RemoveEndBuffs_b_u_8_0 { static constexpr ::std::uintptr_t rva = 0x1E7B12E0u; static constexpr int slot = -1; static constexpr ::std::string_view name = "<RemoveEndBuffs>b__8_0"; using Fn = Fn_m_RemoveEndBuffs_b_u_8_0; };
+    ::System::Boolean m_RemoveEndBuffs_b_u_8_0(::ENDEAPMHAOI* a1, const ::MethodInfo* sdk_method_info = nullptr) {
+        if (!::hIl2Cpp || PCOECPCKLEG_U_U_C_REMOVEENDBUFFS_B_8_0_OFFSET == 0) {
+            return {};
+        }
+        auto sdk_fn = reinterpret_cast<::System::Boolean (*)(void*, ::ENDEAPMHAOI*, const ::MethodInfo*)>(static_cast<::std::uint8_t*>(::hIl2Cpp) + PCOECPCKLEG_U_U_C_REMOVEENDBUFFS_B_8_0_OFFSET);
+        return sdk_fn(this, a1, sdk_method_info);
+    }
+#endif // UNITYSDK_EXTERNAL_ONLY
+};
+#pragma pack(pop)
+UNITYSDK_DIAG_PUSH
+static_assert(sizeof(PCOECPCKLEG__u_u_c) == 0x10, "PCOECPCKLEG__u_u_c size mismatch");
+UNITYSDK_DIAG_POP

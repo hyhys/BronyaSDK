@@ -1,0 +1,74 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/fwd.h"
+
+namespace RPG::GameCore {
+namespace offsets {
+struct PlanetFesUnitType_Offsets {
+    static constexpr ::std::uint32_t kTypeDefIndex = 12596u;
+    static constexpr ::std::size_t kSize = 0x4u;
+    static constexpr bool kIsOpenGeneric = false;
+};
+} // namespace offsets
+
+enum class PlanetFesUnitType : ::System::Int32 {
+    None = 0,
+    K = 1,
+    M = 2,
+    B = 3,
+    T = 4,
+    AA = 5,
+    BB = 6,
+    CC = 7,
+    DD = 8,
+    EE = 9,
+    FF = 10,
+    GG = 11,
+    HH = 12,
+    II = 13,
+    JJ = 14,
+    KK = 15,
+    LL = 16,
+    MM = 17,
+    NN = 18,
+    OO = 19,
+    PP = 20,
+    QQ = 21,
+    RR = 22,
+    SS = 23,
+    TT = 24,
+    UU = 25,
+    VV = 26,
+    WW = 27,
+    XX = 28,
+    YY = 29,
+    ZZ = 30,
+    AAA = 31,
+    BBB = 32,
+    CCC = 33,
+    DDD = 34,
+    EEE = 35,
+    FFF = 36,
+    GGG = 37,
+    HHH = 38,
+    III = 39,
+    JJJ = 40,
+    KKK = 41,
+    LLL = 42,
+    MMM = 43,
+    NNN = 44,
+    OOO = 45,
+    PPP = 46,
+    QQQ = 47,
+    RRR = 48,
+    SSS = 49,
+    TTT = 50,
+    UUU = 51,
+    VVV = 52,
+    WWW = 53,
+    XXX = 54,
+    YYY = 55,
+    ZZZ = 56,
+};
+static_assert(sizeof(PlanetFesUnitType) == 0x4, "PlanetFesUnitType enum size mismatch");
+} // namespace RPG::GameCore

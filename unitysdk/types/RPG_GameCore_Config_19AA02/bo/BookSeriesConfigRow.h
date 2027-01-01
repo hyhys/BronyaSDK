@@ -1,0 +1,68 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/fwd.h"
+#include "unitysdk/types/RPG_GameCore_Foundation_E0583D/te/TextID.h"
+
+#define RPG_GAMECORE_BOOKSERIESCONFIGROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1F530830)
+#define RPG_GAMECORE_BOOKSERIESCONFIGROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F5300A0)
+
+namespace RPG::GameCore {
+namespace offsets {
+struct BookSeriesConfigRow_Offsets {
+    static constexpr ::std::uint32_t kTypeDefIndex = 13343u;
+    static constexpr ::std::size_t kSize = 0x40u;
+    static constexpr bool kIsOpenGeneric = false;
+    static constexpr ::std::size_t kField_IsShowInBookshelf = 0x10u;
+    static constexpr ::std::size_t kField_BookSeriesNum = 0x14u;
+    static constexpr ::std::size_t kField_BookSeries = 0x18u;
+    static constexpr ::std::size_t kField_BookSeriesComments = 0x28u;
+    static constexpr ::std::size_t kField_BookSeriesID = 0x38u;
+    static constexpr ::std::size_t kField_BookSeriesWorld = 0x3Cu;
+    static constexpr ::std::uintptr_t kRva__ctor = 0x1F530830u;
+    static constexpr ::std::uintptr_t kRva_FromBinary = 0x1F5300A0u;
+};
+} // namespace offsets
+
+inline static constexpr ::std::uint32_t BookSeriesConfigRow_TypeDefinitionIndex = 13343u;
+#pragma pack(push, 1)
+class BookSeriesConfigRow : public ::Il2CppObject {
+public:
+    ::System::Boolean IsShowInBookshelf; // 0x10
+    ::std::uint8_t _pad_0x11[0x3];
+    ::System::UInt32 BookSeriesNum; // 0x14
+    ::RPG::Client::TextID BookSeries; // 0x18
+    ::RPG::Client::TextID BookSeriesComments; // 0x28
+    ::System::UInt32 BookSeriesID; // 0x38
+    ::System::UInt32 BookSeriesWorld; // 0x3C
+#ifndef UNITYSDK_EXTERNAL_ONLY
+    using Fn__ctor = ::System::Void (*)(void*, const ::MethodInfo*);
+    struct Hook__ctor { static constexpr ::std::uintptr_t rva = 0x1F530830u; static constexpr int slot = -1; static constexpr ::std::string_view name = ".ctor"; using Fn = Fn__ctor; };
+    ::System::Void _ctor(const ::MethodInfo* sdk_method_info = nullptr) {
+        if (!::hIl2Cpp || RPG_GAMECORE_BOOKSERIESCONFIGROW_CTOR_OFFSET == 0) {
+            return;
+        }
+        auto sdk_fn = reinterpret_cast<::System::Void (*)(void*, const ::MethodInfo*)>(static_cast<::std::uint8_t*>(::hIl2Cpp) + RPG_GAMECORE_BOOKSERIESCONFIGROW_CTOR_OFFSET);
+        sdk_fn(this, sdk_method_info);
+    }
+    using Fn_FromBinary = ::System::Void (*)(::FCOEMCEDLNL*, ::RPG::GameCore::BookSeriesConfigRow**, const ::MethodInfo*);
+    struct Hook_FromBinary { static constexpr ::std::uintptr_t rva = 0x1F5300A0u; static constexpr int slot = -1; static constexpr ::std::string_view name = "FromBinary"; using Fn = Fn_FromBinary; };
+    static ::System::Void FromBinary(::FCOEMCEDLNL* a1, ::RPG::GameCore::BookSeriesConfigRow** a2, const ::MethodInfo* sdk_method_info = nullptr) {
+        if (!::hIl2Cpp || RPG_GAMECORE_BOOKSERIESCONFIGROW_FROMBINARY_OFFSET == 0) {
+            return;
+        }
+        auto sdk_fn = reinterpret_cast<::System::Void (*)(::FCOEMCEDLNL*, ::RPG::GameCore::BookSeriesConfigRow**, const ::MethodInfo*)>(static_cast<::std::uint8_t*>(::hIl2Cpp) + RPG_GAMECORE_BOOKSERIESCONFIGROW_FROMBINARY_OFFSET);
+        sdk_fn(a1, a2, sdk_method_info);
+    }
+#endif // UNITYSDK_EXTERNAL_ONLY
+};
+#pragma pack(pop)
+UNITYSDK_DIAG_PUSH
+static_assert(sizeof(BookSeriesConfigRow) == 0x40, "BookSeriesConfigRow size mismatch");
+static_assert(offsetof(BookSeriesConfigRow, IsShowInBookshelf) == 0x10, "BookSeriesConfigRow.IsShowInBookshelf offset mismatch");
+static_assert(offsetof(BookSeriesConfigRow, BookSeriesNum) == 0x14, "BookSeriesConfigRow.BookSeriesNum offset mismatch");
+static_assert(offsetof(BookSeriesConfigRow, BookSeries) == 0x18, "BookSeriesConfigRow.BookSeries offset mismatch");
+static_assert(offsetof(BookSeriesConfigRow, BookSeriesComments) == 0x28, "BookSeriesConfigRow.BookSeriesComments offset mismatch");
+static_assert(offsetof(BookSeriesConfigRow, BookSeriesID) == 0x38, "BookSeriesConfigRow.BookSeriesID offset mismatch");
+static_assert(offsetof(BookSeriesConfigRow, BookSeriesWorld) == 0x3C, "BookSeriesConfigRow.BookSeriesWorld offset mismatch");
+UNITYSDK_DIAG_POP
+} // namespace RPG::GameCore

@@ -1,0 +1,59 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/fwd.h"
+#include "unitysdk/types/RPG_GameCore_Config_19AA02/st/StringHash.h"
+
+#define CELIPIMJDPA_CTOR_OFFSET UNITYSDK_OFFSET(0xDD4FC50)
+#define CELIPIMJDPA_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xDD4FD60)
+
+namespace offsets {
+struct CELIPIMJDPA_Offsets {
+    static constexpr ::std::uint32_t kTypeDefIndex = 56153u;
+    static constexpr ::std::size_t kSize = 0x38u;
+    static constexpr bool kIsOpenGeneric = false;
+    static constexpr ::std::size_t kField_PMEOEIDANPD = 0x28u;
+    static constexpr ::std::size_t kField_DIJHOMCLPEG = 0x30u;
+    static constexpr ::std::uintptr_t kRva__ctor = 0xDD4FC50u;
+    static constexpr ::std::uintptr_t kRva_OnTaskBegin = 0xDD4FD60u;
+    static constexpr int kSlot_OnTaskBegin = 6;
+};
+} // namespace offsets
+
+inline static constexpr ::std::uint32_t CELIPIMJDPA_TypeDefinitionIndex = 56153u;
+#pragma pack(push, 1)
+class CELIPIMJDPA : public ::Il2CppObject {
+public:
+    ::std::uint8_t _pad_0x10[0x18];
+    ::KDCNOMHGMNO* PMEOEIDANPD; // 0x28
+    ::RPG::GameCore::StringHash DIJHOMCLPEG; // 0x30
+    ::std::uint8_t _tail_pad_0x34[0x4];
+#ifndef UNITYSDK_EXTERNAL_ONLY
+    using Fn__ctor = ::System::Void (*)(void*, ::RPG::GameCore::TaskContext*, ::DBPJGJICHOI*, const ::MethodInfo*);
+    struct Hook__ctor { static constexpr ::std::uintptr_t rva = 0xDD4FC50u; static constexpr int slot = -1; static constexpr ::std::string_view name = ".ctor"; using Fn = Fn__ctor; };
+    ::System::Void _ctor(::RPG::GameCore::TaskContext* a1, ::DBPJGJICHOI* a2, const ::MethodInfo* sdk_method_info = nullptr) {
+        if (!::hIl2Cpp || CELIPIMJDPA_CTOR_OFFSET == 0) {
+            return;
+        }
+        auto sdk_fn = reinterpret_cast<::System::Void (*)(void*, ::RPG::GameCore::TaskContext*, ::DBPJGJICHOI*, const ::MethodInfo*)>(static_cast<::std::uint8_t*>(::hIl2Cpp) + CELIPIMJDPA_CTOR_OFFSET);
+        sdk_fn(this, a1, a2, sdk_method_info);
+    }
+    using Fn_OnTaskBegin = ::System::Void (*)(void*, const ::MethodInfo*);
+    struct Hook_OnTaskBegin { static constexpr ::std::uintptr_t rva = 0xDD4FD60u; static constexpr int slot = 6; static constexpr ::std::string_view name = "OnTaskBegin"; using Fn = Fn_OnTaskBegin; };
+    ::System::Void OnTaskBegin(const ::MethodInfo* sdk_method_info = nullptr) {
+        if (!::hIl2Cpp || CELIPIMJDPA_ONTASKBEGIN_OFFSET == 0) {
+            return;
+        }
+        auto sdk_fn = reinterpret_cast<::System::Void (*)(void*, const ::MethodInfo*)>(static_cast<::std::uint8_t*>(::hIl2Cpp) + CELIPIMJDPA_ONTASKBEGIN_OFFSET);
+        sdk_fn(this, sdk_method_info);
+    }
+    ::System::Void CallVirtual_OnTaskBegin() {
+        return ::unitysdk::invoke_virtual<::System::Void>(reinterpret_cast<::Il2CppObject*>(this), 6);
+    }
+#endif // UNITYSDK_EXTERNAL_ONLY
+};
+#pragma pack(pop)
+UNITYSDK_DIAG_PUSH
+static_assert(sizeof(CELIPIMJDPA) == 0x38, "CELIPIMJDPA size mismatch");
+static_assert(offsetof(CELIPIMJDPA, PMEOEIDANPD) == 0x28, "CELIPIMJDPA.PMEOEIDANPD offset mismatch");
+static_assert(offsetof(CELIPIMJDPA, DIJHOMCLPEG) == 0x30, "CELIPIMJDPA.DIJHOMCLPEG offset mismatch");
+UNITYSDK_DIAG_POP

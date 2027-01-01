@@ -1,0 +1,19 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/fwd.h"
+
+namespace RPG::Client {
+namespace offsets {
+struct PoolGameObjectInstantiateStrategy_Offsets {
+    static constexpr ::std::uint32_t kTypeDefIndex = 61795u;
+    static constexpr ::std::size_t kSize = 0x4u;
+    static constexpr bool kIsOpenGeneric = false;
+};
+} // namespace offsets
+
+enum class PoolGameObjectInstantiateStrategy : ::System::Int32 {
+    FromAsset = 0,
+    BinaryPrefab = 1,
+};
+static_assert(sizeof(PoolGameObjectInstantiateStrategy) == 0x4, "PoolGameObjectInstantiateStrategy enum size mismatch");
+} // namespace RPG::Client

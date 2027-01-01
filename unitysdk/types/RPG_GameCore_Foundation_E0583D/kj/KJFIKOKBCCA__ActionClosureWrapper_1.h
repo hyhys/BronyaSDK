@@ -1,0 +1,22 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/fwd.h"
+
+namespace offsets {
+struct KJFIKOKBCCA__ActionClosureWrapper_1_Offsets {
+    static constexpr ::std::uint32_t kTypeDefIndex = 6452u;
+    static constexpr ::std::size_t kSize = 0x10u;
+    static constexpr bool kIsOpenGeneric = true;
+    static constexpr ::std::uint32_t kStatic__default = 0x0u;
+};
+} // namespace offsets
+
+inline static constexpr ::std::uint32_t KJFIKOKBCCA__ActionClosureWrapper_1_TypeDefinitionIndex = 6452u;
+#pragma pack(push, 1)
+class KJFIKOKBCCA__ActionClosureWrapper_1 : public ::Il2CppObject {
+public:
+    using u_u_c = ::KJFIKOKBCCA__ActionClosureWrapper_1__u_u_c;
+#ifndef UNITYSDK_EXTERNAL_ONLY
+#endif // UNITYSDK_EXTERNAL_ONLY
+};
+#pragma pack(pop)

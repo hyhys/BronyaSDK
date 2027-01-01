@@ -1,0 +1,38 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/fwd.h"
+#include "unitysdk/types/Assembly_CSharp_369ADE/gr/GridFightSettleTabViewModel.h"
+
+#define RPG_CLIENT_UI_SAMPLES_GRIDFIGHTSETTLEDETAILTABVM_CTOR_OFFSET UNITYSDK_OFFSET(0xF8C0030)
+
+namespace RPG::Client::Ui::Samples {
+namespace offsets {
+struct GridFightSettleDetailTabVM_Offsets {
+    static constexpr ::std::uint32_t kTypeDefIndex = 76813u;
+    static constexpr ::std::size_t kSize = 0x20u;
+    static constexpr bool kIsOpenGeneric = false;
+    static constexpr ::std::uintptr_t kRva__ctor = 0xF8C0030u;
+};
+} // namespace offsets
+
+inline static constexpr ::std::uint32_t GridFightSettleDetailTabVM_TypeDefinitionIndex = 76813u;
+#pragma pack(push, 1)
+class GridFightSettleDetailTabVM : public ::RPG::Client::Ui::Samples::GridFightSettleTabViewModel {
+public:
+#ifndef UNITYSDK_EXTERNAL_ONLY
+    using Fn__ctor = ::System::Void (*)(void*, const ::MethodInfo*);
+    struct Hook__ctor { static constexpr ::std::uintptr_t rva = 0xF8C0030u; static constexpr int slot = -1; static constexpr ::std::string_view name = ".ctor"; using Fn = Fn__ctor; };
+    ::System::Void _ctor(const ::MethodInfo* sdk_method_info = nullptr) {
+        if (!::hIl2Cpp || RPG_CLIENT_UI_SAMPLES_GRIDFIGHTSETTLEDETAILTABVM_CTOR_OFFSET == 0) {
+            return;
+        }
+        auto sdk_fn = reinterpret_cast<::System::Void (*)(void*, const ::MethodInfo*)>(static_cast<::std::uint8_t*>(::hIl2Cpp) + RPG_CLIENT_UI_SAMPLES_GRIDFIGHTSETTLEDETAILTABVM_CTOR_OFFSET);
+        sdk_fn(this, sdk_method_info);
+    }
+#endif // UNITYSDK_EXTERNAL_ONLY
+};
+#pragma pack(pop)
+UNITYSDK_DIAG_PUSH
+static_assert(sizeof(GridFightSettleDetailTabVM) == 0x20, "GridFightSettleDetailTabVM size mismatch");
+UNITYSDK_DIAG_POP
+} // namespace RPG::Client::Ui::Samples

@@ -1,0 +1,41 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/fwd.h"
+#include "unitysdk/types/System_623329/ti/TimerThread__Queue.h"
+
+#define SYSTEM_NET_TIMERTHREAD_TIMERQUEUE_CTOR_OFFSET UNITYSDK_OFFSET(0x212374D0)
+
+namespace System::Net {
+namespace offsets {
+struct TimerThread__TimerQueue_Offsets {
+    static constexpr ::std::uint32_t kTypeDefIndex = 2788u;
+    static constexpr ::std::size_t kSize = 0x20u;
+    static constexpr bool kIsOpenGeneric = false;
+    static constexpr ::std::size_t kField_m_Timers = 0x18u;
+    static constexpr ::std::uintptr_t kRva__ctor = 0x212374D0u;
+};
+} // namespace offsets
+
+inline static constexpr ::std::uint32_t TimerThread__TimerQueue_TypeDefinitionIndex = 2788u;
+#pragma pack(push, 1)
+class TimerThread__TimerQueue : public ::System::Net::TimerThread__Queue {
+public:
+    ::System::Net::TimerThread__TimerNode* m_Timers; // 0x18
+#ifndef UNITYSDK_EXTERNAL_ONLY
+    using Fn__ctor = ::System::Void (*)(void*, ::System::Int32, const ::MethodInfo*);
+    struct Hook__ctor { static constexpr ::std::uintptr_t rva = 0x212374D0u; static constexpr int slot = -1; static constexpr ::std::string_view name = ".ctor"; using Fn = Fn__ctor; };
+    ::System::Void _ctor(::System::Int32 a1, const ::MethodInfo* sdk_method_info = nullptr) {
+        if (!::hIl2Cpp || SYSTEM_NET_TIMERTHREAD_TIMERQUEUE_CTOR_OFFSET == 0) {
+            return;
+        }
+        auto sdk_fn = reinterpret_cast<::System::Void (*)(void*, ::System::Int32, const ::MethodInfo*)>(static_cast<::std::uint8_t*>(::hIl2Cpp) + SYSTEM_NET_TIMERTHREAD_TIMERQUEUE_CTOR_OFFSET);
+        sdk_fn(this, a1, sdk_method_info);
+    }
+#endif // UNITYSDK_EXTERNAL_ONLY
+};
+#pragma pack(pop)
+UNITYSDK_DIAG_PUSH
+static_assert(sizeof(TimerThread__TimerQueue) == 0x20, "TimerThread__TimerQueue size mismatch");
+static_assert(offsetof(TimerThread__TimerQueue, m_Timers) == 0x18, "TimerThread__TimerQueue.m_Timers offset mismatch");
+UNITYSDK_DIAG_POP
+} // namespace System::Net

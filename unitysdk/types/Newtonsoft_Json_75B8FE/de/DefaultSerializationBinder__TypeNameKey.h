@@ -1,0 +1,83 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/fwd.h"
+
+#define NEWTONSOFT_JSON_SERIALIZATION_DEFAULTSERIALIZATIONBINDER_TYPENAMEKEY_CTOR_OFFSET UNITYSDK_OFFSET(0x15A90)
+#define NEWTONSOFT_JSON_SERIALIZATION_DEFAULTSERIALIZATIONBINDER_TYPENAMEKEY_GETHASHCODE_OFFSET UNITYSDK_OFFSET(0x3EC23C0)
+#define NEWTONSOFT_JSON_SERIALIZATION_DEFAULTSERIALIZATIONBINDER_TYPENAMEKEY_EQUALS_OFFSET UNITYSDK_OFFSET(0x3EC24C0)
+#define NEWTONSOFT_JSON_SERIALIZATION_DEFAULTSERIALIZATIONBINDER_TYPENAMEKEY_EQUALS_OFFSET_2 UNITYSDK_OFFSET(0x3EC24D0)
+
+namespace Newtonsoft::Json::Serialization {
+namespace offsets {
+struct DefaultSerializationBinder__TypeNameKey_Offsets {
+    static constexpr ::std::uint32_t kTypeDefIndex = 9852u;
+    static constexpr ::std::size_t kSize = 0x10u;
+    static constexpr bool kIsOpenGeneric = false;
+    static constexpr ::std::size_t kField_AssemblyName = 0x0u;
+    static constexpr ::std::size_t kField_TypeName = 0x8u;
+    static constexpr ::std::uintptr_t kRva__ctor = 0x15A90u;
+    static constexpr ::std::uintptr_t kRva_GetHashCode = 0x3EC23C0u;
+    static constexpr int kSlot_GetHashCode = 2;
+    static constexpr ::std::uintptr_t kRva_Equals = 0x3EC24C0u;
+    static constexpr int kSlot_Equals = 0;
+    static constexpr ::std::uintptr_t kRva_Equals_2 = 0x3EC24D0u;
+};
+} // namespace offsets
+
+inline static constexpr ::std::uint32_t DefaultSerializationBinder__TypeNameKey_TypeDefinitionIndex = 9852u;
+#pragma pack(push, 1)
+struct DefaultSerializationBinder__TypeNameKey {
+    ::System::String* AssemblyName; // 0x0
+    ::System::String* TypeName; // 0x8
+#ifndef UNITYSDK_EXTERNAL_ONLY
+    using Fn__ctor = ::System::Void (*)(void*, ::System::String*, ::System::String*, const ::MethodInfo*);
+    struct Hook__ctor { static constexpr ::std::uintptr_t rva = 0x15A90u; static constexpr int slot = -1; static constexpr ::std::string_view name = ".ctor"; using Fn = Fn__ctor; };
+    ::System::Void _ctor(::System::String* a1, ::System::String* a2, const ::MethodInfo* sdk_method_info = nullptr) {
+        if (!::hIl2Cpp || NEWTONSOFT_JSON_SERIALIZATION_DEFAULTSERIALIZATIONBINDER_TYPENAMEKEY_CTOR_OFFSET == 0) {
+            return;
+        }
+        auto sdk_fn = reinterpret_cast<::System::Void (*)(void*, ::System::String*, ::System::String*, const ::MethodInfo*)>(static_cast<::std::uint8_t*>(::hIl2Cpp) + NEWTONSOFT_JSON_SERIALIZATION_DEFAULTSERIALIZATIONBINDER_TYPENAMEKEY_CTOR_OFFSET);
+        sdk_fn(this, a1, a2, sdk_method_info);
+    }
+    using Fn_GetHashCode = ::System::Int32 (*)(void*, const ::MethodInfo*);
+    struct Hook_GetHashCode { static constexpr ::std::uintptr_t rva = 0x3EC23C0u; static constexpr int slot = 2; static constexpr ::std::string_view name = "GetHashCode"; using Fn = Fn_GetHashCode; };
+    ::System::Int32 GetHashCode(const ::MethodInfo* sdk_method_info = nullptr) {
+        if (!::hIl2Cpp || NEWTONSOFT_JSON_SERIALIZATION_DEFAULTSERIALIZATIONBINDER_TYPENAMEKEY_GETHASHCODE_OFFSET == 0) {
+            return {};
+        }
+        auto sdk_fn = reinterpret_cast<::System::Int32 (*)(void*, const ::MethodInfo*)>(static_cast<::std::uint8_t*>(::hIl2Cpp) + NEWTONSOFT_JSON_SERIALIZATION_DEFAULTSERIALIZATIONBINDER_TYPENAMEKEY_GETHASHCODE_OFFSET);
+        return sdk_fn(this, sdk_method_info);
+    }
+    ::System::Int32 CallVirtual_GetHashCode() {
+        return ::unitysdk::invoke_virtual<::System::Int32>(reinterpret_cast<::Il2CppObject*>(this), 2);
+    }
+    using Fn_Equals = ::System::Boolean (*)(void*, ::Il2CppObject*, const ::MethodInfo*);
+    struct Hook_Equals { static constexpr ::std::uintptr_t rva = 0x3EC24C0u; static constexpr int slot = 0; static constexpr ::std::string_view name = "Equals"; using Fn = Fn_Equals; };
+    ::System::Boolean Equals(::Il2CppObject* a1, const ::MethodInfo* sdk_method_info = nullptr) {
+        if (!::hIl2Cpp || NEWTONSOFT_JSON_SERIALIZATION_DEFAULTSERIALIZATIONBINDER_TYPENAMEKEY_EQUALS_OFFSET == 0) {
+            return {};
+        }
+        auto sdk_fn = reinterpret_cast<::System::Boolean (*)(void*, ::Il2CppObject*, const ::MethodInfo*)>(static_cast<::std::uint8_t*>(::hIl2Cpp) + NEWTONSOFT_JSON_SERIALIZATION_DEFAULTSERIALIZATIONBINDER_TYPENAMEKEY_EQUALS_OFFSET);
+        return sdk_fn(this, a1, sdk_method_info);
+    }
+    ::System::Boolean CallVirtual_Equals(::Il2CppObject* a1) {
+        return ::unitysdk::invoke_virtual<::System::Boolean>(reinterpret_cast<::Il2CppObject*>(this), 0, a1);
+    }
+    using Fn_Equals_2 = ::System::Boolean (*)(void*, ::Newtonsoft::Json::Serialization::DefaultSerializationBinder__TypeNameKey, const ::MethodInfo*);
+    struct Hook_Equals_2 { static constexpr ::std::uintptr_t rva = 0x3EC24D0u; static constexpr int slot = -1; static constexpr ::std::string_view name = "Equals"; using Fn = Fn_Equals_2; };
+    ::System::Boolean Equals_2(::Newtonsoft::Json::Serialization::DefaultSerializationBinder__TypeNameKey a1, const ::MethodInfo* sdk_method_info = nullptr) {
+        if (!::hIl2Cpp || NEWTONSOFT_JSON_SERIALIZATION_DEFAULTSERIALIZATIONBINDER_TYPENAMEKEY_EQUALS_OFFSET_2 == 0) {
+            return {};
+        }
+        auto sdk_fn = reinterpret_cast<::System::Boolean (*)(void*, ::Newtonsoft::Json::Serialization::DefaultSerializationBinder__TypeNameKey, const ::MethodInfo*)>(static_cast<::std::uint8_t*>(::hIl2Cpp) + NEWTONSOFT_JSON_SERIALIZATION_DEFAULTSERIALIZATIONBINDER_TYPENAMEKEY_EQUALS_OFFSET_2);
+        return sdk_fn(this, a1, sdk_method_info);
+    }
+#endif // UNITYSDK_EXTERNAL_ONLY
+};
+#pragma pack(pop)
+UNITYSDK_DIAG_PUSH
+static_assert(sizeof(DefaultSerializationBinder__TypeNameKey) == 0x10, "DefaultSerializationBinder__TypeNameKey size mismatch");
+static_assert(offsetof(DefaultSerializationBinder__TypeNameKey, AssemblyName) == 0x0, "DefaultSerializationBinder__TypeNameKey.AssemblyName offset mismatch");
+static_assert(offsetof(DefaultSerializationBinder__TypeNameKey, TypeName) == 0x8, "DefaultSerializationBinder__TypeNameKey.TypeName offset mismatch");
+UNITYSDK_DIAG_POP
+} // namespace Newtonsoft::Json::Serialization

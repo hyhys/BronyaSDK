@@ -1,0 +1,39 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/fwd.h"
+#include "unitysdk/types/RPG_GameCore_Foundation_E0583D/oe/OEEKHELGHKF.h"
+
+#define MLBEFCJKMGG_CTOR_OFFSET UNITYSDK_OFFSET(0x1E93EB00)
+
+namespace offsets {
+struct MLBEFCJKMGG_Offsets {
+    static constexpr ::std::uint32_t kTypeDefIndex = 43646u;
+    static constexpr ::std::size_t kSize = 0x20u;
+    static constexpr bool kIsOpenGeneric = false;
+    static constexpr ::std::size_t kField_HHPNEJMBACH = 0x10u;
+    static constexpr ::std::uintptr_t kRva__ctor = 0x1E93EB00u;
+};
+} // namespace offsets
+
+inline static constexpr ::std::uint32_t MLBEFCJKMGG_TypeDefinitionIndex = 43646u;
+#pragma pack(push, 1)
+class MLBEFCJKMGG : public ::Il2CppObject {
+public:
+    ::OEEKHELGHKF HHPNEJMBACH; // 0x10
+#ifndef UNITYSDK_EXTERNAL_ONLY
+    using Fn__ctor = ::System::Void (*)(void*, const ::MethodInfo*);
+    struct Hook__ctor { static constexpr ::std::uintptr_t rva = 0x1E93EB00u; static constexpr int slot = -1; static constexpr ::std::string_view name = ".ctor"; using Fn = Fn__ctor; };
+    ::System::Void _ctor(const ::MethodInfo* sdk_method_info = nullptr) {
+        if (!::hIl2Cpp || MLBEFCJKMGG_CTOR_OFFSET == 0) {
+            return;
+        }
+        auto sdk_fn = reinterpret_cast<::System::Void (*)(void*, const ::MethodInfo*)>(static_cast<::std::uint8_t*>(::hIl2Cpp) + MLBEFCJKMGG_CTOR_OFFSET);
+        sdk_fn(this, sdk_method_info);
+    }
+#endif // UNITYSDK_EXTERNAL_ONLY
+};
+#pragma pack(pop)
+UNITYSDK_DIAG_PUSH
+static_assert(sizeof(MLBEFCJKMGG) == 0x20, "MLBEFCJKMGG size mismatch");
+static_assert(offsetof(MLBEFCJKMGG, HHPNEJMBACH) == 0x10, "MLBEFCJKMGG.HHPNEJMBACH offset mismatch");
+UNITYSDK_DIAG_POP

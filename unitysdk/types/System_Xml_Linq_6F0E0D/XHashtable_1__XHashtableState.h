@@ -1,0 +1,23 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/fwd.h"
+
+namespace System::Xml::Linq {
+namespace offsets {
+struct XHashtable_1__XHashtableState_Offsets {
+    static constexpr ::std::uint32_t kTypeDefIndex = 3880u;
+    static constexpr ::std::size_t kSize = 0x10u;
+    static constexpr bool kIsOpenGeneric = true;
+};
+} // namespace offsets
+
+inline static constexpr ::std::uint32_t XHashtable_1__XHashtableState_TypeDefinitionIndex = 3880u;
+#pragma pack(push, 1)
+class XHashtable_1__XHashtableState : public ::Il2CppObject {
+public:
+    using Entry = ::System::Xml::Linq::XHashtable_1__XHashtableState__Entry;
+#ifndef UNITYSDK_EXTERNAL_ONLY
+#endif // UNITYSDK_EXTERNAL_ONLY
+};
+#pragma pack(pop)
+} // namespace System::Xml::Linq

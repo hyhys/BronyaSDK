@@ -1,0 +1,58 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/fwd.h"
+#include "unitysdk/types/RPG_GameCore_Config_19AA02/ch/CharacterMotionFlag.h"
+
+#define RPGTOOLS_TIMELINE_CHARACTERSTORYMOVE_STORYMOVESEQUENCECLIP_CTOR_OFFSET UNITYSDK_OFFSET(0xFD7C5E0)
+
+namespace RPGTools::Timeline::CharacterStoryMove {
+namespace offsets {
+struct StoryMoveSequenceClip_Offsets {
+    static constexpr ::std::uint32_t kTypeDefIndex = 50622u;
+    static constexpr ::std::size_t kSize = 0x30u;
+    static constexpr bool kIsOpenGeneric = false;
+    static constexpr ::std::size_t kField_IsMove = 0x10u;
+    static constexpr ::std::size_t kField_MotionFlag = 0x14u;
+    static constexpr ::std::size_t kField_AnimStateName = 0x18u;
+    static constexpr ::std::size_t kField_AnimNormalizedStartTime = 0x20u;
+    static constexpr ::std::size_t kField_AnimNormalizedTransitionTime = 0x24u;
+    static constexpr ::std::size_t kField_AnimNormalizedPlayTime = 0x28u;
+    static constexpr ::std::uintptr_t kRva__ctor = 0xFD7C5E0u;
+};
+} // namespace offsets
+
+inline static constexpr ::std::uint32_t StoryMoveSequenceClip_TypeDefinitionIndex = 50622u;
+#pragma pack(push, 1)
+class StoryMoveSequenceClip : public ::Il2CppObject {
+public:
+    ::System::Boolean IsMove; // 0x10
+    ::std::uint8_t _pad_0x11[0x3];
+    ::RPG::GameCore::CharacterMotionFlag MotionFlag; // 0x14
+    ::System::String* AnimStateName; // 0x18
+    ::System::Single AnimNormalizedStartTime; // 0x20
+    ::System::Single AnimNormalizedTransitionTime; // 0x24
+    ::System::Single AnimNormalizedPlayTime; // 0x28
+    ::std::uint8_t _tail_pad_0x2C[0x4];
+#ifndef UNITYSDK_EXTERNAL_ONLY
+    using Fn__ctor = ::System::Void (*)(void*, const ::MethodInfo*);
+    struct Hook__ctor { static constexpr ::std::uintptr_t rva = 0xFD7C5E0u; static constexpr int slot = -1; static constexpr ::std::string_view name = ".ctor"; using Fn = Fn__ctor; };
+    ::System::Void _ctor(const ::MethodInfo* sdk_method_info = nullptr) {
+        if (!::hIl2Cpp || RPGTOOLS_TIMELINE_CHARACTERSTORYMOVE_STORYMOVESEQUENCECLIP_CTOR_OFFSET == 0) {
+            return;
+        }
+        auto sdk_fn = reinterpret_cast<::System::Void (*)(void*, const ::MethodInfo*)>(static_cast<::std::uint8_t*>(::hIl2Cpp) + RPGTOOLS_TIMELINE_CHARACTERSTORYMOVE_STORYMOVESEQUENCECLIP_CTOR_OFFSET);
+        sdk_fn(this, sdk_method_info);
+    }
+#endif // UNITYSDK_EXTERNAL_ONLY
+};
+#pragma pack(pop)
+UNITYSDK_DIAG_PUSH
+static_assert(sizeof(StoryMoveSequenceClip) == 0x30, "StoryMoveSequenceClip size mismatch");
+static_assert(offsetof(StoryMoveSequenceClip, IsMove) == 0x10, "StoryMoveSequenceClip.IsMove offset mismatch");
+static_assert(offsetof(StoryMoveSequenceClip, MotionFlag) == 0x14, "StoryMoveSequenceClip.MotionFlag offset mismatch");
+static_assert(offsetof(StoryMoveSequenceClip, AnimStateName) == 0x18, "StoryMoveSequenceClip.AnimStateName offset mismatch");
+static_assert(offsetof(StoryMoveSequenceClip, AnimNormalizedStartTime) == 0x20, "StoryMoveSequenceClip.AnimNormalizedStartTime offset mismatch");
+static_assert(offsetof(StoryMoveSequenceClip, AnimNormalizedTransitionTime) == 0x24, "StoryMoveSequenceClip.AnimNormalizedTransitionTime offset mismatch");
+static_assert(offsetof(StoryMoveSequenceClip, AnimNormalizedPlayTime) == 0x28, "StoryMoveSequenceClip.AnimNormalizedPlayTime offset mismatch");
+UNITYSDK_DIAG_POP
+} // namespace RPGTools::Timeline::CharacterStoryMove

@@ -1,0 +1,65 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/fwd.h"
+#include "unitysdk/types/Unity_Formats_Alembic_Runtim_AF9F8A/aiSchema.h"
+
+#define UNITYENGINE_FORMATS_ALEMBIC_SDK_AIXFORM_OP_IMPLICIT_OFFSET UNITYSDK_OFFSET(0x2131DE40)
+#define UNITYENGINE_FORMATS_ALEMBIC_SDK_AIXFORM_OP_IMPLICIT_OFFSET_2 UNITYSDK_OFFSET(0x21327970)
+#define UNITYENGINE_FORMATS_ALEMBIC_SDK_AIXFORM_GET_SAMPLE_OFFSET UNITYSDK_OFFSET(0x3F00750)
+
+namespace UnityEngine::Formats::Alembic::Sdk {
+namespace offsets {
+struct aiXform_Offsets {
+    static constexpr ::std::uint32_t kTypeDefIndex = 47684u;
+    static constexpr ::std::size_t kSize = 0x8u;
+    static constexpr bool kIsOpenGeneric = false;
+    static constexpr ::std::size_t kField_self = 0x0u;
+    static constexpr ::std::size_t kField_schema = 0x0u;
+    static constexpr ::std::uintptr_t kRva_op_Implicit = 0x2131DE40u;
+    static constexpr ::std::uintptr_t kRva_op_Implicit_2 = 0x21327970u;
+    static constexpr ::std::uintptr_t kRva_get_sample = 0x3F00750u;
+};
+} // namespace offsets
+
+inline static constexpr ::std::uint32_t aiXform_TypeDefinitionIndex = 47684u;
+#pragma pack(push, 1)
+struct aiXform {
+    ::System::IntPtr self; // 0x0
+    [[nodiscard]] ::UnityEngine::Formats::Alembic::Sdk::aiSchema& schema() noexcept { return *reinterpret_cast<::UnityEngine::Formats::Alembic::Sdk::aiSchema*>(reinterpret_cast<::std::uint8_t*>(this) + 0x0); }
+    [[nodiscard]] ::UnityEngine::Formats::Alembic::Sdk::aiSchema const& schema() const noexcept { return *reinterpret_cast<::UnityEngine::Formats::Alembic::Sdk::aiSchema const*>(reinterpret_cast<const ::std::uint8_t*>(this) + 0x0); }
+#ifndef UNITYSDK_EXTERNAL_ONLY
+    using Fn_op_Implicit = ::System::Boolean (*)(::UnityEngine::Formats::Alembic::Sdk::aiXform, const ::MethodInfo*);
+    struct Hook_op_Implicit { static constexpr ::std::uintptr_t rva = 0x2131DE40u; static constexpr int slot = -1; static constexpr ::std::string_view name = "op_Implicit"; using Fn = Fn_op_Implicit; };
+    static ::System::Boolean op_Implicit(::UnityEngine::Formats::Alembic::Sdk::aiXform a1, const ::MethodInfo* sdk_method_info = nullptr) {
+        if (!::hIl2Cpp || UNITYENGINE_FORMATS_ALEMBIC_SDK_AIXFORM_OP_IMPLICIT_OFFSET == 0) {
+            return {};
+        }
+        auto sdk_fn = reinterpret_cast<::System::Boolean (*)(::UnityEngine::Formats::Alembic::Sdk::aiXform, const ::MethodInfo*)>(static_cast<::std::uint8_t*>(::hIl2Cpp) + UNITYENGINE_FORMATS_ALEMBIC_SDK_AIXFORM_OP_IMPLICIT_OFFSET);
+        return sdk_fn(a1, sdk_method_info);
+    }
+    using Fn_op_Implicit_2 = ::UnityEngine::Formats::Alembic::Sdk::aiSchema (*)(::UnityEngine::Formats::Alembic::Sdk::aiXform, const ::MethodInfo*);
+    struct Hook_op_Implicit_2 { static constexpr ::std::uintptr_t rva = 0x21327970u; static constexpr int slot = -1; static constexpr ::std::string_view name = "op_Implicit"; using Fn = Fn_op_Implicit_2; };
+    static ::UnityEngine::Formats::Alembic::Sdk::aiSchema op_Implicit_2(::UnityEngine::Formats::Alembic::Sdk::aiXform a1, const ::MethodInfo* sdk_method_info = nullptr) {
+        if (!::hIl2Cpp || UNITYENGINE_FORMATS_ALEMBIC_SDK_AIXFORM_OP_IMPLICIT_OFFSET_2 == 0) {
+            return {};
+        }
+        auto sdk_fn = reinterpret_cast<::UnityEngine::Formats::Alembic::Sdk::aiSchema (*)(::UnityEngine::Formats::Alembic::Sdk::aiXform, const ::MethodInfo*)>(static_cast<::std::uint8_t*>(::hIl2Cpp) + UNITYENGINE_FORMATS_ALEMBIC_SDK_AIXFORM_OP_IMPLICIT_OFFSET_2);
+        return sdk_fn(a1, sdk_method_info);
+    }
+    struct Hook_get_sample { static constexpr ::std::uintptr_t rva = 0x3F00750u; static constexpr int slot = -1; static constexpr ::std::string_view name = "get_sample"; };
+    template <typename _SdkRet = ::UnityEngine::Formats::Alembic::Sdk::aiXformSample>
+    _SdkRet get_sample(const ::MethodInfo* sdk_method_info = nullptr) {
+        if (!::hIl2Cpp || UNITYENGINE_FORMATS_ALEMBIC_SDK_AIXFORM_GET_SAMPLE_OFFSET == 0) {
+            return {};
+        }
+        auto sdk_fn = reinterpret_cast<_SdkRet (*)(void*, const ::MethodInfo*)>(static_cast<::std::uint8_t*>(::hIl2Cpp) + UNITYENGINE_FORMATS_ALEMBIC_SDK_AIXFORM_GET_SAMPLE_OFFSET);
+        return sdk_fn(this, sdk_method_info);
+    }
+#endif // UNITYSDK_EXTERNAL_ONLY
+};
+#pragma pack(pop)
+UNITYSDK_DIAG_PUSH
+static_assert(sizeof(aiXform) == 0x8, "aiXform size mismatch");
+static_assert(offsetof(aiXform, self) == 0x0, "aiXform.self offset mismatch");
+UNITYSDK_DIAG_POP
+} // namespace UnityEngine::Formats::Alembic::Sdk

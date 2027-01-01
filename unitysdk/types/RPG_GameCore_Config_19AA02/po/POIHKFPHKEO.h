@@ -1,0 +1,65 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/fwd.h"
+#include "unitysdk/types/RPG_GameCore_Config_19AA02/ta/TaskConfig.h"
+
+#define POIHKFPHKEO_CTOR_OFFSET UNITYSDK_OFFSET(0x1F3C0040)
+#define POIHKFPHKEO_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F3C0010)
+#define POIHKFPHKEO_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1F3C0050)
+
+namespace offsets {
+struct POIHKFPHKEO_Offsets {
+    static constexpr ::std::uint32_t kTypeDefIndex = 10527u;
+    static constexpr ::std::size_t kSize = 0x28u;
+    static constexpr bool kIsOpenGeneric = false;
+    static constexpr ::std::size_t kField_GACJDECHDMM = 0x18u;
+    static constexpr ::std::size_t kField_IHALCLABNOJ = 0x20u;
+    static constexpr ::std::uintptr_t kRva__ctor = 0x1F3C0040u;
+    static constexpr ::std::uintptr_t kRva_OJNNBEJLDIJ = 0x1F3C0010u;
+    static constexpr ::std::uintptr_t kRva_MGMEGEDLMAK = 0x1F3C0050u;
+};
+} // namespace offsets
+
+inline static constexpr ::std::uint32_t POIHKFPHKEO_TypeDefinitionIndex = 10527u;
+#pragma pack(push, 1)
+class POIHKFPHKEO : public ::RPG::GameCore::TaskConfig {
+public:
+    ::Il2CppArray<::RPG::GameCore::TaskConfig*>* GACJDECHDMM; // 0x18
+    ::System::UInt32 IHALCLABNOJ; // 0x20
+    ::std::uint8_t _tail_pad_0x24[0x4];
+#ifndef UNITYSDK_EXTERNAL_ONLY
+    using Fn__ctor = ::System::Void (*)(void*, const ::MethodInfo*);
+    struct Hook__ctor { static constexpr ::std::uintptr_t rva = 0x1F3C0040u; static constexpr int slot = -1; static constexpr ::std::string_view name = ".ctor"; using Fn = Fn__ctor; };
+    ::System::Void _ctor(const ::MethodInfo* sdk_method_info = nullptr) {
+        if (!::hIl2Cpp || POIHKFPHKEO_CTOR_OFFSET == 0) {
+            return;
+        }
+        auto sdk_fn = reinterpret_cast<::System::Void (*)(void*, const ::MethodInfo*)>(static_cast<::std::uint8_t*>(::hIl2Cpp) + POIHKFPHKEO_CTOR_OFFSET);
+        sdk_fn(this, sdk_method_info);
+    }
+    using Fn_OJNNBEJLDIJ = ::System::Void (*)(::FCOEMCEDLNL*, ::POIHKFPHKEO**, const ::MethodInfo*);
+    struct Hook_OJNNBEJLDIJ { static constexpr ::std::uintptr_t rva = 0x1F3C0010u; static constexpr int slot = -1; static constexpr ::std::string_view name = "OJNNBEJLDIJ"; using Fn = Fn_OJNNBEJLDIJ; };
+    static ::System::Void OJNNBEJLDIJ(::FCOEMCEDLNL* a1, ::POIHKFPHKEO** a2, const ::MethodInfo* sdk_method_info = nullptr) {
+        if (!::hIl2Cpp || POIHKFPHKEO_OJNNBEJLDIJ_OFFSET == 0) {
+            return;
+        }
+        auto sdk_fn = reinterpret_cast<::System::Void (*)(::FCOEMCEDLNL*, ::POIHKFPHKEO**, const ::MethodInfo*)>(static_cast<::std::uint8_t*>(::hIl2Cpp) + POIHKFPHKEO_OJNNBEJLDIJ_OFFSET);
+        sdk_fn(a1, a2, sdk_method_info);
+    }
+    using Fn_MGMEGEDLMAK = ::System::Void (*)(::FCOEMCEDLNL*, ::POIHKFPHKEO*, const ::MethodInfo*);
+    struct Hook_MGMEGEDLMAK { static constexpr ::std::uintptr_t rva = 0x1F3C0050u; static constexpr int slot = -1; static constexpr ::std::string_view name = "MGMEGEDLMAK"; using Fn = Fn_MGMEGEDLMAK; };
+    static ::System::Void MGMEGEDLMAK(::FCOEMCEDLNL* a1, ::POIHKFPHKEO* a2, const ::MethodInfo* sdk_method_info = nullptr) {
+        if (!::hIl2Cpp || POIHKFPHKEO_MGMEGEDLMAK_OFFSET == 0) {
+            return;
+        }
+        auto sdk_fn = reinterpret_cast<::System::Void (*)(::FCOEMCEDLNL*, ::POIHKFPHKEO*, const ::MethodInfo*)>(static_cast<::std::uint8_t*>(::hIl2Cpp) + POIHKFPHKEO_MGMEGEDLMAK_OFFSET);
+        sdk_fn(a1, a2, sdk_method_info);
+    }
+#endif // UNITYSDK_EXTERNAL_ONLY
+};
+#pragma pack(pop)
+UNITYSDK_DIAG_PUSH
+static_assert(sizeof(POIHKFPHKEO) == 0x28, "POIHKFPHKEO size mismatch");
+static_assert(offsetof(POIHKFPHKEO, GACJDECHDMM) == 0x18, "POIHKFPHKEO.GACJDECHDMM offset mismatch");
+static_assert(offsetof(POIHKFPHKEO, IHALCLABNOJ) == 0x20, "POIHKFPHKEO.IHALCLABNOJ offset mismatch");
+UNITYSDK_DIAG_POP

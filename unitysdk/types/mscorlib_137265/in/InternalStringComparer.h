@@ -1,0 +1,79 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/fwd.h"
+
+#define SYSTEM_COLLECTIONS_GENERIC_INTERNALSTRINGCOMPARER_CTOR_OFFSET UNITYSDK_OFFSET(0x1E0882B0)
+#define SYSTEM_COLLECTIONS_GENERIC_INTERNALSTRINGCOMPARER_GETHASHCODE_OFFSET UNITYSDK_OFFSET(0x1E0888B0)
+#define SYSTEM_COLLECTIONS_GENERIC_INTERNALSTRINGCOMPARER_EQUALS_OFFSET UNITYSDK_OFFSET(0x1E088940)
+#define SYSTEM_COLLECTIONS_GENERIC_INTERNALSTRINGCOMPARER_INDEXOF_OFFSET UNITYSDK_OFFSET(0x1E088970)
+
+namespace System::Collections::Generic {
+namespace offsets {
+struct InternalStringComparer_Offsets {
+    static constexpr ::std::uint32_t kTypeDefIndex = 1558u;
+    static constexpr ::std::size_t kSize = 0x10u;
+    static constexpr bool kIsOpenGeneric = false;
+    static constexpr ::std::uintptr_t kRva__ctor = 0x1E0882B0u;
+    static constexpr ::std::uintptr_t kRva_GetHashCode = 0x1E0888B0u;
+    static constexpr int kSlot_GetHashCode = 9;
+    static constexpr ::std::uintptr_t kRva_Equals = 0x1E088940u;
+    static constexpr int kSlot_Equals = 8;
+    static constexpr ::std::uintptr_t kRva_IndexOf = 0x1E088970u;
+    static constexpr int kSlot_IndexOf = 10;
+};
+} // namespace offsets
+
+inline static constexpr ::std::uint32_t InternalStringComparer_TypeDefinitionIndex = 1558u;
+#pragma pack(push, 1)
+class InternalStringComparer : public ::Il2CppObject {
+public:
+#ifndef UNITYSDK_EXTERNAL_ONLY
+    using Fn__ctor = ::System::Void (*)(void*, const ::MethodInfo*);
+    struct Hook__ctor { static constexpr ::std::uintptr_t rva = 0x1E0882B0u; static constexpr int slot = -1; static constexpr ::std::string_view name = ".ctor"; using Fn = Fn__ctor; };
+    ::System::Void _ctor(const ::MethodInfo* sdk_method_info = nullptr) {
+        if (!::hIl2Cpp || SYSTEM_COLLECTIONS_GENERIC_INTERNALSTRINGCOMPARER_CTOR_OFFSET == 0) {
+            return;
+        }
+        auto sdk_fn = reinterpret_cast<::System::Void (*)(void*, const ::MethodInfo*)>(static_cast<::std::uint8_t*>(::hIl2Cpp) + SYSTEM_COLLECTIONS_GENERIC_INTERNALSTRINGCOMPARER_CTOR_OFFSET);
+        sdk_fn(this, sdk_method_info);
+    }
+    using Fn_GetHashCode = ::System::Int32 (*)(void*, ::System::String*, const ::MethodInfo*);
+    struct Hook_GetHashCode { static constexpr ::std::uintptr_t rva = 0x1E0888B0u; static constexpr int slot = 9; static constexpr ::std::string_view name = "GetHashCode"; using Fn = Fn_GetHashCode; };
+    ::System::Int32 GetHashCode(::System::String* a1, const ::MethodInfo* sdk_method_info = nullptr) {
+        if (!::hIl2Cpp || SYSTEM_COLLECTIONS_GENERIC_INTERNALSTRINGCOMPARER_GETHASHCODE_OFFSET == 0) {
+            return {};
+        }
+        auto sdk_fn = reinterpret_cast<::System::Int32 (*)(void*, ::System::String*, const ::MethodInfo*)>(static_cast<::std::uint8_t*>(::hIl2Cpp) + SYSTEM_COLLECTIONS_GENERIC_INTERNALSTRINGCOMPARER_GETHASHCODE_OFFSET);
+        return sdk_fn(this, a1, sdk_method_info);
+    }
+    ::System::Int32 CallVirtual_GetHashCode(::System::String* a1) {
+        return ::unitysdk::invoke_virtual<::System::Int32>(reinterpret_cast<::Il2CppObject*>(this), 9, a1);
+    }
+    using Fn_Equals = ::System::Boolean (*)(void*, ::System::String*, ::System::String*, const ::MethodInfo*);
+    struct Hook_Equals { static constexpr ::std::uintptr_t rva = 0x1E088940u; static constexpr int slot = 8; static constexpr ::std::string_view name = "Equals"; using Fn = Fn_Equals; };
+    ::System::Boolean Equals(::System::String* a1, ::System::String* a2, const ::MethodInfo* sdk_method_info = nullptr) {
+        if (!::hIl2Cpp || SYSTEM_COLLECTIONS_GENERIC_INTERNALSTRINGCOMPARER_EQUALS_OFFSET == 0) {
+            return {};
+        }
+        auto sdk_fn = reinterpret_cast<::System::Boolean (*)(void*, ::System::String*, ::System::String*, const ::MethodInfo*)>(static_cast<::std::uint8_t*>(::hIl2Cpp) + SYSTEM_COLLECTIONS_GENERIC_INTERNALSTRINGCOMPARER_EQUALS_OFFSET);
+        return sdk_fn(this, a1, a2, sdk_method_info);
+    }
+    ::System::Boolean CallVirtual_Equals(::System::String* a1, ::System::String* a2) {
+        return ::unitysdk::invoke_virtual<::System::Boolean>(reinterpret_cast<::Il2CppObject*>(this), 8, a1, a2);
+    }
+    using Fn_IndexOf = ::System::Int32 (*)(void*, ::Il2CppArray<::System::String*>*, ::System::String*, ::System::Int32, ::System::Int32, const ::MethodInfo*);
+    struct Hook_IndexOf { static constexpr ::std::uintptr_t rva = 0x1E088970u; static constexpr int slot = 10; static constexpr ::std::string_view name = "IndexOf"; using Fn = Fn_IndexOf; };
+    ::System::Int32 IndexOf(::Il2CppArray<::System::String*>* a1, ::System::String* a2, ::System::Int32 a3, ::System::Int32 a4, const ::MethodInfo* sdk_method_info = nullptr) {
+        if (!::hIl2Cpp || SYSTEM_COLLECTIONS_GENERIC_INTERNALSTRINGCOMPARER_INDEXOF_OFFSET == 0) {
+            return {};
+        }
+        auto sdk_fn = reinterpret_cast<::System::Int32 (*)(void*, ::Il2CppArray<::System::String*>*, ::System::String*, ::System::Int32, ::System::Int32, const ::MethodInfo*)>(static_cast<::std::uint8_t*>(::hIl2Cpp) + SYSTEM_COLLECTIONS_GENERIC_INTERNALSTRINGCOMPARER_INDEXOF_OFFSET);
+        return sdk_fn(this, a1, a2, a3, a4, sdk_method_info);
+    }
+    ::System::Int32 CallVirtual_IndexOf(::Il2CppArray<::System::String*>* a1, ::System::String* a2, ::System::Int32 a3, ::System::Int32 a4) {
+        return ::unitysdk::invoke_virtual<::System::Int32>(reinterpret_cast<::Il2CppObject*>(this), 10, a1, a2, a3, a4);
+    }
+#endif // UNITYSDK_EXTERNAL_ONLY
+};
+#pragma pack(pop)
+} // namespace System::Collections::Generic

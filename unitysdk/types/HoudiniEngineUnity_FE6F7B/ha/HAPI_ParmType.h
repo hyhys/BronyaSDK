@@ -1,0 +1,49 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/fwd.h"
+
+namespace HoudiniEngineUnity {
+namespace offsets {
+struct HAPI_ParmType_Offsets {
+    static constexpr ::std::uint32_t kTypeDefIndex = 42089u;
+    static constexpr ::std::size_t kSize = 0x4u;
+    static constexpr bool kIsOpenGeneric = false;
+};
+} // namespace offsets
+
+enum class HAPI_ParmType : ::System::Int32 {
+    HAPI_PARMTYPE_INT = 0,
+    HAPI_PARMTYPE_MULTIPARMLIST = 1,
+    HAPI_PARMTYPE_TOGGLE = 2,
+    HAPI_PARMTYPE_BUTTON = 3,
+    HAPI_PARMTYPE_FLOAT = 4,
+    HAPI_PARMTYPE_COLOR = 5,
+    HAPI_PARMTYPE_STRING = 6,
+    HAPI_PARMTYPE_PATH_FILE = 7,
+    HAPI_PARMTYPE_PATH_FILE_GEO = 8,
+    HAPI_PARMTYPE_PATH_FILE_IMAGE = 9,
+    HAPI_PARMTYPE_NODE = 10,
+    HAPI_PARMTYPE_FOLDERLIST = 11,
+    HAPI_PARMTYPE_FOLDERLIST_RADIO = 12,
+    HAPI_PARMTYPE_FOLDER = 13,
+    HAPI_PARMTYPE_LABEL = 14,
+    HAPI_PARMTYPE_SEPARATOR = 15,
+    HAPI_PARMTYPE_PATH_FILE_DIR = 16,
+    HAPI_PARMTYPE_MAX = 17,
+    HAPI_PARMTYPE_INT_START = 0,
+    HAPI_PARMTYPE_INT_END = 3,
+    HAPI_PARMTYPE_FLOAT_START = 4,
+    HAPI_PARMTYPE_FLOAT_END = 5,
+    HAPI_PARMTYPE_STRING_START = 6,
+    HAPI_PARMTYPE_STRING_END = 10,
+    HAPI_PARMTYPE_PATH_START = 7,
+    HAPI_PARMTYPE_PATH_END = 9,
+    HAPI_PARMTYPE_NODE_START = 10,
+    HAPI_PARMTYPE_NODE_END = 10,
+    HAPI_PARMTYPE_CONTAINER_START = 11,
+    HAPI_PARMTYPE_CONTAINER_END = 12,
+    HAPI_PARMTYPE_NONVALUE_START = 13,
+    HAPI_PARMTYPE_NONVALUE_END = 15,
+};
+static_assert(sizeof(HAPI_ParmType) == 0x4, "HAPI_ParmType enum size mismatch");
+} // namespace HoudiniEngineUnity

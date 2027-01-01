@@ -1,0 +1,25 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/fwd.h"
+
+namespace System::Runtime::Remoting::Channels {
+namespace offsets {
+struct IChannel_Offsets {
+    static constexpr ::std::uint32_t kTypeDefIndex = 1269u;
+    static constexpr ::std::size_t kSize = 0x10u;
+    static constexpr bool kIsOpenGeneric = false;
+};
+} // namespace offsets
+
+inline static constexpr ::std::uint32_t IChannel_TypeDefinitionIndex = 1269u;
+#pragma pack(push, 1)
+class IChannel : public ::Il2CppObject {
+public:
+#ifndef UNITYSDK_EXTERNAL_ONLY
+#endif // UNITYSDK_EXTERNAL_ONLY
+};
+#pragma pack(pop)
+UNITYSDK_DIAG_PUSH
+static_assert(sizeof(IChannel) == 0x10, "IChannel size mismatch");
+UNITYSDK_DIAG_POP
+} // namespace System::Runtime::Remoting::Channels
